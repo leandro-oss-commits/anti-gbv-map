@@ -4,7 +4,7 @@ An open, verifiable directory of the organisations and creators who can amplify 
 
 **Live site:** https://antigbv-map.vercel.app/
 
-The map holds **1,249 verified records** across 11 regional divisions — 645 NGOs and advocacy organisations, 489 creators, 96 magazines and media outlets, 19 podcasts and newsletters. Every record cites the pages that were opened on the snapshot date, so anyone can re-check it.
+The map holds **1,675 verified records** across 11 regional divisions — 1,071 NGOs and advocacy organisations, 489 creators, 96 magazines and media outlets, 19 podcasts and newsletters. Every record cites the pages that were opened on the snapshot date, so anyone can re-check it.
 
 It started as an outreach map for the 2026 *16 Days of Activism* campaign and is published here as a general-purpose anti-GBV resource: who to approach, through which channel, and why they are relevant. The same data answers the same question in any campaign, in any country.
 
@@ -23,7 +23,7 @@ Most NGO lists are unverifiable. They are copied between spreadsheets, and by th
 index.html                 the whole directory, one static file (data embedded)
 assets/avatars/            cached creator avatars
 assets/icons/              brand icon set
-data/platforms.json        canonical dataset (1,249 records)
+data/platforms.json        canonical dataset (1,675 records)
 data/platforms.csv         same records, flat columns
 data/NGO-SPEC.md           inclusion rules + evidence rules, round 1
 data/NGO-SPEC-R2.md        widened rules, round 2 (adds humanitarian/medical)
