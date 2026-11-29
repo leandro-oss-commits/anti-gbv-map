@@ -65,9 +65,9 @@ HTML = r"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Team 3 Platform Map — 16 Days of Activism 2026, Palestine</title>
-<meta name="description" content="__TOTAL__ creators, NGOs, media outlets, podcasts and newsletters across 11 regions for the 2026 16 Days of Activism against Gender-Based Violence campaign in Palestine.">
-<meta property="og:title" content="Team 3 Platform Map — 16 Days of Activism 2026, Palestine">
+<title>Anti-GBV Map — a verified directory of organisations, creators and media working against gender-based violence</title>
+<meta name="description" content="__TOTAL__ verified organisations, creators, media outlets, podcasts and newsletters across 11 regional divisions working against gender-based violence. Every record cites the page that was checked.">
+<meta property="og:title" content="Anti-GBV Map — verified organisations, creators and media against gender-based violence">
 <meta property="og:description" content="__TOTAL__ outreach targets across 11 regions, including __KOLS__ creators.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%230a0a0a'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Helvetica,Arial' font-size='36' font-weight='600' fill='%23ffffff'%3E3%3C/text%3E%3C/svg%3E">
@@ -309,7 +309,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 
 <header class="nav">
   <div class="wrap">
-    <a href="#top"><svg class="plus" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 0v14M0 7h14" stroke="currentColor" stroke-width="1.3"/></svg><span>Team 3 · Platform Map</span></a>
+    <a href="#top"><svg class="plus" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 0v14M0 7h14" stroke="currentColor" stroke-width="1.3"/></svg><span>Anti-GBV Map</span></a>
     <nav class="nav-links" aria-label="Sections">
       <a class="u" href="#directory">Directory</a><span class="sep" aria-hidden="true">/</span>
       <a class="u" href="#directory" data-jump="KOL & Creators">Creators</a><span class="sep" aria-hidden="true">/</span>
@@ -323,13 +323,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 <section class="hero" id="top" data-enter>
   <div class="wrap">
     <div class="hero-top">
-      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>16 Days of Activism against Gender-Based Violence · Palestine 2026</p>
-      <h1 class="mark"><span>And Then</span> <span class="b">What?</span> <span class="ar" lang="ar" dir="rtl">وبعدين؟</span></h1>
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Gender-based violence · Verified directory · __TOTAL__ records</p>
+      <h1 class="mark"><span>Anti-GBV</span> <span class="b">Map</span></h1>
       <div class="intro">
-        <p class="lede">A verified outreach map of creators, NGOs, media outlets, podcasts and newsletters that can amplify the campaign on women’s rights, gender-based violence and Palestine.</p>
+        <p class="lede">An open, verified directory of the organisations, creators, media outlets, podcasts and newsletters that work against gender-based violence — and that anyone running a campaign can approach. Shelters, hotlines, legal aid, feminist coalitions, women’s funds, humanitarian and medical responders, journalists and public voices, across 11 regional divisions. Every record cites the page that was opened to check it.</p>
         <dl class="meta">
-          <div><dt>Prepared by</dt><dd>Team 3 · Digital platform mapping</dd></div>
-          <div><dt>Campaign</dt><dd>25 November – 10 December</dd></div>
+          <div><dt>Maintained by</dt><dd>Anti-GBV Map contributors</dd></div>
+          <div><dt>Focus</dt><dd>GBV · women’s protection · dignity</dd></div>
           <div><dt>Coverage</dt><dd>11 regional divisions</dd></div>
           <div><dt>Snapshot</dt><dd>__TODAY__</dd></div>
         </dl>
@@ -392,17 +392,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
       <div class="col"><h3>Verified</h3><p>The profile, website or contact page was opened on the snapshot date and matched the description. __VERIFIED__ of __TOTAL__ records.</p></div>
       <div class="col"><h3>Followers</h3><p>Creator follower counts come from pages that could be opened without signing in. A blank count means the platform hid it; nothing was estimated.</p></div>
       <div class="col"><h3>Unknown contact</h3><p>No public email or contact form was found. Reach these through the channel icons, by direct message.</p></div>
-      <p class="note"><b>Before any outreach:</b> agree the approved campaign content with your Regional Lead and log every contact in the shared tracker to avoid duplicates. No messages were sent, no forms submitted and no accounts created while building this map.</p>
+      <p class="note"><b>Before any outreach:</b> check the record again, agree the content you will send with whoever owns the campaign, and log every contact so two people do not write to the same organisation twice. No messages were sent, no forms submitted and no accounts created while building this map.</p>
     </div>
-    <p class="big" aria-hidden="true">And Then <span class="g">What?</span></p>
+    <p class="big" aria-hidden="true">Page by page, <span class="g">verified.</span></p>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span>Team 3 · Global Digital Platform Mapping · <span id="foot-count"></span> records · snapshot __TODAY__</span>
-    <span>Brand icons: SVG Logos by Gil Barbara (CC0); marks and profile photos belong to their owners.</span>
+    <span>Anti-GBV Map · <span id="foot-count"></span> records · snapshot __TODAY__ · data CC BY 4.0 · code MIT</span>
+    <span>Brand icons: SVG Logos by Gil Barbara (CC0); organisation names, marks and profile photos belong to their owners.</span>
   </div>
 </footer>
 
@@ -412,9 +412,9 @@ const REGIONS = __REGIONS__;
 const TABS = [
   {id:"", label:"All", note:"Every record across all four kinds."},
   {id:"KOL & Creators", label:"KOL & Creators", note:"Individual creators, journalists and public voices with 10,000+ followers. One person decides, so a direct message is usually the quickest route."},
-  {id:"NGOs & Advocacy", label:"NGOs & Advocacy", note:"Women’s rights, humanitarian and advocacy organisations. Ask their communications lead to reshare."},
+  {id:"NGOs & Advocacy", label:"NGOs & Advocacy", note:"Women’s rights, GBV service providers, humanitarian and advocacy organisations. Ask their communications lead to reshare."},
   {id:"Magazines & Media", label:"Magazines & Media", note:"Digital publications and newsrooms. Pitch the named editor where one is listed."},
-  {id:"Podcasts & Newsletters", label:"Podcasts & Newsletters", note:"Audio shows and email newsletters that could feature or link the campaign."},
+  {id:"Podcasts & Newsletters", label:"Podcasts & Newsletters", note:"Audio shows and email newsletters that cover gender-based violence and could feature the work."},
 ];
 const ICON = {facebook:"assets/icons/facebook.svg", instagram:"assets/icons/instagram.svg",
   x:"assets/icons/x.svg", youtube:"assets/icons/youtube.svg", linkedin:"assets/icons/linkedin.svg", bluesky:"assets/icons/bluesky.svg"};

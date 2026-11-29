@@ -2,11 +2,11 @@
 
 An open, verifiable directory of the organisations and creators who can amplify work against gender-based violence.
 
-**Live site:** https://team3-digital-platform-map.vercel.app/
+**Live site:** https://antigbv-map.vercel.app/
 
 The map holds **1,110 verified records** across 11 regional divisions — 516 NGOs and advocacy organisations, 487 creators, 89 magazines and media outlets, 18 podcasts and newsletters. Every record cites the pages that were opened on the snapshot date, so anyone can re-check it.
 
-It was built for the 2026 *16 Days of Activism against Gender-Based Violence* campaign in Palestine («وبعدين؟ – And Then What?») as an outreach map: who to approach, through which channel, and why they are relevant. It is published now as a general-purpose anti-GBV resource, because the same data answers the same question in any campaign.
+It started as an outreach map for the 2026 *16 Days of Activism* campaign and is published here as a general-purpose anti-GBV resource: who to approach, through which channel, and why they are relevant. The same data answers the same question in any campaign, in any country.
 
 ## Why this exists
 
@@ -31,6 +31,15 @@ data/R2-REPORT.md          round 2 results and every gap hit
 build/build_site.py        regenerates index.html from data/platforms.json
 build/merge_ngo.py         merge + dedupe NGO research output
 docs/data-dictionary.md    field-by-field schema
+```
+
+## Deploy
+
+The repository is a static site, so any host works. On Vercel:
+
+```bash
+vercel link --project antigbv-map
+vercel deploy --prod          # → https://antigbv-map.vercel.app
 ```
 
 ## Run it locally
