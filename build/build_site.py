@@ -65,6 +65,7 @@ HTML = r"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="text-scale" content="scale">
 <title>Anti-GBV Map — a verified directory of organisations, creators and media working against gender-based violence</title>
 <meta name="description" content="__TOTAL__ verified organisations, creators, media outlets, podcasts and newsletters across 11 regional divisions working against gender-based violence. Every record cites the page that was checked.">
 <meta property="og:title" content="Anti-GBV Map — verified organisations, creators and media against gender-based violence">
@@ -73,7 +74,7 @@ HTML = r"""<!DOCTYPE html>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%230a0a0a'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Helvetica,Arial' font-size='36' font-weight='600' fill='%23ffffff'%3E3%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#ffffff; --alt:#f6f6f4; --ink:#0a0a0a; --ink-2:#525252; --muted:#767676;
@@ -84,7 +85,7 @@ HTML = r"""<!DOCTYPE html>
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
-  font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
+  line-height:1.55;-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
 ::selection{background:var(--ink);color:#fff}
 a{color:inherit;text-decoration:none}
 button,input,select{font:inherit;color:inherit}
@@ -301,6 +302,36 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
   .kpis{gap:20px}
   .av{width:48px;height:48px}
 }
+/* A compact editorial directory, not a campaign landing page. */
+html{font-family:"DM Sans",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+:root{--ink:#172229;--ink-2:#37474f;--muted:#53636b;--line:#dce3e4;--accent:#006b61;--accent-ink:#006052;--accent-soft:#eaf4f1;--alt:#f5f8f7}
+.nav .wrap{min-height:4rem;height:auto;font-size:.875rem;gap:2rem}
+.nav .wrap > a{font-size:1.125rem;font-weight:700;letter-spacing:-.025em}
+.hero{padding:3rem 0 0}
+.hero-top{display:block}
+.mark{font-size:clamp(2.75rem, 2rem + 2.7vw, 4.5rem);line-height:1.05;letter-spacing:-.045em;font-weight:700}
+.mark span{animation:none}.mark .b{color:var(--ink)}
+.intro{margin:1rem 0 0;animation:none;max-width:58rem}
+.lede{font-size:1rem;line-height:1.6;letter-spacing:0;font-weight:400;max-width:65ch}
+.meta{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1.25rem;border:0;font-size:.875rem}
+.meta div{display:flex;gap:.4rem;padding:0;border:0}
+.kpis{display:none}
+.sec{padding:3rem 0 0}
+.sec-head{display:block;margin-bottom:1.5rem}
+.sec-head h2{font-size:1.5rem;line-height:1.2;font-weight:700;letter-spacing:-.025em}
+.sec-head p{margin-top:.6rem;font-size:1rem;max-width:65ch}
+.eyebrow,.field label{text-transform:none;letter-spacing:0;font-size:.875rem;color:var(--ink-2)}
+.filter-heading{font-size:.875rem}.filter-heading span{font-size:.875rem}
+.tab-note,.bar,.linkbtn,.method .col,.note{font-size:.875rem}
+.method h3{font-size:1rem}
+thead th{text-transform:none;letter-spacing:0;font-size:.8125rem;color:var(--ink-2)}
+.tag{border:0;border-radius:0;background:none;padding:0;white-space:normal;font-size:.8125rem}
+.tags{gap:.25rem .6rem}
+.fol{background:none;padding:0;border-radius:0}
+.big{display:none}
+footer{font-size:.875rem}
+@media(max-width:860px){.intro{margin-top:1rem}.hero{padding-top:2rem}.sec{padding-top:2.5rem}}
+@media(max-width:520px){.meta{gap:.5rem 1rem}.meta div{flex-wrap:wrap}.mark{font-size:clamp(2.5rem, 2rem + 2vw, 3.25rem)}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -323,13 +354,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 <section class="hero" id="top" data-enter>
   <div class="wrap">
     <div class="hero-top">
-      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Gender-based violence · Verified directory · __TOTAL__ records</p>
       <h1 class="mark"><span>Anti-GBV</span> <span class="b">Map</span></h1>
       <div class="intro">
-        <p class="lede">An open, verified directory of the organisations, creators, media outlets, podcasts and newsletters that work against gender-based violence — and that anyone running a campaign can approach. Shelters, hotlines, legal aid, feminist coalitions, women’s funds, humanitarian and medical responders, journalists and public voices, across 11 regional divisions. Every record cites the page that was opened to check it.</p>
+        <p class="lede">Find organisations, creators and media working on gender-based violence, women’s rights and related humanitarian issues. Search the directory by region, language or topic, and check the sources before reaching out.</p>
         <dl class="meta">
-          <div><dt>Maintained by</dt><dd>Anti-GBV Map contributors</dd></div>
-          <div><dt>Focus</dt><dd>GBV · women’s protection · dignity</dd></div>
+          <div><dt>Directory</dt><dd>__TOTAL__ records</dd></div>
           <div><dt>Coverage</dt><dd>11 regional divisions</dd></div>
           <div><dt>Snapshot</dt><dd>__TODAY__</dd></div>
         </dl>
@@ -342,9 +371,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 <section class="sec" id="directory">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow idx">01 — Directory</p>
-      <h2>Who to approach. <span class="g">Pick a kind, then a region.</span></h2>
-      <p>Creators decide for themselves, so they are the fastest yes. NGOs and media list a named contact where one was found.</p>
+      <h2>Explore the directory</h2>
+      <p>Filter the list to find potential partners and public contact channels.</p>
     </div>
 
     <div class="filter-heading">Filter by category <span>Choose one to narrow the directory</span></div>
@@ -385,16 +413,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 <section class="sec" id="method">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow idx">02 — Method</p>
-      <h2>How the list was built. <span class="g">Read-only, page by page.</span></h2>
+      <h2>About the directory</h2>
     </div>
     <div class="method">
-      <div class="col"><h3>Verified</h3><p>The profile, website or contact page was opened on the snapshot date and matched the description. __VERIFIED__ of __TOTAL__ records.</p></div>
+      <div class="col"><h3>Sources and verification</h3><p>Records include source links and verification labels. Information can change; please check the sources and contact details before use.</p></div>
       <div class="col"><h3>Followers</h3><p>Creator follower counts come from pages that could be opened without signing in. A blank count means the platform hid it; nothing was estimated.</p></div>
       <div class="col"><h3>Unknown contact</h3><p>No public email or contact form was found. Reach these through the channel icons, by direct message.</p></div>
-      <p class="note"><b>Before any outreach:</b> check the record again, agree the content you will send with whoever owns the campaign, and log every contact so two people do not write to the same organisation twice. No messages were sent, no forms submitted and no accounts created while building this map.</p>
+      <p class="note"><b>Before outreach:</b> confirm the organisation’s current work and preferred contact channel. Coordinate with your team to avoid duplicate messages.</p>
     </div>
-    <p class="big" aria-hidden="true">Page by page, <span class="g">verified.</span></p>
+    
   </div>
 </section>
 </main>
