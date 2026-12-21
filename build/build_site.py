@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
 """Build the English static directory site from data/platforms.json.
 
-v3 (Canvas): category tabs (All / KOL & Creators / NGOs & Advocacy /
-Magazines & Media / Podcasts & Newsletters) with a numbered region index
-underneath, circular creator avatars with an initials fallback, and outreach
-fields (contact_person, followers_estimate, ngo_affinity).
-Earlier versions: build/build_site.v1.py (original), build/build_site.v2.py.
+v4 (R3): global professional reference directory with 18-tag controlled
+vocabulary filtering (10 Layer 1 core issue tags + 8 Layer 2 service/work
+mode modifiers), Activity Status filter, Activists & Advocates category,
+and unified global standard (no campaign framing).
 """
 import json, os, re, shutil, datetime
 
@@ -42,7 +41,7 @@ def social_url(kind, h):
     return h
 
 
-TABS = ["KOL & Creators", "NGOs & Advocacy", "Magazines & Media", "Podcasts & Newsletters"]
+TABS = ["Activists & Advocates", "NGOs & Advocacy", "Magazines & Media", "Podcasts & Newsletters"]
 
 for p in platforms:
     p["_social"] = {k: social_url(k, v) for k, v in (p.get("social_handles") or {}).items() if v}
@@ -66,10 +65,10 @@ HTML = r"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="text-scale" content="scale">
-<title>Anti-GBV Map — a verified directory of organisations, creators and media working against gender-based violence</title>
-<meta name="description" content="__TOTAL__ verified organisations, creators, media outlets, podcasts and newsletters across 11 regional divisions working against gender-based violence. Every record cites the page that was checked.">
-<meta property="og:title" content="Anti-GBV Map — verified organisations, creators and media against gender-based violence">
-<meta property="og:description" content="__TOTAL__ outreach targets across 11 regions, including __KOLS__ creators.">
+<title>Anti-GBV Map — a verified directory of organisations, activists and media working against gender-based violence, sexual violence and CSAE</title>
+<meta name="description" content="__TOTAL__ verified organisations, activists & advocates, media outlets, podcasts and newsletters across 11 regional divisions working against gender-based violence, sexual violence and child sexual abuse & exploitation. Every record cites the page that was checked.">
+<meta property="og:title" content="Anti-GBV Map — verified organisations, activists and media against GBV, sexual violence and CSAE">
+<meta property="og:description" content="__TOTAL__ verified records across 11 regions, including __KOLS__ activists & advocates.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%230a0a0a'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Helvetica,Arial' font-size='36' font-weight='600' fill='%23ffffff'%3E3%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -155,7 +154,7 @@ a:hover .plus,button:hover .plus{transform:rotate(90deg)}
 .tab[aria-selected="true"] sup{background:#fff;color:var(--category)!important}
 .tab:focus-visible{outline:3px solid #e5732f;outline-offset:3px}
 @media(max-width:600px){.filter-heading span{display:block;margin:4px 0 0}.tab{padding:11px 12px!important}}
-.tabs{display:flex;gap:clamp(18px,2.6vw,40px);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.tabs{display:flex;flex-wrap:wrap;gap:clamp(18px,2.6vw,40px);border-bottom:1px solid var(--line)}
 .tabs::-webkit-scrollbar{display:none}
 .tab{position:relative;display:inline-flex;align-items:flex-start;gap:6px;padding:10px 0 16px;white-space:nowrap;
   font-size:clamp(17px,1.6vw,22px);font-weight:500;letter-spacing:-.02em;color:var(--muted);transition:color .2s;min-height:44px}
@@ -170,8 +169,8 @@ a:hover .plus,button:hover .plus{transform:rotate(90deg)}
 
 /* regions */
 .sub{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
-.regions{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)}
-.rg{display:grid;grid-template-columns:34px 1fr auto;gap:8px;align-items:baseline;text-align:left;padding:14px 14px 14px 0;
+.regions{display:grid;grid-template-columns:repeat(4,1fr);column-gap:24px;border-top:1px solid var(--ink)}
+.rg{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:baseline;text-align:left;padding:14px 4px 14px 0;
   border-bottom:1px solid var(--line);font-size:14.5px;font-weight:500;min-height:52px;transition:color .2s}
 .rg .no{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;font-weight:600}
 .rg .c{font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
@@ -185,8 +184,8 @@ a:hover .plus,button:hover .plus{transform:rotate(90deg)}
 .controls{display:grid;grid-template-columns:minmax(240px,2fr) repeat(3,minmax(130px,1fr)) auto;gap:20px;align-items:end;margin:36px 0 0;padding-bottom:20px}
 .field label{display:block;font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
 .field input,.field select{width:100%;height:44px;border:0;border-bottom:1px solid var(--line-2);background:transparent;font-size:14.5px;border-radius:0;
-  appearance:none;-webkit-appearance:none;transition:border-color .2s}
-.field select{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%230a0a0a' fill='none' stroke-width='1.3'/%3E%3C/svg%3E") right 2px center no-repeat;padding-right:18px}
+  transition:border-color .2s}
+.field select{appearance:auto;-webkit-appearance:menulist;padding-right:4px;cursor:pointer}
 .field input:focus,.field select:focus{outline:none;border-color:var(--ink)}
 .field input::placeholder{color:#a3a3a3}
 .actions{display:flex;gap:10px}
@@ -332,6 +331,31 @@ thead th{text-transform:none;letter-spacing:0;font-size:.8125rem;color:var(--ink
 footer{font-size:.875rem}
 @media(max-width:860px){.intro{margin-top:1rem}.hero{padding-top:2rem}.sec{padding-top:2.5rem}}
 @media(max-width:520px){.meta{gap:.5rem 1rem}.meta div{flex-wrap:wrap}.mark{font-size:clamp(2.5rem, 2rem + 2vw, 3.25rem)}}
+/* R3 controlled-vocabulary tag filter panel */
+.tag-filters{margin-top:26px;padding:18px 0 8px;border-top:1px solid var(--line)}
+.tf-group{margin-bottom:14px}
+.tf-group:last-child{margin-bottom:0}
+.tf-label{font-size:12.5px;font-weight:700;color:var(--ink);margin-bottom:8px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.tf-label span{font-size:12px;font-weight:400;color:var(--muted)}
+.tf-chips{display:flex;flex-wrap:wrap;gap:6px}
+.tchip{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border:1px solid var(--line-2);border-radius:999px;background:#fff;color:var(--ink-2);font-size:12px;font-weight:500;line-height:1.2;transition:background .15s,border-color .15s,color .15s}
+.tchip .tc{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.tchip:hover{border-color:var(--accent);color:var(--ink)}
+.tchip.l1{border-color:#b8ccc7;color:#173d36}
+.tchip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.tchip.on .tc{color:rgba(255,255,255,.88)}
+.tchip.zero{opacity:.45}
+.tag-btn{cursor:pointer;display:inline-flex;align-items:center;padding:2px 7px;border-radius:4px;font-size:11.5px;font-weight:500;line-height:1.35;border:1px solid var(--line);background:var(--alt);color:var(--ink-2);transition:border-color .15s,background .15s,color .15s}
+.tag-btn.l1{border-color:#c6dbd5;background:var(--accent-soft);color:var(--accent-ink);font-weight:600}
+.tag-btn:hover{border-color:var(--accent);color:var(--ink)}
+.tag-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.controls-r3{grid-template-columns:minmax(220px,2fr) repeat(4,minmax(120px,1fr)) auto}
+@media(max-width:1100px){.controls-r3{grid-template-columns:1fr 1fr 1fr}.controls-r3 .field:first-child{grid-column:1/-1}.controls-r3 .actions{grid-column:1/-1}}
+@media(max-width:520px){.controls-r3{grid-template-columns:1fr}}
+.active-bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px}
+.active-bar[hidden]{display:none}
+.active-bar .ab-label{font-size:12px;color:var(--muted);margin-right:4px}
+.source-link{display:inline-block;margin-top:6px;font-size:12px;color:var(--accent-ink)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -343,7 +367,7 @@ footer{font-size:.875rem}
     <a href="#top"><svg class="plus" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 0v14M0 7h14" stroke="currentColor" stroke-width="1.3"/></svg><span>Anti-GBV Map</span></a>
     <nav class="nav-links" aria-label="Sections">
       <a class="u" href="#directory">Directory</a><span class="sep" aria-hidden="true">/</span>
-      <a class="u" href="#directory" data-jump="KOL & Creators">Creators</a><span class="sep" aria-hidden="true">/</span>
+      <a class="u" href="#directory" data-jump="Activists & Advocates">Activists</a><span class="sep" aria-hidden="true">/</span>
       <a class="u" href="#method">Method</a>
     </nav>
     <button type="button" id="csv-top" class="linkbtn"><span class="u">Export CSV</span><svg class="plus" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 0v14M0 7h14" stroke="currentColor" stroke-width="1.3"/></svg></button>
@@ -356,10 +380,11 @@ footer{font-size:.875rem}
     <div class="hero-top">
       <h1 class="mark"><span>Anti-GBV</span> <span class="b">Map</span></h1>
       <div class="intro">
-        <p class="lede">Find organisations, creators and media working on gender-based violence, women’s rights and related humanitarian issues. Search the directory by region, language or topic, and check the sources before reaching out.</p>
+        <p class="lede">A global, verifiable reference directory for practitioners working against gender-based violence, sexual violence, and child sexual abuse &amp; exploitation (CSAE). Filter by category, region, core issue, service type, language, or activity status, and inspect the linked source pages before reaching out.</p>
         <dl class="meta">
-          <div><dt>Directory</dt><dd>__TOTAL__ records</dd></div>
+          <div><dt>Directory</dt><dd>__TOTAL__ verified records</dd></div>
           <div><dt>Coverage</dt><dd>11 regional divisions</dd></div>
+          <div><dt>Taxonomy</dt><dd>18 controlled tags</dd></div>
           <div><dt>Snapshot</dt><dd>__TODAY__</dd></div>
         </dl>
       </div>
@@ -372,7 +397,7 @@ footer{font-size:.875rem}
   <div class="wrap">
     <div class="sec-head">
       <h2>Explore the directory</h2>
-      <p>Filter the list to find potential partners and public contact channels.</p>
+      <p>Combine category, region, and controlled-vocabulary tags (AND logic) to find specialist organisations, advocates, publications, and podcasts.</p>
     </div>
 
     <div class="filter-heading">Filter by category <span>Choose one to narrow the directory</span></div>
@@ -382,10 +407,23 @@ footer{font-size:.875rem}
     <div class="sub"><p class="eyebrow">Region</p></div>
     <div class="regions" id="region-list"></div>
 
-    <div class="controls">
+    <div class="tag-filters" id="tag-filters">
+      <div class="tf-group">
+        <div class="tf-label">Core issue (Layer 1) <span>Every record carries at least 1 core issue tag; click to combine filters</span></div>
+        <div class="tf-chips" id="tags-l1"></div>
+      </div>
+      <div class="tf-group">
+        <div class="tf-label">Service &amp; work mode (Layer 2) <span>Narrow by helpline, shelter, survivor legal aid, MHPSS, prevention, policy, research, or funding</span></div>
+        <div class="tf-chips" id="tags-l2"></div>
+      </div>
+      <div class="active-bar" id="active-tags" hidden></div>
+    </div>
+
+    <div class="controls controls-r3">
       <div class="field"><label for="q">Search</label><input id="q" type="search" placeholder="Name, country, contact, NGO or keyword" autocomplete="off"></div>
-      <div class="field"><label for="f-type">Platform type</label><select id="f-type"><option value="">All types</option></select></div>
+      <div class="field"><label for="f-type">Type / Role</label><select id="f-type"><option value="">All types</option></select></div>
       <div class="field"><label for="f-lang">Language</label><select id="f-lang"><option value="">All languages</option></select></div>
+      <div class="field"><label for="f-status">Activity</label><select id="f-status"><option value="">All statuses</option><option value="Active">Active</option><option value="Unknown">Unknown</option></select></div>
       <div class="field"><label for="f-rel">Relevance</label><select id="f-rel"><option value="">All</option><option value="High">High</option><option value="Medium">Medium</option></select></div>
       <div class="actions">
         <button class="btn btn-p" id="csv" type="button">Export CSV</button>
@@ -416,10 +454,10 @@ footer{font-size:.875rem}
       <h2>About the directory</h2>
     </div>
     <div class="method">
-      <div class="col"><h3>Sources and verification</h3><p>Records include source links and verification labels. Information can change; please check the sources and contact details before use.</p></div>
-      <div class="col"><h3>Followers</h3><p>Creator follower counts come from pages that could be opened without signing in. A blank count means the platform hid it; nothing was estimated.</p></div>
-      <div class="col"><h3>Unknown contact</h3><p>No public email or contact form was found. Reach these through the channel icons, by direct message.</p></div>
-      <p class="note"><b>Before outreach:</b> confirm the organisation’s current work and preferred contact channel. Coordinate with your team to avoid duplicate messages.</p>
+      <div class="col"><h3>Unified R3 standard</h3><p>One global inclusion bar applies across all 11 regions: explicit, dedicated work on anti-GBV, anti-sexual violence, or child sexual abuse &amp; exploitation (CSAE). General legal aid, broad humanitarian relief, and lifestyle influencers are excluded.</p></div>
+      <div class="col"><h3>Controlled vocabulary</h3><p>All thematic tags map strictly to 18 standard values: 10 Layer 1 core issue tags (at least one required per record) and 8 Layer 2 service/work mode modifiers. Free-form tags are prohibited.</p></div>
+      <div class="col"><h3>Verification &amp; privacy</h3><p>Every record cites pages opened and verified on its snapshot date. Contacts are official generic emails or public contact URLs only — never personal emails or phone numbers. Sites protected by anti-bot/403 walls are retained rather than treated as dead.</p></div>
+      <p class="note"><b>Before reaching out:</b> check the linked source pages for current programmes, operating status, and preferred contact channel. Pruned baseline records and QA audit notes are archived transparently in the repository.</p>
     </div>
     
   </div>
@@ -437,11 +475,11 @@ footer{font-size:.875rem}
 const DATA = __DATA__;
 const REGIONS = __REGIONS__;
 const TABS = [
-  {id:"", label:"All", note:"Every record across all four kinds."},
-  {id:"KOL & Creators", label:"KOL & Creators", note:"Individual creators, journalists and public voices with 10,000+ followers. One person decides, so a direct message is usually the quickest route."},
-  {id:"NGOs & Advocacy", label:"NGOs & Advocacy", note:"Women’s rights, GBV service providers, humanitarian and advocacy organisations. Ask their communications lead to reshare."},
-  {id:"Magazines & Media", label:"Magazines & Media", note:"Digital publications and newsrooms. Pitch the named editor where one is listed."},
-  {id:"Podcasts & Newsletters", label:"Podcasts & Newsletters", note:"Audio shows and email newsletters that cover gender-based violence and could feature the work."},
+  {id:"", label:"All", note:"Every verified record across all four categories."},
+  {id:"Activists & Advocates", label:"Activists & Advocates", note:"Frontline activists, survivor advocates, specialized lawyers, scholars, investigative journalists, and founders whose core work is anti-GBV, anti-sexual violence, or CSAE prevention."},
+  {id:"NGOs & Advocacy", label:"NGOs & Advocacy", note:"Dedicated anti-GBV, rape crisis, CSAE prevention, shelter, helpline, survivor legal aid, anti-trafficking, and coalition organisations."},
+  {id:"Magazines & Media", label:"Magazines & Media", note:"Specialist publications, investigative desks, peer-reviewed journals, and femicide observatories focused on GBV, sexual violence, or CSAE."},
+  {id:"Podcasts & Newsletters", label:"Podcasts & Newsletters", note:"Specialist podcasts and newsletters dedicated to GBV, sexual violence, or CSAE prevention and survivor support."},
 ];
 const ICON = {facebook:"assets/icons/facebook.svg", instagram:"assets/icons/instagram.svg",
   x:"assets/icons/x.svg", youtube:"assets/icons/youtube.svg", linkedin:"assets/icons/linkedin.svg", bluesky:"assets/icons/bluesky.svg"};
@@ -462,10 +500,32 @@ const GLOBE = '<svg viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-widt
 const MAIL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6l8.5 7 8.5-7"/></svg>';
 const ARROW = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>';
 const CHECK = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8.5l3 3 7-7"/></svg>';
-const HOT = new Set(["GBV","Palestine"]);
+const LAYER1_TAGS = [
+  "Domestic & Intimate Partner Violence",
+  "Sexual Violence & Rape Crisis",
+  "Child Sexual Abuse & Exploitation (CSAE)",
+  "Tech-Facilitated GBV (TFGBV)",
+  "Sexual Harassment",
+  "Conflict-Related Sexual Violence (CRSV)",
+  "Harmful Practices (FGM & Child Marriage)",
+  "Trafficking & Sexual Exploitation",
+  "Femicide",
+  "GBV (Cross-cutting)"
+];
+const LAYER2_TAGS = [
+  "Crisis Helpline",
+  "Shelter & Safe House",
+  "Survivor Legal Aid",
+  "Medical & Psychosocial (MHPSS)",
+  "Prevention & Education",
+  "Policy & Legal Reform",
+  "Research & Data",
+  "Funding & Grants"
+];
+const L1_SET = new Set(LAYER1_TAGS);
 const PAGE = 60;
 
-const state = {tab:"", q:"", region:"", type:"", lang:"", rel:"", shown:PAGE};
+const state = {tab:"", q:"", region:"", type:"", lang:"", status:"", rel:"", tags:[], shown:PAGE};
 const $ = s => document.querySelector(s);
 const esc = s => String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt = n => n>=1e6 ? (n/1e6).toFixed(n>=1e7?0:1).replace(/\.0$/,"")+"M" : n>=1e3 ? Math.round(n/1e3)+"K" : String(n);
@@ -479,13 +539,13 @@ function typeOptions(){
 }
 
 function kpis(){
-  const total=DATA.length, kols=DATA.filter(d=>d.category_tab==="KOL & Creators").length;
+  const total=DATA.length, kols=DATA.filter(d=>d.category_tab==="Activists & Advocates").length;
   const contact=DATA.filter(d=>d.contact_channel&&d.contact_channel!=="Unknown").length;
-  const named=DATA.filter(d=>d.category_tab!=="KOL & Creators"&&d.contact_person&&d.contact_person!=="Unknown").length;
+  const named=DATA.filter(d=>d.category_tab!=="Activists & Advocates"&&d.contact_person&&d.contact_person!=="Unknown").length;
   const regions=new Set(DATA.map(d=>d.region_id)).size;
   $("#kpis").innerHTML=[
-    [total,"","Outreach targets",`across ${regions} of 11 regions`],
-    [kols,"","Creators","10K+ followers, GBV and women’s rights"],
+    [total,"","Verified records",`across ${regions} of 11 regions`],
+    [kols,"","Activists & advocates","GBV, sexual violence & CSAE"],
     [DATA.length-kols,"","Organisations and media",`${named} with a named contact`],
     [contact,"","Public contact","email or contact page found"],
   ].map(([v,s,k,n])=>`<div class="kpi"><div class="v">${v}<small>${s}</small></div><div class="k">${k}</div><div class="n">${n}</div></div>`).join("");
@@ -494,8 +554,10 @@ function kpis(){
 function match(d, skip){
   if(skip!=="tab" && state.tab && d.category_tab!==state.tab) return false;
   if(skip!=="region" && state.region && String(d.region_id)!==state.region) return false;
+  if(skip!=="tags" && state.tags.length && !state.tags.every(t=>d.thematic_tags.includes(t))) return false;
   if(state.type && d.platform_type!==state.type) return false;
   if(state.lang && !d.languages.includes(state.lang)) return false;
+  if(state.status && d.activity_status!==state.status) return false;
   if(state.rel && d.relevance_score!==state.rel) return false;
   if(state.q){
     const hay=[d.platform_name,d.country_or_scope,d.platform_type,d.category_tab,d.why_relevant,d.contact_channel,d.contact_person,d.ngo_affinity,
@@ -505,7 +567,7 @@ function match(d, skip){
   return true;
 }
 
-const CATEGORY_COLOR = {"KOL & Creators":"#a43c12", "NGOs & Advocacy":"#176047", "Magazines & Media":"#384e9c", "Podcasts & Newsletters":"#783c86"};
+const CATEGORY_COLOR = {"Activists & Advocates":"#a43c12", "NGOs & Advocacy":"#176047", "Magazines & Media":"#384e9c", "Podcasts & Newsletters":"#783c86"};
 function tabs(){
   const pool=DATA.filter(d=>match(d,"tab"));
   const cnt={}; pool.forEach(d=>cnt[d.category_tab]=(cnt[d.category_tab]||0)+1);
@@ -513,6 +575,28 @@ function tabs(){
   $("#tab-note").textContent=TABS.find(t=>t.id===state.tab).note;
 }
 
+function tagFilters(){
+  const pool=DATA.filter(d=>match(d,"tags"));
+  const cnt={};
+  pool.forEach(d=>(d.thematic_tags||[]).forEach(t=>cnt[t]=(cnt[t]||0)+1));
+  const mk=(t,isL1)=>{
+    const on=state.tags.includes(t);
+    const c=cnt[t]||0;
+    return `<button type="button" class="tchip${isL1?" l1":""}${on?" on":""}${!c&&!on?" zero":""}" data-tag="${esc(t)}" aria-pressed="${on}">${esc(t)}<span class="tc">${c}</span></button>`;
+  };
+  $("#tags-l1").innerHTML=LAYER1_TAGS.map(t=>mk(t,true)).join("");
+  $("#tags-l2").innerHTML=LAYER2_TAGS.map(t=>mk(t,false)).join("");
+  const bar=$("#active-tags");
+  if(!state.tags.length){bar.hidden=true; bar.innerHTML=""; return;}
+  bar.hidden=false;
+  bar.innerHTML=`<span class="ab-label">Active tags (AND):</span>`+state.tags.map(t=>`<button type="button" class="tchip on" data-tag="${esc(t)}" title="Remove tag">${esc(t)} ×</button>`).join("")+`<button type="button" class="linkbtn" id="clear-tags" style="min-height:28px;margin-left:6px"><span class="u">Clear tags</span></button>`;
+  $("#clear-tags").onclick=()=>{state.tags=[]; refresh();};
+}
+function toggleTag(t){
+  const i=state.tags.indexOf(t);
+  if(i>=0) state.tags.splice(i,1); else state.tags.push(t);
+  refresh();
+}
 function regionList(){
   const pool=DATA.filter(d=>match(d,"region"));
   const cnt={}; pool.forEach(d=>cnt[d.region_id]=(cnt[d.region_id]||0)+1);
@@ -529,7 +613,7 @@ function initials(n){
   return ((w[0]||"?")[0]+(w.length>1?w[w.length-1][0]:"")).toUpperCase();
 }
 function avatar(d, name){
-  const isKol=d.category_tab==="KOL & Creators";
+  const isKol=d.category_tab==="Activists & Advocates";
   if(!isKol && !d.avatar_url) return "";
   const ini=esc(initials(name));
   const img=d.avatar_url?`<img src="${esc(d.avatar_url)}" alt="" width="44" height="44" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`:"";
@@ -580,7 +664,7 @@ function contact(d, name){
 
 function row(d){
   const {name,handle}=splitName(d.platform_name);
-  const isKol=d.category_tab==="KOL & Creators";
+  const isKol=d.category_tab==="Activists & Advocates";
   const meta=`${isKol?"":`<span class="ty">${esc(d.platform_type)}</span><br>`}${esc(d.country_or_scope)} · ${d.languages.map(l=>esc(l.toUpperCase())).join(", ")}`;
   return `<tr>
     <td class="c-name"><div class="who">${avatar(d,name)}<div>
@@ -589,9 +673,9 @@ function row(d){
       ${d._followers?`<span class="fol">${fmt(d._followers)} followers</span>`:""}
     </div></div></td>
     <td class="c-rgn"><div class="rgn"><span class="no">${String(d.region_id).padStart(2,"0")}</span>${esc((REGIONS.find(r=>r.id===d.region_id)||{}).name||d.region_name)}</div></td>
-    <td class="c-fit"><div class="tags">${d.thematic_tags.map(t=>`<span class="tag${HOT.has(t)?" hot":""}">${esc(t)}</span>`).join("")}</div>
+    <td class="c-fit"><div class="tags">${d.thematic_tags.map(t=>`<button type="button" class="tag-btn${L1_SET.has(t)?" l1":""}${state.tags.includes(t)?" on":""}" data-tag="${esc(t)}" title="Filter by ${esc(t)}">${esc(t)}</button>`).join("")}</div>
       <div class="rel${d.relevance_score==="High"?"":" m"}"><i></i>${esc(d.relevance_score)}</div></td>
-    <td class="c-why"><div class="why">${esc(d.why_relevant)}</div>${d.ngo_affinity?`<div class="aff"><b>NGO link</b> · ${esc(d.ngo_affinity)}</div>`:""}</td>
+    <td class="c-why"><div class="why">${esc(d.why_relevant)}</div>${d.ngo_affinity?`<div class="aff"><b>Affiliation</b> · ${esc(d.ngo_affinity)}</div>`:""}${(d.source_urls&&d.source_urls[0])?`<a class="u source-link" href="${esc(d.source_urls[0])}" target="_blank" rel="noopener">Source ↗</a>`:""}</td>
     <td class="c-ch">${channels(d)}</td>
     <td class="c-ct"><div class="ct">${contact(d,name)}</div></td>
     <td class="c-st"><span class="st${d.verification_label==="Verified"?"":" rep"}">${d.verification_label==="Verified"?CHECK:""}${esc(d.verification_label)}</span><div class="pm"><span style="white-space:nowrap">${esc(d.verified_at)}</span></div></td>
@@ -600,7 +684,7 @@ function row(d){
 
 function sorted(rows){
   // Creators: biggest audience first; others keep the dataset order (region, then name).
-  if(state.tab==="KOL & Creators") return rows.slice().sort((a,b)=>b._followers-a._followers);
+  if(state.tab==="Activists & Advocates") return rows.slice().sort((a,b)=>b._followers-a._followers);
   return rows;
 }
 
@@ -612,7 +696,7 @@ function render(){
   $("#rows").innerHTML=vis.map(row).join("");
   $("#more").hidden=rows.length<=vis.length;
   $("#more-btn").textContent=`Show ${Math.min(PAGE,rows.length-vis.length)} more`;
-  tabs(); regionList();
+  tabs(); regionList(); tagFilters();
 }
 function refresh(){state.shown=PAGE; render();}
 
@@ -633,15 +717,18 @@ function exportCSV(){
 $("#csv").onclick=exportCSV; $("#csv-top").onclick=exportCSV;
 $("#json").onclick=()=>download("platforms.json",JSON.stringify(sorted(DATA.filter(d=>match(d))).map(strip),null,2),"application/json");
 function reset(){
-  Object.assign(state,{q:"",region:"",type:"",lang:"",rel:""});
-  ["#q","#f-lang","#f-rel"].forEach(s=>$(s).value=""); typeOptions(); refresh();
+  Object.assign(state,{q:"",region:"",type:"",lang:"",status:"",rel:"",tags:[]});
+  ["#q","#f-lang","#f-status","#f-rel"].forEach(s=>$(s).value=""); typeOptions(); refresh();
 }
 $("#reset").onclick=reset; $("#reset2").onclick=reset;
 $("#more-btn").onclick=()=>{state.shown+=PAGE; render();};
 $("#q").oninput=e=>{state.q=e.target.value.trim();refresh();};
 $("#f-type").onchange=e=>{state.type=e.target.value;refresh();};
 $("#f-lang").onchange=e=>{state.lang=e.target.value;refresh();};
+$("#f-status").onchange=e=>{state.status=e.target.value;refresh();};
 $("#f-rel").onchange=e=>{state.rel=e.target.value;refresh();};
+$("#tag-filters").onclick=e=>{const b=e.target.closest("[data-tag]"); if(b) toggleTag(b.dataset.tag);};
+$("#rows").onclick=e=>{const b=e.target.closest(".tag-btn[data-tag]"); if(b) toggleTag(b.dataset.tag);};
 function setTab(t){state.tab=t; typeOptions(); refresh();}
 $("#tabs").onclick=e=>{const b=e.target.closest(".tab"); if(b) setTab(b.dataset.t);};
 $("#tabs").onkeydown=e=>{
@@ -651,10 +738,11 @@ $("#tabs").onkeydown=e=>{
 };
 document.querySelectorAll("[data-jump]").forEach(a=>a.addEventListener("click",()=>setTab(a.dataset.jump)));
 $("#region-list").onclick=e=>{const b=e.target.closest(".rg"); if(!b) return; state.region=b.dataset.r; refresh();};
-const SLUG={kol:"KOL & Creators",ngo:"NGOs & Advocacy",media:"Magazines & Media",podcasts:"Podcasts & Newsletters"};
+const SLUG={activists:"Activists & Advocates",kol:"Activists & Advocates",ngo:"NGOs & Advocacy",media:"Magazines & Media",podcasts:"Podcasts & Newsletters"};
 const qs=new URLSearchParams(location.search);
 if(SLUG[qs.get("tab")]) state.tab=SLUG[qs.get("tab")];
 if(/^\d+$/.test(qs.get("region")||"")) state.region=qs.get("region");
+if(qs.get("tag")) state.tags=qs.get("tag").split(",").map(s=>s.trim()).filter(Boolean);
 typeOptions(); kpis(); render(); $("#foot-count").textContent=DATA.length;
 </script>
 </body>
@@ -668,15 +756,15 @@ regions = [
     {"id": 4, "name": "Southeast Asia"},
     {"id": 5, "name": "East Asia"},
     {"id": 6, "name": "Central Asia"},
-    {"id": 7, "name": "MENA, incl. Palestine"},
+    {"id": 7, "name": "Middle East and North Africa (MENA)"},
     {"id": 8, "name": "Sub-Saharan Africa"},
-    {"id": 9, "name": "Latin America & Caribbean"},
+    {"id": 9, "name": "Latin America and the Caribbean"},
     {"id": 10, "name": "Oceania"},
-    {"id": 11, "name": "International & Global"},
+    {"id": 11, "name": "International and Global Networks"},
 ]
 
 verified = sum(1 for p in platforms if p.get("verification_label") == "Verified")
-kols = sum(1 for p in platforms if p.get("category_tab") == "KOL & Creators")
+kols = sum(1 for p in platforms if p.get("category_tab") == "Activists & Advocates")
 html = (HTML.replace("__DATA__", payload)
             .replace("__REGIONS__", json.dumps(regions, ensure_ascii=False))
             .replace("__TODAY__", today)
@@ -696,4 +784,4 @@ for f in ("platforms.json", "platforms.csv"):
     src = os.path.join(ROOT, "data", f)
     if os.path.exists(src):
         shutil.copy(src, os.path.join(SITE, f))
-print("wrote site/index.html", len(html), "bytes;", len(platforms), "records;", kols, "creators")
+print("wrote site/index.html", len(html), "bytes;", len(platforms), "records;", kols, "activists & advocates")

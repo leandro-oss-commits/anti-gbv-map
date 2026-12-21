@@ -1,0 +1,5170 @@
+[
+  {
+    "id": "r3-sv-row-amrai-pari-we-can-bangladesh",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "Bangladesh",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Amrai Pari (WE CAN Bangladesh)",
+    "platform_type": "National Anti-GBV Alliance",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "website_url": "https://wecan-bd.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Broad Bangladeshi civil society alliance mobilizing communities to end domestic and sexual violence.",
+    "contact_channel": "https://wecan-bd.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://wecan-bd.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-bnwla-bangladesh-national-woman-lawyers-associat",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "Bangladesh",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "BNWLA (Bangladesh National Woman Lawyers' Association)",
+    "platform_type": "Survivor Legal Aid & Shelter",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "bn",
+      "en"
+    ],
+    "website_url": "https://bnwla-bd.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Survivor Legal Aid",
+      "Shelter & Safe House",
+      "Trafficking & Sexual Exploitation"
+    ],
+    "why_relevant": "Major Bangladeshi association providing legal representation, shelter homes, and rescue for survivors of rape, acid violence, and trafficking.",
+    "contact_channel": "info@bnwla-bd.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://bnwla-bd.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-aarambh-india",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "India",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Aarambh India",
+    "platform_type": "CSAE Portal & Prevention NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "hi"
+    ],
+    "website_url": "https://aarambhindia.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Tech-Facilitated GBV (TFGBV)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Indian initiative running a child sexual abuse prevention resource portal and online CSAM reporting hotline.",
+    "contact_channel": "https://aarambhindia.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://aarambhindia.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-arpan",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "India",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Arpan",
+    "platform_type": "CSAE Prevention & Therapy NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "hi",
+      "mr"
+    ],
+    "website_url": "https://www.arpan.org.in/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Mumbai-based specialist NGO providing therapy for child survivors of sexual abuse, personal safety education in schools, and policy advocacy across India.",
+    "contact_channel": "info@arpan.org.in",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.arpan.org.in/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-enfold-proactive-health-trust",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "India",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Enfold Proactive Health Trust",
+    "platform_type": "CSAE Recovery & Prevention NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "kn"
+    ],
+    "website_url": "https://enfoldindia.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Bengaluru-based trust founded by doctors offering psychosocial support to child survivors under POCSO, training police/judiciary, and personal safety education.",
+    "contact_channel": "info@enfoldindia.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://enfoldindia.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-international-foundation-for-crime-prevention-an",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "India",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "International Foundation for Crime Prevention and Victim Care (PCVC)",
+    "platform_type": "Crisis Helpline & Recovery NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "ta"
+    ],
+    "website_url": "https://pcvconline.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Chennai-based NGO operating the Dhwani 24/7 helpline and rehabilitation services for survivors of domestic, sexual, and burn violence.",
+    "contact_channel": "https://pcvconline.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://pcvconline.org/",
+      "https://www.pcvconline.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-prajwala",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "India",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Prajwala",
+    "platform_type": "Anti-Trafficking & Shelter NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "te",
+      "hi"
+    ],
+    "website_url": "https://prajwalaindia.com/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Trafficking & Sexual Exploitation",
+      "Shelter & Safe House",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Hyderabad-based NGO rescuing and rehabilitating survivors of sex trafficking and sexual exploitation through shelters and therapeutic care.",
+    "contact_channel": "https://prajwalaindia.com/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://prajwalaindia.com/",
+      "https://www.prajwalaindia.com/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-rahi-foundation-recovering-and-healing-from-ince",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "India",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "RAHI Foundation (Recovering and Healing from Incest)",
+    "platform_type": "CSAE & MHPSS NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "hi"
+    ],
+    "website_url": "https://www.rahifoundation.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Pioneering Indian organization dedicated exclusively to counseling, support groups, and healing spaces for women survivors of incest and child sexual abuse.",
+    "contact_channel": "https://www.rahifoundation.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.rahifoundation.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-sakshi",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "India",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Sakshi",
+    "platform_type": "Prevention & Legal Reform NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "hi"
+    ],
+    "website_url": "https://sakshi.org.in/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Sexual Harassment",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Rights-based Indian NGO behind landmark Vishakha and Sakshi PILs on workplace sexual harassment and child sexual abuse law reform.",
+    "contact_channel": "info@sakshi.org.in",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://sakshi.org.in/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-tulir-centre-for-the-prevention-and-healing-of-c",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "India",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Tulir (Centre for the Prevention and Healing of Child Sexual Abuse)",
+    "platform_type": "CSAE Healing Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "ta"
+    ],
+    "website_url": "https://www.tulir.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Chennai-based specialist centre working on prevention, healing, and professional training on child sexual abuse.",
+    "contact_channel": "https://www.tulir.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.tulir.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-antardristi-nepal",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "Nepal",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Antardristi Nepal",
+    "platform_type": "CSAE Recovery & Prevention",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ne",
+      "en"
+    ],
+    "website_url": "https://antardristi.com.np/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Nepali organization dedicated exclusively to preventing child sexual abuse and supporting child survivors with psychosocial recovery.",
+    "contact_channel": "info@antardristi.com.np",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://antardristi.com.np/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-cwin-nepal-1098-helpline",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "Nepal",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "CWIN Nepal (1098 Helpline)",
+    "platform_type": "CSAE Helpline & Shelter",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ne",
+      "en"
+    ],
+    "website_url": "https://cwin.org.np/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline",
+      "Shelter & Safe House"
+    ],
+    "why_relevant": "Nepali child rights organization operating the 1098 child helpline, transit homes, and psychosocial recovery for sexually abused and exploited children.",
+    "contact_channel": "https://cwin.org.np/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://cwin.org.np/",
+      "https://www.cwin.org.np/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-cwish-nepal",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "Nepal",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "CWISH Nepal",
+    "platform_type": "CSAE Protection NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ne",
+      "en"
+    ],
+    "website_url": "https://www.cwish.org.np/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Nepali NGO protecting children from sexual abuse, exploitative labour, and violence through rescue and legal advocacy.",
+    "contact_channel": "info@cwish.org.np",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.cwish.org.np/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-national-women-commission-nepal-1145-helpline",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "Nepal",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "National Women Commission Nepal (1145 Helpline)",
+    "platform_type": "Statutory Crisis Helpline",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ne",
+      "en"
+    ],
+    "website_url": "https://nwchelpline.gov.np/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Crisis Helpline",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "24/7 toll-free national helpline in Nepal coordinating emergency rescue, safe shelter referrals, legal aid, and psychosocial support for GBV and sexual violence survivors.",
+    "contact_channel": "https://nwchelpline.gov.np/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://nwchelpline.gov.np/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-tpo-nepal-transcultural-psychosocial-organizatio",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "Nepal",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "TPO Nepal (Transcultural Psychosocial Organization)",
+    "platform_type": "MHPSS NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ne",
+      "en"
+    ],
+    "website_url": "https://www.tponepal.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Conflict-Related Sexual Violence (CRSV)"
+    ],
+    "why_relevant": "Nepali psychosocial organization providing trauma-informed mental health care including to GBV and conflict survivors.",
+    "contact_channel": "https://www.tponepal.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.tponepal.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-roshni-helpline",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "Pakistan",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Roshni Helpline",
+    "platform_type": "Child Protection Helpline",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "ur"
+    ],
+    "website_url": "https://roshnihelpline.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "Pakistani helpline supporting missing and sexually abused children and families.",
+    "contact_channel": "mail@roshnihelpline.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://roshnihelpline.org/",
+      "https://www.roshnihelpline.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-sahil",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "Pakistan",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Sahil",
+    "platform_type": "CSAE Protection & Research NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "ur"
+    ],
+    "website_url": "https://sahil.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Research & Data",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Leading Pakistani NGO dedicated to combating child sexual abuse, publishing the annual Cruel Numbers report, and providing legal aid and counseling.",
+    "contact_channel": "info@sahil.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://sahil.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-saievac-south-asia-initiative-to-end-violence-ag",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "South Asia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "SAIEVAC (South Asia Initiative to End Violence Against Children)",
+    "platform_type": "Regional CSAE Apex Body",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://saievac.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Policy & Legal Reform",
+      "Harmful Practices (FGM & Child Marriage)"
+    ],
+    "why_relevant": "SAARC apex body coordinating eight South Asian countries to end child sexual abuse, exploitation, and violence against children.",
+    "contact_channel": "https://saievac.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://saievac.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-centre-for-equality-and-justice-cej",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "Sri Lanka",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Centre for Equality and Justice (CEJ)",
+    "platform_type": "Feminist Advocacy & Anti-GBV NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "si",
+      "ta"
+    ],
+    "website_url": "https://www.cejsrilanka.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Tech-Facilitated GBV (TFGBV)",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Sri Lankan feminist NGO working on sexual and gender-based violence, conflict-affected survivors, and legal accountability.",
+    "contact_channel": "https://www.cejsrilanka.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.cejsrilanka.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-ecpat-sri-lanka-peace",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "Sri Lanka",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "ECPAT Sri Lanka (PEaCE)",
+    "platform_type": "CSAE Protection NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "si",
+      "ta"
+    ],
+    "website_url": "https://ecpat.lk/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Trafficking & Sexual Exploitation",
+      "Prevention & Education"
+    ],
+    "why_relevant": "National ECPAT affiliate in Sri Lanka protecting children from commercial sexual exploitation, online abuse, and sexual violence.",
+    "contact_channel": "https://ecpat.lk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://ecpat.lk/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-aple-cambodia-action-pour-les-enfants",
+    "continent": "Asia",
+    "region_id": 4,
+    "region_name": "Southeast Asia",
+    "country_or_scope": "Cambodia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "APLE Cambodia (Action Pour Les Enfants)",
+    "platform_type": "CSAE Protection & Legal Aid",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "km",
+      "en"
+    ],
+    "website_url": "https://aplecambodia.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Survivor Legal Aid",
+      "Trafficking & Sexual Exploitation"
+    ],
+    "why_relevant": "Cambodian NGO protecting children from sexual abuse and exploitation through investigation support, legal representation, and victim recovery.",
+    "contact_channel": "https://aplecambodia.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://aplecambodia.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-licadho",
+    "continent": "Asia",
+    "region_id": 4,
+    "region_name": "Southeast Asia",
+    "country_or_scope": "Cambodia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "LICADHO",
+    "platform_type": "Human Rights & Survivor Support",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "km",
+      "en"
+    ],
+    "website_url": "https://www.licadho-cambodia.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Survivor Legal Aid",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Cambodian human rights organization providing medical intervention and legal representation including to survivors of sexual and gender-based violence.",
+    "contact_channel": "https://www.licadho-cambodia.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.licadho-cambodia.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-ecpat-indonesia",
+    "continent": "Asia",
+    "region_id": 4,
+    "region_name": "Southeast Asia",
+    "country_or_scope": "Indonesia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "ECPAT Indonesia",
+    "platform_type": "CSAE Protection NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "id",
+      "en"
+    ],
+    "website_url": "https://ecpatindonesia.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Trafficking & Sexual Exploitation",
+      "Tech-Facilitated GBV (TFGBV)"
+    ],
+    "why_relevant": "Indonesian coalition dedicated to ending child sexual exploitation and abuse, including online exploitation.",
+    "contact_channel": "https://ecpatindonesia.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://ecpatindonesia.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-lbh-apik-indonesia-network",
+    "continent": "Asia",
+    "region_id": 4,
+    "region_name": "Southeast Asia",
+    "country_or_scope": "Indonesia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "LBH APIK Indonesia (Network)",
+    "platform_type": "Survivor Legal Aid Network",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "id"
+    ],
+    "website_url": "https://lbhapik.or.id/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Survivor Legal Aid",
+      "Domestic & Intimate Partner Violence",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "National network of Indonesian women's legal aid associations providing free legal assistance and counseling for survivors of sexual and domestic violence.",
+    "contact_channel": "https://lbhapik.or.id/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://lbhapik.or.id/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-women-s-crisis-centre-wcc-jombang",
+    "continent": "Asia",
+    "region_id": 4,
+    "region_name": "Southeast Asia",
+    "country_or_scope": "Indonesia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Women's Crisis Centre (WCC) Jombang",
+    "platform_type": "Women's Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "id"
+    ],
+    "website_url": "https://wccjombang.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Survivor Legal Aid",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "East Java women's crisis centre providing legal and psychological support to women and children surviving sexual violence.",
+    "contact_channel": "https://wccjombang.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://wccjombang.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-yayasan-kakak-solo",
+    "continent": "Asia",
+    "region_id": 4,
+    "region_name": "Southeast Asia",
+    "country_or_scope": "Indonesia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Yayasan Kakak (Solo)",
+    "platform_type": "CSAE Prevention & Support",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "id"
+    ],
+    "website_url": "https://yayasankakak.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Indonesian NGO focusing on preventing child sexual abuse and assisting child survivors in Central Java.",
+    "contact_channel": "https://yayasankakak.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://yayasankakak.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-all-women-s-action-society-awam",
+    "continent": "Asia",
+    "region_id": 4,
+    "region_name": "Southeast Asia",
+    "country_or_scope": "Malaysia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "All Women's Action Society (AWAM)",
+    "platform_type": "Crisis Helpline & Advocacy NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "ms"
+    ],
+    "website_url": "https://www.awam.org.my/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Sexual Harassment",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Malaysian feminist NGO operating the Telenita helpline offering free confidential counseling and legal information to survivors of sexual assault and harassment.",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.awam.org.my/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-ps-the-children-protect-and-save-the-children",
+    "continent": "Asia",
+    "region_id": 4,
+    "region_name": "Southeast Asia",
+    "country_or_scope": "Malaysia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "PS The Children (Protect and Save the Children)",
+    "platform_type": "CSAE Prevention & Recovery NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "ms"
+    ],
+    "website_url": "https://www.psthechildren.org.my/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Malaysian NGO dedicated exclusively to preventing child sexual abuse and providing therapeutic recovery for child survivors.",
+    "contact_channel": "https://www.psthechildren.org.my/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.psthechildren.org.my/",
+      "https://psthechildren.org.my/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-sabah-women-s-action-resource-group-sawo",
+    "continent": "Asia",
+    "region_id": 4,
+    "region_name": "Southeast Asia",
+    "country_or_scope": "Malaysia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Sabah Women's Action-Resource Group (SAWO)",
+    "platform_type": "Crisis Centre & Shelter",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "ms"
+    ],
+    "website_url": "https://www.sawo.org.my/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Shelter & Safe House",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "Sabah-based NGO running a crisis helpline, shelter referrals, and counseling for survivors of domestic and sexual violence.",
+    "contact_channel": "https://www.sawo.org.my/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.sawo.org.my/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-child-protection-network-foundation-cpn",
+    "continent": "Asia",
+    "region_id": 4,
+    "region_name": "Southeast Asia",
+    "country_or_scope": "Philippines",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Child Protection Network Foundation (CPN)",
+    "platform_type": "Hospital-Based Care Network",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "tl"
+    ],
+    "website_url": "https://www.childprotectionnetwork.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Supports Women and Child Protection Units (WCPUs) in Philippine public hospitals providing integrated care for sexual abuse survivors.",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.childprotectionnetwork.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-ecpat-philippines",
+    "continent": "Asia",
+    "region_id": 4,
+    "region_name": "Southeast Asia",
+    "country_or_scope": "Philippines",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "ECPAT Philippines",
+    "platform_type": "CSAE Protection NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "tl"
+    ],
+    "website_url": "https://ecpat.org.ph/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Trafficking & Sexual Exploitation",
+      "Tech-Facilitated GBV (TFGBV)"
+    ],
+    "why_relevant": "Philippine network working to end child sexual abuse and commercial sexual exploitation.",
+    "contact_channel": "info@ecpat.org.ph",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://ecpat.org.ph/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-lila-pilipina",
+    "continent": "Asia",
+    "region_id": 4,
+    "region_name": "Southeast Asia",
+    "country_or_scope": "Philippines",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "LILA Pilipina",
+    "platform_type": "CRSV Survivor Organization",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "tl"
+    ],
+    "website_url": "https://lilapilipina.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Organization of Filipino comfort women survivors advocating for justice, redress, and recognition of wartime sexual violence.",
+    "contact_channel": "https://lilapilipina.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://lilapilipina.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-stairway-foundation",
+    "continent": "Asia",
+    "region_id": 4,
+    "region_name": "Southeast Asia",
+    "country_or_scope": "Philippines",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Stairway Foundation",
+    "platform_type": "CSAE Prevention NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "tl"
+    ],
+    "website_url": "https://stairwayfoundation.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Philippine foundation running residential healing and prevention programs against child sexual abuse and online exploitation.",
+    "contact_channel": "https://stairwayfoundation.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://stairwayfoundation.org/",
+      "https://www.stairwayfoundation.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-ecpat-international",
+    "continent": "Asia",
+    "region_id": 4,
+    "region_name": "Southeast Asia",
+    "country_or_scope": "Thailand",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "ECPAT International",
+    "platform_type": "Global CSAE Network (HQ Thailand)",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://ecpat.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Trafficking & Sexual Exploitation",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Global network (should be Global region!)",
+    "contact_channel": "https://ecpat.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://ecpat.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-pavena-foundation-for-children-and-women",
+    "continent": "Asia",
+    "region_id": 4,
+    "region_name": "Southeast Asia",
+    "country_or_scope": "Thailand",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Pavena Foundation for Children and Women",
+    "platform_type": "Rescue & Crisis Support NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "th",
+      "en"
+    ],
+    "website_url": "https://www.pavenafoundation.or.th/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Trafficking & Sexual Exploitation",
+      "Crisis Helpline",
+      "Child Sexual Abuse & Exploitation (CSAE)"
+    ],
+    "why_relevant": "Thai foundation providing rescue, legal assistance, and shelter referrals for women and children surviving rape, trafficking, and abuse.",
+    "contact_channel": "https://www.pavenafoundation.or.th/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.pavenafoundation.or.th/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-against-child-abuse-aca",
+    "continent": "Asia",
+    "region_id": 5,
+    "region_name": "East Asia",
+    "country_or_scope": "Hong Kong",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Against Child Abuse (ACA)",
+    "platform_type": "Child Protection NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "website_url": "https://www.aca.org.hk/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Hong Kong organization operating a child protection hotline, counseling, and advocacy for survivors of child abuse including sexual abuse.",
+    "contact_channel": "https://www.aca.org.hk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.aca.org.hk/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-cease-crisis-centre-tung-wah-group-of-hospitals",
+    "continent": "Asia",
+    "region_id": 5,
+    "region_name": "East Asia",
+    "country_or_scope": "Hong Kong",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "CEASE Crisis Centre (Tung Wah Group of Hospitals)",
+    "platform_type": "24/7 Rape & DV Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "website_url": "https://ceasecrisis.tungwahcsd.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Crisis Helpline",
+      "Shelter & Safe House"
+    ],
+    "why_relevant": "Hong Kong 24-hour crisis centre providing hotline, emergency shelter, forensic/medical accompaniment, and counseling for sexual and domestic violence survivors.",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://ceasecrisis.tungwahcsd.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-end-child-sexual-abuse-foundation-ecsaf",
+    "continent": "Asia",
+    "region_id": 5,
+    "region_name": "East Asia",
+    "country_or_scope": "Hong Kong",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "End Child Sexual Abuse Foundation (ECSAF)",
+    "platform_type": "CSAE Prevention & Therapy NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "website_url": "https://www.ecsaf.org.hk/zh-hk/%e4%b8%bb%e9%a0%81/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Hong Kong charity providing psychological therapy for child survivors of sexual abuse and school-based prevention education.",
+    "contact_channel": "info@ecsaf.org.hk",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.ecsaf.org.hk/zh-hk/%e4%b8%bb%e9%a0%81/",
+      "https://www.ecsaf.org.hk/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-cure-time",
+    "continent": "Asia",
+    "region_id": 5,
+    "region_name": "East Asia",
+    "country_or_scope": "Japan",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Cure Time",
+    "platform_type": "Crisis Chat & Helpline",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ja",
+      "en"
+    ],
+    "website_url": "https://curetime.jp/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Japanese government-backed anonymous SNS/chat consultation service for survivors of sexual violence.",
+    "contact_channel": "https://curetime.jp/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://curetime.jp/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-sarc-tokyo-sexual-assault-relief-center-tokyo",
+    "continent": "Asia",
+    "region_id": 5,
+    "region_name": "East Asia",
+    "country_or_scope": "Japan",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "SARC Tokyo (Sexual Assault Relief Center Tokyo)",
+    "platform_type": "One-Stop Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ja",
+      "en"
+    ],
+    "website_url": "https://sarc-tokyo.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "One-stop sexual assault relief centre in Tokyo operating a 24/7 hotline, emergency medical accompaniment, forensic care, and counseling for survivors.",
+    "contact_channel": "https://sarc-tokyo.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://sarc-tokyo.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-tell-japan",
+    "continent": "Asia",
+    "region_id": 5,
+    "region_name": "East Asia",
+    "country_or_scope": "Japan",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "TELL Japan",
+    "platform_type": "Multilingual Crisis Lifeline",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "ja"
+    ],
+    "website_url": "https://telljp.com/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Operates Japan's English-language confidential crisis lifeline and counseling services supporting survivors of abuse and trauma.",
+    "contact_channel": "https://telljp.com/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://telljp.com/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-lantuun-dohio",
+    "continent": "Asia",
+    "region_id": 5,
+    "region_name": "East Asia",
+    "country_or_scope": "Mongolia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Lantuun Dohio",
+    "platform_type": "CSAE Protection NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "mn",
+      "en"
+    ],
+    "website_url": "https://lantuundohio.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Mongolian NGO protecting children from sexual abuse, trafficking, and domestic violence through safe community centres.",
+    "contact_channel": "info@lantuundohio.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://lantuundohio.org/",
+      "https://www.lantuundohio.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-korea-cyber-sexual-violence-response-center-kcsv",
+    "continent": "Asia",
+    "region_id": 5,
+    "region_name": "East Asia",
+    "country_or_scope": "South Korea",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Korea Cyber Sexual Violence Response Center (KCSVRC)",
+    "platform_type": "TFGBV & Sexual Violence Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "website_url": "https://www.cyber-lion.com/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Tech-Facilitated GBV (TFGBV)",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "South Korean specialist centre supporting survivors of digital sexual violence through takedown assistance, counseling, and legal accompaniment.",
+    "contact_channel": "https://www.cyber-lion.com/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.cyber-lion.com/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-women-s-emergency-hotline-1366-south-korea",
+    "continent": "Asia",
+    "region_id": 5,
+    "region_name": "East Asia",
+    "country_or_scope": "South Korea",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Women's Emergency Hotline 1366 (South Korea)",
+    "platform_type": "National Crisis Helpline",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "website_url": "https://women1366.kr/?menuno=222",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Crisis Helpline",
+      "Shelter & Safe House"
+    ],
+    "why_relevant": "South Korea's national 24/7 emergency hotline and regional centres for survivors of domestic violence, sexual violence, and trafficking.",
+    "contact_channel": "https://women1366.kr/?menuno=222",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://women1366.kr/?menuno=222",
+      "https://www.women1366.kr/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-women-s-human-rights-institute-of-korea-whrik-di",
+    "continent": "Asia",
+    "region_id": 5,
+    "region_name": "East Asia",
+    "country_or_scope": "South Korea",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Women's Human Rights Institute of Korea (WHRIK / Digital Sex Crime Victims Support Center)",
+    "platform_type": "National Support Institute",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "website_url": "https://www.stop.or.kr/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Trafficking & Sexual Exploitation",
+      "Tech-Facilitated GBV (TFGBV)",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "Operates South Korea's Digital Sex Crime Victims Support Center and coordinates support for sexual violence and trafficking survivors.",
+    "contact_channel": "https://www.stop.or.kr/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.stop.or.kr/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-ecpat-taiwan",
+    "continent": "Asia",
+    "region_id": 5,
+    "region_name": "East Asia",
+    "country_or_scope": "Taiwan",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "ECPAT Taiwan",
+    "platform_type": "CSAE Protection NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "website_url": "https://www.ecpat.org.tw/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Tech-Facilitated GBV (TFGBV)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Taiwanese NGO combating child sexual exploitation, online CSAM, and grooming through hotlines, education, and advocacy.",
+    "contact_channel": "https://www.ecpat.org.tw/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.ecpat.org.tw/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-taiwan-coalition-against-violence-tcav",
+    "continent": "Asia",
+    "region_id": 5,
+    "region_name": "East Asia",
+    "country_or_scope": "Taiwan",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Taiwan Coalition Against Violence (TCAV)",
+    "platform_type": "Anti-GBV Coalition",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "website_url": "https://www.tcav.org.tw/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Policy & Legal Reform",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Taiwanese coalition of NGOs advocating for legal reform and comprehensive survivor services for domestic and sexual violence.",
+    "contact_channel": "https://www.tcav.org.tw/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.tcav.org.tw/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-unfpa-eeca-one-stop-crisis-centres-gbv",
+    "continent": "Asia",
+    "region_id": 6,
+    "region_name": "Central Asia",
+    "country_or_scope": "Central Asia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "UNFPA EECA (One-Stop Crisis Centres & GBV)",
+    "platform_type": "Regional GBV Programme",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "ru"
+    ],
+    "website_url": "https://eeca.unfpa.org/en",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "GBV (Cross-cutting)",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "UNFPA regional office supporting One-Stop Crisis Centres and survivor-centred GBV services across Central Asia.",
+    "contact_channel": "https://eeca.unfpa.org/en",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://eeca.unfpa.org/en",
+      "https://eeca.unfpa.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-glori-foundation-kyrgyzstan",
+    "continent": "Asia",
+    "region_id": 6,
+    "region_name": "Central Asia",
+    "country_or_scope": "Kyrgyzstan",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "GLORI Foundation (Kyrgyzstan)",
+    "platform_type": "Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ky",
+      "ru",
+      "en"
+    ],
+    "website_url": "https://glori.kg/en/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Domestic & Intimate Partner Violence"
+    ],
+    "why_relevant": "Kyrgyz health and psychosocial organization partnering on One-Stop survivor care models.",
+    "contact_channel": "https://glori.kg/en/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://glori.kg/en/",
+      "https://glori.kg/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-league-of-women-lawyers-of-tajikistan",
+    "continent": "Asia",
+    "region_id": 6,
+    "region_name": "Central Asia",
+    "country_or_scope": "Tajikistan",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "League of Women Lawyers of Tajikistan",
+    "platform_type": "Survivor Legal Aid",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "tg",
+      "ru"
+    ],
+    "website_url": "https://lwl.tj/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Survivor Legal Aid",
+      "Domestic & Intimate Partner Violence"
+    ],
+    "why_relevant": "Tajik women lawyers association offering legal aid and representation to survivors of domestic and sexual violence.",
+    "contact_channel": "https://lwl.tj/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://lwl.tj/",
+      "https://www.lwl.tj/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-jiyan-foundation-for-human-rights",
+    "continent": "MENA",
+    "region_id": 7,
+    "region_name": "Middle East and North Africa (MENA)",
+    "country_or_scope": "Iraq",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Jiyan Foundation for Human Rights",
+    "platform_type": "CRSV & Trauma Rehabilitation",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "ar",
+      "ku"
+    ],
+    "website_url": "https://jiyan.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Operates rehabilitation centres across Iraq and Kurdistan providing mental health care and specialized trauma recovery for Yazidi and other survivors of ISIS conflict-related sexual violence.",
+    "contact_channel": "info@jiyan.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://jiyan.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-wchan-organization-for-victims-of-human-rights-v",
+    "continent": "MENA",
+    "region_id": 7,
+    "region_name": "Middle East and North Africa (MENA)",
+    "country_or_scope": "Iraq",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Wchan Organization for Victims of Human Rights Violations",
+    "platform_type": "Trauma Rehabilitation Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "ku",
+      "ar"
+    ],
+    "website_url": "https://wchan.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Iraqi Kurdistan-based organization offering medical, psychological, and legal rehabilitation for survivors of torture and conflict-related sexual violence.",
+    "contact_channel": "https://wchan.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://wchan.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-yazda",
+    "continent": "MENA",
+    "region_id": 7,
+    "region_name": "Middle East and North Africa (MENA)",
+    "country_or_scope": "Iraq",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Yazda",
+    "platform_type": "CRSV Advocacy & Survivor Support",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "ar",
+      "ku"
+    ],
+    "website_url": "https://www.yazda.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Supports Yazidi survivors of ISIS genocide and conflict-related sexual violence with psychosocial care, documentation, and justice advocacy.",
+    "contact_channel": "info@yazda.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.yazda.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-association-of-rape-crisis-centers-in-israel-arc",
+    "continent": "MENA",
+    "region_id": 7,
+    "region_name": "Middle East and North Africa (MENA)",
+    "country_or_scope": "Israel",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Association of Rape Crisis Centers in Israel (ARCCI)",
+    "platform_type": "Rape Crisis Coalition & Helpline",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "he",
+      "ar",
+      "en",
+      "ru"
+    ],
+    "website_url": "https://1202.org.il/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Umbrella organization for nine regional rape crisis centres in Israel operating 24/7 hotlines (including Arabic and religious-community lines), hospital accompaniment, and legal support.",
+    "contact_channel": "https://1202.org.il/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://1202.org.il/",
+      "https://www.1202.org.il/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-haifa-rape-crisis-center",
+    "continent": "MENA",
+    "region_id": 7,
+    "region_name": "Middle East and North Africa (MENA)",
+    "country_or_scope": "Israel",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Haifa Rape Crisis Center",
+    "platform_type": "Regional Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "he",
+      "ar",
+      "en"
+    ],
+    "website_url": "https://www.hrcc.org.il/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Northern Israel regional rape crisis centre supporting survivors of sexual assault and harassment with 24/7 hotlines and accompaniment.",
+    "contact_channel": "office@hrcc.org.il",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.hrcc.org.il/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-maslan-negev-rape-crisis-center",
+    "continent": "MENA",
+    "region_id": 7,
+    "region_name": "Middle East and North Africa (MENA)",
+    "country_or_scope": "Israel",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Maslan (Negev Rape Crisis Center)",
+    "platform_type": "Regional Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "he",
+      "ar",
+      "en"
+    ],
+    "website_url": "https://maslan.org.il/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Southern Israel regional rape crisis centre providing 24/7 crisis support, hospital accompaniment, and prevention education.",
+    "contact_channel": "https://maslan.org.il/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://maslan.org.il/",
+      "https://www.maslan.org.il/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-cldh-rehabilitation-centre-lebanon",
+    "continent": "MENA",
+    "region_id": 7,
+    "region_name": "Middle East and North Africa (MENA)",
+    "country_or_scope": "Lebanon",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "CLDH — Rehabilitation Centre (Lebanon)",
+    "platform_type": "MHPSS & Legal Rehabilitation",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ar",
+      "fr",
+      "en"
+    ],
+    "website_url": "https://www.cldh-lebanon.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Provides psychological and legal rehabilitation to survivors of torture and severe abuse in Lebanon.",
+    "contact_channel": "https://www.cldh-lebanon.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.cldh-lebanon.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-ostik-gbv-support-directory-lebanon",
+    "continent": "MENA",
+    "region_id": 7,
+    "region_name": "Middle East and North Africa (MENA)",
+    "country_or_scope": "Lebanon",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Ostik (GBV Support Directory Lebanon)",
+    "platform_type": "Survivor Support Platform",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "ar"
+    ],
+    "website_url": "https://www.ostik.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Crisis Helpline",
+      "Shelter & Safe House"
+    ],
+    "why_relevant": "Lebanon-focused directory connecting GBV and sexual violence survivors to shelters, legal aid, and psychosocial support services.",
+    "contact_channel": "https://www.ostik.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.ostik.org/",
+      "https://ostik.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-treatment-and-rehabilitation-centre-for-victims",
+    "continent": "MENA",
+    "region_id": 7,
+    "region_name": "Middle East and North Africa (MENA)",
+    "country_or_scope": "Palestine",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Treatment and Rehabilitation Centre for Victims of Torture (TRC)",
+    "platform_type": "MHPSS & Rehabilitation Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "website_url": "https://www.trc-pal.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Clinical trauma rehabilitation centre in Ramallah serving victims of severe violence and trauma.",
+    "contact_channel": "info@trc-pal.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.trc-pal.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-bonela-botswana-network-on-ethics-law-and-hiv",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Botswana",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "BONELA (Botswana Network on Ethics, Law and HIV)",
+    "platform_type": "Legal & GBV Advocacy NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://bonela.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Policy & Legal Reform",
+      "Survivor Legal Aid",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Botswana NGO addressing sexual violence, HIV-related stigma, and legal literacy for survivors.",
+    "contact_channel": "https://bonela.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://bonela.org/",
+      "https://www.bonela.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-city-of-joy-v-day-drc",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Democratic Republic of the Congo",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "City of Joy (V-Day DRC)",
+    "platform_type": "Survivor Leadership & Recovery Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "website_url": "https://cityofjoycongo.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Bukavu-based transformational leadership and healing community for women survivors of gender-based and conflict-related sexual violence.",
+    "contact_channel": "https://cityofjoycongo.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://cityofjoycongo.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-swagaa-eswatini-action-group-against-abuse",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Eswatini",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "SWAGAA (Eswatini Action Group Against Abuse)",
+    "platform_type": "Rape Crisis & Helpline NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "ss"
+    ],
+    "website_url": "https://www.swagaa.org.sz/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Foundational Eswatini NGO operating a toll-free crisis helpline (951), counseling, legal support, and prevention against sexual abuse and GBV.",
+    "contact_channel": "communications@swagaa.org.sz",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.swagaa.org.sz/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-ethiopian-women-lawyers-association-ewla",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Ethiopia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Ethiopian Women Lawyers Association (EWLA)",
+    "platform_type": "Survivor Legal Aid",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "am"
+    ],
+    "website_url": "https://ewla-et.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Survivor Legal Aid",
+      "Policy & Legal Reform",
+      "Domestic & Intimate Partner Violence"
+    ],
+    "why_relevant": "Leading Ethiopian legal aid organization providing free legal representation and advocacy for survivors of GBV and sexual violence.",
+    "contact_channel": "https://ewla-et.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://ewla-et.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-setaweet",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Ethiopia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Setaweet",
+    "platform_type": "Crisis Support & Advocacy NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "am"
+    ],
+    "website_url": "https://www.setaweet.com/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Ethiopian feminist organization running a dedicated helpline and survivor support initiatives for gender-based and sexual violence.",
+    "contact_channel": "https://www.setaweet.com/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.setaweet.com/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-centre-for-victims-of-torture-survivors-of-sexua",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Kenya",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Centre for Victims of Torture / Survivors of Sexual Violence",
+    "platform_type": "MHPSS NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.cvt.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Provides trauma rehabilitation for survivors of torture and conflict-related sexual violence - check if global.",
+    "contact_channel": "https://www.cvt.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.cvt.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-kmet-kisumu-medical-and-education-trust",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Kenya",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "KMET (Kisumu Medical and Education Trust)",
+    "platform_type": "GBV Recovery & Health NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "sw"
+    ],
+    "website_url": "https://kmet.co.ke/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Kenyan health NGO operating post-rape care and GBV recovery services alongside community education in western Kenya.",
+    "contact_channel": "info@kmet.co.ke",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://kmet.co.ke/",
+      "https://www.kmet.co.ke/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-lvct-health",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Kenya",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "LVCT Health",
+    "platform_type": "Post-Rape Care & Research NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "sw"
+    ],
+    "website_url": "https://lvcthealth.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Research & Data",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Kenyan health organization pioneering post-rape care protocols, survivor support services, and GBV research integrated with HIV care.",
+    "contact_channel": "https://lvcthealth.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://lvcthealth.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-she-hive-association",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Lesotho",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "She-Hive Association",
+    "platform_type": "Survivor-Led GBV NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "st"
+    ],
+    "website_url": "https://shehive.co.ls/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Lesotho survivor-led organization providing peer psychosocial support, advocacy, and economic empowerment for SGBV survivors.",
+    "contact_channel": "info@shehive.co.ls",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://shehive.co.ls/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-legal-assistance-centre-gender-research-advocacy",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Namibia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Legal Assistance Centre (Gender Research & Advocacy)",
+    "platform_type": "Legal Reform & Research",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.lac.org.na/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Policy & Legal Reform",
+      "Research & Data",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Namibian legal NGO with a dedicated Gender Research & Advocacy Project working on rape and domestic violence law reform.",
+    "contact_channel": "https://www.lac.org.na/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.lac.org.na/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-project-alert-on-violence-against-women",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Nigeria",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Project Alert on Violence Against Women",
+    "platform_type": "Shelter & Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://projectalertnig.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Shelter & Safe House",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "Pioneering Nigerian NGO providing emergency shelter (Sophia's Place), crisis counseling, and legal aid for women and girls escaping sexual and domestic violence.",
+    "contact_channel": "info@projectalertnig.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://projectalertnig.org/",
+      "https://www.projectalertnig.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-smartrr-nigeria-sarc-directory",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Nigeria",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "SmartRR (Nigeria SARC Directory)",
+    "platform_type": "SARC Directory & Platform",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://smartrrapp.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Nigerian survivor-centered platform mapping and connecting survivors to Sexual Assault Referral Centres (SARCs) and crisis support services nationwide.",
+    "contact_channel": "info@smartrrapp.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://smartrrapp.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-women-at-risk-international-foundation-warif",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Nigeria",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Women at Risk International Foundation (WARIF)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://warifng.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Lagos-based non-profit operating the WARIF Centre for immediate medical, counseling, and referral care for rape and sexual violence survivors, plus a 24-hour confidential helpline.",
+    "contact_channel": "info@warifng.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://warifng.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-centre-marembo",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Rwanda",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Centre Marembo",
+    "platform_type": "Shelter & Recovery Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "website_url": "https://www.centremarembo.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Shelter & Safe House",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Rwandan NGO rescuing and rehabilitating girls and young women who have survived sexual abuse, GBV, and exploitation, offering safe shelter and psychosocial care.",
+    "contact_channel": "https://www.centremarembo.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.centremarembo.org/",
+      "https://centremarembo.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-rwanda-women-s-network",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Rwanda",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Rwanda Women's Network",
+    "platform_type": "Safe Spaces & MHPSS NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "website_url": "https://rwandawomensnetwork.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Medical & Psychosocial (MHPSS)",
+      "Domestic & Intimate Partner Violence"
+    ],
+    "why_relevant": "Operates community safe spaces (Polyclinics of Hope) in Rwanda providing holistic medical, trauma counseling, and legal referral support to GBV and genocide-era sexual violence survivors.",
+    "contact_channel": "info@rwandawomensnetwork.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://rwandawomensnetwork.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-unies-vers-elle-la-maison-rose",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Senegal",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Unies Vers'Elle / La Maison Rose",
+    "platform_type": "Shelter & Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "fr"
+    ],
+    "website_url": "https://uniesverselle.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Shelter & Safe House",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Senegalese organization operating La Maison Rose, providing emergency shelter, medical, psychological, and legal support for women and girls surviving violence.",
+    "contact_channel": "https://uniesverselle.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://uniesverselle.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-advocaid",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Sierra Leone",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "AdvocAid",
+    "platform_type": "Legal Aid for Women",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://advocaidsl.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Survivor Legal Aid",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Supports women and girls in Sierra Leone's justice system, including survivors of GBV and sexual violence.",
+    "contact_channel": "https://advocaidsl.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://advocaidsl.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-csvr-centre-for-the-study-of-violence-and-reconc",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "South Africa",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "CSVR (Centre for the Study of Violence and Reconciliation)",
+    "platform_type": "Trauma & CRSV Research/MHPSS",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://csvr.org.za/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Medical & Psychosocial (MHPSS)",
+      "Research & Data"
+    ],
+    "why_relevant": "South African centre offering trauma counseling for survivors of sexual and political violence alongside GBV research and policy advocacy.",
+    "contact_channel": "info@csvr.org.za",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://csvr.org.za/",
+      "https://www.csvr.org.za/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-childline-south-africa",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "South Africa",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Childline South Africa",
+    "platform_type": "CSAE Crisis Helpline",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.childlinesa.org.za/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Operates South Africa's 24/7 toll-free 116 helpline providing crisis counseling and referrals for children surviving sexual abuse and violence.",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.childlinesa.org.za/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-greater-rape-intervention-program-grip",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "South Africa",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Greater Rape Intervention Program (GRIP)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://gripnpo.co.za/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Mpumalanga-based organization providing 24/7 post-rape care rooms in hospitals and police stations, HIV PEP support, counseling, and court preparation.",
+    "contact_channel": "https://gripnpo.co.za/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://gripnpo.co.za/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-jelly-beanz",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "South Africa",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Jelly Beanz",
+    "platform_type": "Child Trauma & CSAE NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://jellybeanz.org.za/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "South African NGO providing specialized psychological therapy and trauma recovery for child survivors of sexual abuse.",
+    "contact_channel": "https://jellybeanz.org.za/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://jellybeanz.org.za/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-lifeline-durban",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "South Africa",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "LifeLine Durban",
+    "platform_type": "Crisis Helpline & MHPSS",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://lifelinedurban.org.za/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Runs 24-hour crisis counseling and gender-based and sexual violence support services in KwaZulu-Natal.",
+    "contact_channel": "https://lifelinedurban.org.za/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://lifelinedurban.org.za/",
+      "https://www.lifelinedurban.org.za/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-lifeline-south-africa-stop-gender-violence-helpl",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "South Africa",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "LifeLine South Africa (Stop Gender Violence Helpline)",
+    "platform_type": "Crisis Helpline",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://lifelinesa.co.za/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Operates South Africa's national 24/7 toll-free Stop Gender Violence helpline providing crisis counseling and referrals for rape and abuse survivors.",
+    "contact_channel": "https://lifelinesa.co.za/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://lifelinesa.co.za/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-matla-a-bana",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "South Africa",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Matla A Bana",
+    "platform_type": "Survivor Support NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.matlaabana.co.za/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "South African non-profit supporting child and youth survivors of sexual violence through comfort packs, victim-friendly rooms at police stations, and forensic/court support.",
+    "contact_channel": "https://www.matlaabana.co.za/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.matlaabana.co.za/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-nisaa-institute-for-women-s-development",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "South Africa",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Nisaa Institute for Women's Development",
+    "platform_type": "Shelter & Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.nisaa.org.za/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Shelter & Safe House",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Johannesburg-based shelter and crisis organization offering counseling, legal assistance, and safe accommodation for survivors of sexual and domestic violence.",
+    "contact_channel": "https://www.nisaa.org.za/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.nisaa.org.za/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-patch-helderberg-child-abuse-centre",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "South Africa",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "PATCH Helderberg Child Abuse Centre",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://patchhelderberg.co.za/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Helderberg-based specialist organization providing trauma counseling, therapeutic support, and court preparation for child survivors of sexual abuse.",
+    "contact_channel": "https://patchhelderberg.co.za/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://patchhelderberg.co.za/",
+      "https://www.patchhelderberg.co.za/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-the-crisis-centre-kzn",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "South Africa",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "The Crisis Centre (KZN)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.crisiscentre.org.za/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "KwaZulu-Natal crisis centre providing trauma counseling, court support, and immediate post-rape guidance for survivors of sexual assault.",
+    "contact_channel": "https://www.crisiscentre.org.za/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.crisiscentre.org.za/",
+      "https://crisiscentre.org.za/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-thuthuzela-care-centres-npa-south-africa",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "South Africa",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Thuthuzela Care Centres (NPA South Africa)",
+    "platform_type": "One-Stop Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.npa.gov.za/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Hospital-based one-stop sexual offences care centres coordinated by South Africa's National Prosecuting Authority providing emergency medical care, counseling, and court preparation.",
+    "contact_channel": "https://www.npa.gov.za/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.npa.gov.za/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-kiwohede-tanzania",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Tanzania",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "KIWOHEDE (Tanzania)",
+    "platform_type": "Survivor Support NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "sw"
+    ],
+    "website_url": "https://www.kiwohede.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Trafficking & Sexual Exploitation",
+      "Shelter & Safe House"
+    ],
+    "why_relevant": "Tanzanian NGO providing rescue, safe shelter, psychosocial support, and legal referrals for girls surviving sexual abuse and exploitation.",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.kiwohede.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-sema-tanzania-116-helpline",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Tanzania",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Sema Tanzania (116 Helpline)",
+    "platform_type": "Crisis Helpline",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "sw"
+    ],
+    "website_url": "https://www.sematanzania.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Operates Tanzania's 24/7 toll-free 116 helpline providing counseling and referrals for child sexual abuse and violence survivors.",
+    "contact_channel": "https://www.sematanzania.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.sematanzania.org/",
+      "https://sematanzania.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-action-for-women-and-awakening-in-rural-environm",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Uganda",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Action for Women and Awakening in Rural Environment (AWARE Uganda)",
+    "platform_type": "GBV Recovery & Shelter",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://awareuganda.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Shelter & Safe House",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Grassroots Ugandan NGO operating safe shelters, legal aid, and trauma recovery services for survivors of sexual and domestic violence.",
+    "contact_channel": "https://awareuganda.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://awareuganda.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-thrivegulu",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Uganda",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "THRIVEGulu",
+    "platform_type": "Trauma Recovery Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://thrivegulu.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Northern Uganda trauma recovery organization providing mental health counseling and psychosocial support to survivors of conflict-related and sexual violence.",
+    "contact_channel": "info@thrivegulu.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://thrivegulu.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-ywca-zambia",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Zambia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "YWCA Zambia",
+    "platform_type": "Shelter & Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://ywcazambia.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Shelter & Safe House",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Operates drop-in centres and safe shelters for women and children experiencing sexual and domestic violence in Zambia.",
+    "contact_channel": "https://ywcazambia.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://ywcazambia.org/",
+      "https://www.ywcazambia.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-aralma-asociaci-n-civil",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Argentina",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Aralma (Asociación Civil)",
+    "platform_type": "MHPSS & Prevention NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://aralma.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Argentine civil association providing specialized therapeutic care, guidance, and online support for survivors of sexual violence, especially childhood sexual abuse.",
+    "contact_channel": "https://aralma.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://aralma.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-fundaci-n-munasim-kullakita",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Bolivia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Fundación Munasim Kullakita",
+    "platform_type": "CSAE & Trafficking NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://munasimkullakita.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Trafficking & Sexual Exploitation",
+      "Shelter & Safe House"
+    ],
+    "why_relevant": "Bolivian foundation providing prevention, rescue, and recovery support for children and adolescents surviving sexual violence and exploitation.",
+    "contact_channel": "https://munasimkullakita.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://munasimkullakita.org/",
+      "https://www.munasimkullakita.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-childhood-brasil",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Brazil",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Childhood Brasil",
+    "platform_type": "CSAE Protection NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "pt"
+    ],
+    "website_url": "https://www.childhood.org.br/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Brazilian branch of World Childhood Foundation dedicated to confronting child sexual abuse and exploitation.",
+    "contact_channel": "https://www.childhood.org.br/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.childhood.org.br/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-instituto-patr-cia-galv-o",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Brazil",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Instituto Patrícia Galvão",
+    "platform_type": "Media & Anti-GBV Research",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "pt"
+    ],
+    "website_url": "https://agenciapatriciagalvao.org.br/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Research & Data",
+      "Femicide"
+    ],
+    "why_relevant": "Brazilian institute focused on women's rights, data, and media coverage of domestic and sexual violence.",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://agenciapatriciagalvao.org.br/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-me-too-brasil",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Brazil",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Me Too Brasil",
+    "platform_type": "Survivor Support & Legal Aid",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "pt",
+      "en"
+    ],
+    "website_url": "https://metoobrasil.org.br/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid",
+      "Sexual Harassment"
+    ],
+    "why_relevant": "Brazilian survivor-centered NGO offering free psychological and legal support to survivors of sexual violence and harassment.",
+    "contact_channel": "https://metoobrasil.org.br/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://metoobrasil.org.br/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-projeto-justiceiras",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Brazil",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Projeto Justiceiras",
+    "platform_type": "Survivor Support Platform",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "pt"
+    ],
+    "website_url": "https://justiceiras.org.br/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Survivor Legal Aid",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Brazilian volunteer network offering free legal, psychological, and medical support to women surviving domestic and sexual violence.",
+    "contact_channel": "https://justiceiras.org.br/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://justiceiras.org.br/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-corporaci-n-miles-chile",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Chile",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Corporación Miles Chile",
+    "platform_type": "SRHR & Sexual Violence Advocacy",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://mileschile.cl/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Policy & Legal Reform",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Chilean organization advocating for sexual and reproductive rights including access to care for sexual violence survivors.",
+    "contact_channel": "https://mileschile.cl/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://mileschile.cl/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-fundaci-n-para-la-confianza",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Chile",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Fundación Para la Confianza",
+    "platform_type": "CSAE Crisis & Advocacy NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://www.paralaconfianza.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Chilean organization offering specialized psychological support, crisis line (Línea Libre), and legal advocacy for survivors of childhood and adult sexual abuse.",
+    "contact_channel": "contacto@paralaconfianza.com",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.paralaconfianza.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-l-nea-libre-fundaci-n-para-la-confianza",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Chile",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Línea Libre (Fundación Para la Confianza)",
+    "platform_type": "Crisis Helpline",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://www.linealibre.cl/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Dedicated free psychological crisis line in Chile for children and adolescents facing sexual abuse and violence.",
+    "contact_channel": "contacto@linealibre.cl",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.linealibre.cl/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-observatorio-contra-el-acoso-chile-ocac",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Chile",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Observatorio Contra el Acoso Chile (OCAC)",
+    "platform_type": "Advocacy & Research NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://www.ocac.cl/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Sexual Harassment",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "Chilean organization campaigning against street and institutional sexual harassment and sexual violence.",
+    "contact_channel": "https://www.ocac.cl/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.ocac.cl/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-fundaci-n-natalia-ponce-de-le-n",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Colombia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Fundación Natalia Ponce de León",
+    "platform_type": "Survivor Support & Legal Reform",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://fundacionnataliaponcedeleon.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Policy & Legal Reform",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Colombian foundation supporting survivors of acid attacks and extreme gender-based violence with medical care, psychosocial support, and legal advocacy.",
+    "contact_channel": "info@fundacionnataliaponcedeleon.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://fundacionnataliaponcedeleon.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-fundaci-n-ni-as-sin-miedo",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Colombia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Fundación Niñas Sin Miedo",
+    "platform_type": "CSAE & Prevention NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es",
+      "en"
+    ],
+    "website_url": "https://ninassinmiedo.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Colombian non-profit preventing sexual violence and teenage pregnancy through education and safe community spaces for girls.",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://ninassinmiedo.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-profamilia-colombia-violencia-sexual",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Colombia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Profamilia Colombia (Violencia Sexual)",
+    "platform_type": "SRHR & Post-Rape Care",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://profamilia.org.co/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Check if too general or has dedicated SV care program.",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://profamilia.org.co/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-fundaci-n-paniamor",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Costa Rica",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Fundación PANIAMOR",
+    "platform_type": "CSAE Prevention NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://paniamor.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Costa Rican foundation preventing sexual violence and exploitation against children and adolescents.",
+    "contact_channel": "info@paniamor.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://paniamor.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-fundaci-n-aldea",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Ecuador",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Fundación Aldea",
+    "platform_type": "Femicide & GBV Observatory",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://www.fundacionaldea.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Femicide",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Ecuadorian organization monitoring femicide, sexual violence, and gender-based violence.",
+    "contact_channel": "https://www.fundacionaldea.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.fundacionaldea.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-cicam-centro-de-investigaci-n-capacitaci-n-y-apo",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Guatemala",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "CICAM (Centro de Investigación, Capacitación y Apoyo a la Mujer)",
+    "platform_type": "Survivor Support & Legal Aid",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://cicam.org.gt/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Survivor Legal Aid",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Guatemalan NGO providing comprehensive legal, psychological, and social support for survivors of sexual and gender-based violence.",
+    "contact_channel": "https://cicam.org.gt/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://cicam.org.gt/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-help-shelter-guyana",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Guyana",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Help & Shelter Guyana",
+    "platform_type": "Shelter & Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://hands.org.gy/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Shelter & Safe House",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "Guyanese NGO providing counseling, emergency shelter, and court support for survivors of sexual and domestic violence.",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://hands.org.gy/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-kofaviv-komisyon-fanm-viktim-pou-viktim",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Haiti",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "KOFAVIV (Komisyon Fanm Viktim pou Viktim)",
+    "platform_type": "Rape Crisis & Survivor Network",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "fr",
+      "ht",
+      "en"
+    ],
+    "website_url": "https://www.kofaviv.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Haitian survivor-led organization operating a rape crisis call centre, medical accompaniment, and legal referrals for victims of sexual violence.",
+    "contact_channel": "https://www.kofaviv.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.kofaviv.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-adivac-asociaci-n-para-el-desarrollo-integral-de",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Mexico",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "ADIVAC (Asociación para el Desarrollo Integral de Personas Violadas)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://www.adivac.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Historic Mexican NGO dedicated exclusively to medical, psychological, and legal support for survivors of sexual violence and rape.",
+    "contact_channel": "https://www.adivac.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.adivac.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-fundaci-n-pas-prevenci-n-del-abuso-sexual",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Mexico",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Fundación Pas (Prevención del Abuso Sexual)",
+    "platform_type": "CSAE Prevention NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://fundacionpas.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Mexican foundation dedicated to preventing childhood sexual abuse and supporting child survivors.",
+    "contact_channel": "info@fundacionpas.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://fundacionpas.org/",
+      "https://www.fundacionpas.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-red-por-los-derechos-de-la-infancia-en-m-xico-re",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Mexico",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Red por los Derechos de la Infancia en México (REDIM)",
+    "platform_type": "Child Protection Coalition",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://derechosinfancia.org.mx/v1/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Mexican coalition monitoring and advocating against child sexual violence, exploitation, and abuse.",
+    "contact_channel": "https://derechosinfancia.org.mx/v1/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://derechosinfancia.org.mx/v1/",
+      "https://derechosinfancia.org.mx/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-chs-alternativo",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Peru",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "CHS Alternativo",
+    "platform_type": "Anti-Trafficking & CSAE NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://chsalternativo.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Trafficking & Sexual Exploitation",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Peruvian organization combating human trafficking and commercial sexual exploitation of children and women.",
+    "contact_channel": "https://chsalternativo.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://chsalternativo.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-red-de-sobrevivientes-per",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Peru",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Red de Sobrevivientes Perú",
+    "platform_type": "Survivor Network",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://sobrevivientes.pe/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Policy & Legal Reform",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Peruvian survivor network supporting victims of institutional and clerical sexual abuse seeking justice and healing.",
+    "contact_channel": "https://sobrevivientes.pe/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://sobrevivientes.pe/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-cecodap",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Venezuela",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "CECODAP",
+    "platform_type": "Child Protection & CSAE NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://cecodap.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Venezuelan child protection organization providing psychological first aid, legal guidance, and documentation of child sexual abuse.",
+    "contact_channel": "https://cecodap.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://cecodap.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-all-survivors-project-asp",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "All Survivors Project (ASP)",
+    "platform_type": "CRSV Research & Advocacy NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://allsurvivorsproject.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Independent organization researching and advocating for comprehensive response and justice for male, boy, and all survivors of conflict-related sexual violence.",
+    "contact_channel": "https://allsurvivorsproject.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://allsurvivorsproject.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-brave-movement",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Brave Movement",
+    "platform_type": "Global CSAE Survivor Movement",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "fr",
+      "es"
+    ],
+    "website_url": "https://www.bravemovement.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Global survivor-centered movement pushing for prevention, healing, and justice for childhood sexual violence.",
+    "contact_channel": "https://www.bravemovement.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.bravemovement.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-childlight-global-child-safety-institute",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Childlight – Global Child Safety Institute",
+    "platform_type": "CSAE Data Institute",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.childlight.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Tech-Facilitated GBV (TFGBV)",
+      "Research & Data"
+    ],
+    "why_relevant": "Global Child Safety Institute researching prevalence and prevention of child sexual exploitation and abuse.",
+    "contact_channel": "https://www.childlight.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.childlight.org/",
+      "https://childlight.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-find-a-helpline",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Find A Helpline",
+    "platform_type": "Global Crisis Helpline Directory",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://findahelpline.com/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Global directory linking people in crisis to free, confidential local helplines including sexual assault and domestic violence support.",
+    "contact_channel": "https://findahelpline.com/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://findahelpline.com/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-hope-for-justice",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Hope For Justice",
+    "platform_type": "Anti-Trafficking & Exploitation",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://hopeforjustice.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Trafficking & Sexual Exploitation",
+      "Survivor Legal Aid",
+      "Shelter & Safe House"
+    ],
+    "why_relevant": "Global anti-trafficking organization conducting victim rescue, advocacy, and trauma recovery across multiple continents.",
+    "contact_channel": "https://hopeforjustice.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://hopeforjustice.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-legal-action-worldwide-law",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Legal Action Worldwide (LAW)",
+    "platform_type": "CRSV & SV Legal Aid Network",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "fr",
+      "ar"
+    ],
+    "website_url": "https://legalactionworldwide.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Survivor Legal Aid",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Global non-profit legal organization providing trauma-informed legal representation and strategic litigation for survivors of conflict-related sexual violence and GBV.",
+    "contact_channel": "https://legalactionworldwide.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://legalactionworldwide.org/",
+      "https://www.legalactionworldwide.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-lila-help-global-gbv-directory",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Lila.help (Global GBV Directory)",
+    "platform_type": "Global Crisis Directory",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://lila.help/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Crisis Helpline",
+      "Shelter & Safe House"
+    ],
+    "why_relevant": "Global directory of crisis helplines, shelters, and sexual assault support NGOs maintained by the Global Network of Women's Shelters.",
+    "contact_channel": "https://lila.help/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://lila.help/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-physicians-for-human-rights-sexual-violence-in-c",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Physicians for Human Rights — Sexual Violence in Conflict Program",
+    "platform_type": "Forensic & CRSV Advocacy",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://phr.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Medical & Psychosocial (MHPSS)",
+      "Research & Data"
+    ],
+    "why_relevant": "Operates the Program on Sexual Violence in Conflict Zones training medical/legal teams in forensic documentation (MediCapt).",
+    "contact_channel": "https://phr.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://phr.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-sema-global-network-of-victims-and-survivors-to",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "SEMA: Global Network of Victims and Survivors to End Wartime Sexual Violence",
+    "platform_type": "Global Survivor Network",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "fr",
+      "es"
+    ],
+    "website_url": "https://www.semanetwork.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Policy & Legal Reform",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Global network uniting national survivor networks from over 30 conflict-affected countries to end wartime sexual violence and break stigma.",
+    "contact_channel": "https://www.semanetwork.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.semanetwork.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-un-action-against-sexual-violence-in-conflict",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "UN Action Against Sexual Violence in Conflict",
+    "platform_type": "UN Network",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "website_url": "https://www.un.org/sexualviolenceinconflict/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "UN interagency network uniting 24 entities to prevent and respond to conflict-related sexual violence.",
+    "contact_channel": "https://www.un.org/sexualviolenceinconflict/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.un.org/sexualviolenceinconflict/"
+    ]
+  },
+  {
+    "id": "r3-sv-row-weprotect-global-alliance",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "WePROTECT Global Alliance",
+    "platform_type": "Global CSAE Alliance",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.weprotect.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Tech-Facilitated GBV (TFGBV)",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Global multi-stakeholder alliance dedicated to ending online child sexual exploitation and abuse.",
+    "contact_channel": "info@weprotectga.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.weprotect.org/"
+    ]
+  }
+]

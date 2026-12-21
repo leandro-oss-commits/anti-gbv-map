@@ -1,0 +1,3432 @@
+[
+  {
+    "id": "r3-tfgbv-stopncii",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global (UK-operated)",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "StopNCII.org",
+    "platform_type": "NCII Takedown Service / Tool",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://stopncii.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Free global hash-based tool operated by SWGfL's Revenge Porn Helpline to prevent non-consensual intimate images and AI-generated intimate deepfakes from being shared across participating online platforms.",
+    "contact_channel": "https://stopncii.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://stopncii.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-coalition-against-stalkerware",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Coalition Against Stalkerware",
+    "platform_type": "Multi-stakeholder Anti-Stalkerware Coalition",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://stopstalkerware.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Domestic & Intimate Partner Violence",
+      "Prevention & Education",
+      "Research & Data"
+    ],
+    "why_relevant": "Global coalition uniting cybersecurity vendors, digital rights groups, and domestic violence advocacy organizations to improve stalkerware detection, train frontline responders, and provide victim resources.",
+    "contact_channel": "https://stopstalkerware.org/information-for-survivors",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://stopstalkerware.org/",
+      "https://stopstalkerware.org/information-for-survivors"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-vita-activa",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global (Multilingual)",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Vita Activa",
+    "platform_type": "Digital Violence Helpline",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es",
+      "en",
+      "pt",
+      "ar"
+    ],
+    "website_url": "https://vita-activa.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Harassment",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Free, confidential, anonymous helpline providing emotional support and digital safety guidance to women and LGBTIQ+ journalists, activists, and human rights defenders facing online gender-based violence.",
+    "contact_channel": "https://vita-activa.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://vita-activa.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-coalition-against-online-violence",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Coalition Against Online Violence",
+    "platform_type": "Resource Hub / Coalition",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://onlineviolenceresponsehub.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Harassment",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Global coalition and response hub (supported by IWMF) compiling practical safety guides, legal referrals, and mental health resources for women journalists experiencing online abuse and harassment.",
+    "contact_channel": "info@iwmf.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://onlineviolenceresponsehub.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-inhope",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "INHOPE",
+    "platform_type": "Global Hotline Network",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://inhope.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Global network of internet hotlines dedicated to combating online child sexual abuse material (CSAM) through rapid notice-and-takedown coordination with law enforcement and hosting providers.",
+    "contact_channel": "https://inhope.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://inhope.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-internet-watch-foundation",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global (UK-based)",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Internet Watch Foundation (IWF)",
+    "platform_type": "CSAM Takedown Hotline / NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.iwf.org.uk/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline",
+      "Research & Data"
+    ],
+    "why_relevant": "UK-based, globally active nonprofit hotline that identifies, traces, and removes child sexual abuse material (including AI-generated CSAM) from the internet worldwide.",
+    "contact_channel": "https://www.iwf.org.uk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.iwf.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-weprotect-global-alliance",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "WeProtect Global Alliance",
+    "platform_type": "Global Alliance",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.weprotect.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "International alliance of governments, civil society organizations, and tech companies coordinating global policy, research, and technical action against online child sexual exploitation and abuse.",
+    "contact_channel": "info@weprotectga.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.weprotect.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-ecpat-international",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "ECPAT International",
+    "platform_type": "Child Protection Network",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es",
+      "fr"
+    ],
+    "website_url": "https://ecpat.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Trafficking & Sexual Exploitation",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "Global network of civil society organizations dedicated to ending the sexual exploitation of children, including online grooming, livestreamed abuse, and technology-facilitated CSAM.",
+    "contact_channel": "https://ecpat.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://ecpat.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-digital-defenders-partnership",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Digital Defenders Partnership",
+    "platform_type": "Digital Security Fund & Helpline Network",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es",
+      "fr"
+    ],
+    "website_url": "https://www.digitaldefenders.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Funding & Grants",
+      "Prevention & Education"
+    ],
+    "why_relevant": "International initiative providing rapid-response digital security support, funding, and accompaniment to at-risk human rights defenders, including convening the Feminist Helplines network tackling online GBV.",
+    "contact_channel": "team@digitaldefenders.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.digitaldefenders.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-tech-abuse-clinics-toolkit",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Tech Abuse Clinics Toolkit",
+    "platform_type": "Practitioner Resource Hub",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.techabuseclinics.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Domestic & Intimate Partner Violence",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Global toolkit and resource directory supporting practitioners building clinical interventions to help domestic violence and intimate partner violence survivors mitigate stalkerware and tech-facilitated abuse.",
+    "contact_channel": "https://www.techabuseclinics.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.techabuseclinics.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-cfake",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "CFake.org",
+    "platform_type": "Deepfake Awareness & Reporting Resource",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://cfake.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Global educational and reporting-resource hub focused on non-consensual deepfakes and synthetic intimate imagery, directing survivors to hash-based removal tools and platform reporting workflows.",
+    "contact_channel": "contact@cfake.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://cfake.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-revenge-porn-helpline",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Revenge Porn Helpline",
+    "platform_type": "NCII Helpline / Takedown Service",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://revengepornhelpline.org.uk/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Prevention & Education"
+    ],
+    "why_relevant": "UK national helpline operated by SWGfL supporting adults experiencing non-consensual intimate image (NCII) abuse and deepfake intimate imagery with free advice and content removal assistance.",
+    "contact_channel": "https://revengepornhelpline.org.uk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://revengepornhelpline.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-hateaid",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Germany",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "HateAid",
+    "platform_type": "Digital Violence Support NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "de",
+      "en"
+    ],
+    "website_url": "https://hateaid.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Harassment",
+      "Survivor Legal Aid",
+      "Medical & Psychosocial (MHPSS)",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "German nonprofit providing free psychosocial counseling, digital security advice, and litigation funding to victims of digital violence, online harassment, and gendered hate speech.",
+    "contact_channel": "https://hateaid.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://hateaid.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-permessonegato",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Italy",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "PermessoNegato",
+    "platform_type": "NCII Takedown & Legal Support NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "it",
+      "en"
+    ],
+    "website_url": "https://permessonegato.it/en/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Violence & Rape Crisis",
+      "Survivor Legal Aid",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Italian nonprofit specializing in rapid priority removal of non-consensual intimate images (IBSA/revenge porn) across online platforms, paired with free legal guidance and policy advocacy.",
+    "contact_channel": "https://permessonegato.it/en/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://permessonegato.it/en/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-offlimits-nl",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Netherlands",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Offlimits (formerly Helpwanted)",
+    "platform_type": "Online Abuse Helpline & Trusted Flagger",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "nl",
+      "en"
+    ],
+    "website_url": "https://www.offlimits.nl/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Dutch nonprofit and DSA-designated trusted flagger operating the Helpwanted helpline and reporting center for victims of non-consensual intimate images, sextortion, and online sexual abuse.",
+    "contact_channel": "https://www.offlimits.nl/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.offlimits.nl/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-slettmeg-no",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Norway",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Slettmeg.no",
+    "platform_type": "Online Abuse Guidance Service",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "no",
+      "en"
+    ],
+    "website_url": "https://slettmeg.no/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Harassment",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "Free Norwegian guidance service helping victims of online harassment, impersonation, privacy violations, and non-consensual sharing of intimate images get offending content removed.",
+    "contact_channel": "https://slettmeg.no/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://slettmeg.no/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-hotline-ie",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Ireland",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Hotline.ie",
+    "platform_type": "NCII & CSAM Takedown Hotline",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://hotline.ie/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "Ireland's national reporting hotline for illegal online content, including dedicated intake and takedown workflows for non-consensual intimate image abuse and child sexual abuse material.",
+    "contact_channel": "https://hotline.ie/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://hotline.ie/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-the-cyber-helpline",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "The Cyber Helpline",
+    "platform_type": "Cybercrime & Tech Abuse Helpline",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.thecyberhelpline.com/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Domestic & Intimate Partner Violence",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "UK charity providing free, confidential support from cybersecurity specialists to victims of cyberstalking, account takeover, spyware, and technology-facilitated domestic abuse.",
+    "contact_channel": "https://www.thecyberhelpline.com/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.thecyberhelpline.com/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-echap",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "France",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Echap",
+    "platform_type": "Feminist Anti-Cyberviolence Collective",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "fr"
+    ],
+    "website_url": "https://echap.eu.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Domestic & Intimate Partner Violence",
+      "Prevention & Education"
+    ],
+    "why_relevant": "French hacker-feminist nonprofit combating the use of technology in sexist and sexual violence, including spyware detection guidance, digital self-defense resources, and survivor support.",
+    "contact_channel": "https://echap.eu.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://echap.eu.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-feministes-contre-le-cyberharcelement",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "France",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Féministes contre le cyberharcèlement",
+    "platform_type": "Anti-Cyberharassment Collective",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "fr",
+      "en"
+    ],
+    "website_url": "https://www.vscyberh.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Harassment",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Grassroots French feminist collective providing peer solidarity, documentation, and advocacy for women and marginalized people targeted by coordinated online harassment.",
+    "contact_channel": "https://www.vscyberh.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.vscyberh.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-e-enfance-3018",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "France",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "e-Enfance (3018)",
+    "platform_type": "Online Child Protection Helpline",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "fr"
+    ],
+    "website_url": "https://e-enfance.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline",
+      "Prevention & Education"
+    ],
+    "why_relevant": "French child protection association operating the national 3018 helpline and trusted-flagger service for cyberbullying, sextortion, and non-consensual sharing of minors' intimate images.",
+    "contact_channel": "https://e-enfance.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://e-enfance.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-en-avant-toutes",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "France",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "En Avant Toutes",
+    "platform_type": "Digital Violence Support Chat & NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "fr"
+    ],
+    "website_url": "https://enavanttoutes.fr/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Domestic & Intimate Partner Violence",
+      "Crisis Helpline",
+      "Prevention & Education"
+    ],
+    "why_relevant": "French nonprofit running the commentonsaime.fr confidential chat helpline for young women experiencing domestic, relationship, and digital violence.",
+    "contact_channel": "https://enavanttoutes.fr/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://enavanttoutes.fr/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-stop-violencia-de-genero-digital",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Spain",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Asociación Stop Violencia de Género Digital",
+    "platform_type": "TFGBV Support & Legal NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://stopviolenciadegenerodigital.com/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Domestic & Intimate Partner Violence",
+      "Survivor Legal Aid",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Spanish nonprofit offering technical, legal, and psychological guidance to victims of digital gender-based violence including cyberstalking, NCII, and impersonation.",
+    "contact_channel": "info@stopviolenciadegenerodigital.com",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://stopviolenciadegenerodigital.com/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-cro-cyber-rights",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Europe (Regional)",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Cyber Rights Organization (CRO)",
+    "platform_type": "Online GBV Helpline & Research NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://cyberights.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Crisis Helpline",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "European nonprofit operating a direct helpline for victims of cybercrime and online gender-based violence, alongside maintaining a European database on online GBV.",
+    "contact_channel": "https://cyberights.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://cyberights.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-safeline-gr",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Greece",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "SafeLine.gr",
+    "platform_type": "Illegal Content & Abuse Hotline",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "el",
+      "en"
+    ],
+    "website_url": "https://safeline.gr/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "Greece's official hotline for reporting illegal online content, including child sexual abuse material and non-consensual intimate images, coordinated with law enforcement and INHOPE.",
+    "contact_channel": "contact@safeline.gr",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://safeline.gr/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-donestech",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Spain",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Donestech",
+    "platform_type": "Cyberfeminist Research Collective",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ca",
+      "es",
+      "en"
+    ],
+    "website_url": "https://donestech.net/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Research & Data",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Spanish cyberfeminist collective producing research, digital self-defense trainings, and public toolkits on online gender-based violence and feminist technology.",
+    "contact_channel": "https://donestech.net/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://donestech.net/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-ecpat-sweden",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Sweden",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "ECPAT Sweden",
+    "platform_type": "Online CSAE Hotline & NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "sv",
+      "en"
+    ],
+    "website_url": "https://ecpat.se/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Swedish child protection organization operating hotlines and educational programs dedicated to preventing online child sexual exploitation, grooming, and CSAM.",
+    "contact_channel": "info@ecpat.se",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://ecpat.se/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-dyzurnet-pl",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Poland",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Dyżurnet.pl",
+    "platform_type": "Online Abuse Hotline",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "pl",
+      "en"
+    ],
+    "website_url": "https://dyzurnet.pl/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "Poland's national hotline (part of NASK and INHOPE) receiving and acting on reports of online child sexual abuse material and illegal sexually explicit content.",
+    "contact_channel": "info@dyzurnet.pl",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://dyzurnet.pl/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-sono-sotto-attacco",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Italy",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Sono sotto attacco",
+    "platform_type": "NCII Response Guide & Resource Hub",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "it",
+      "en"
+    ],
+    "website_url": "https://sonosottoattacco.org/en/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Italian plain-language response guide helping survivors of non-consensual intimate image sharing, sextortion, and online harassment navigate urgent takedown and reporting steps.",
+    "contact_channel": "info@sonosottoattacco.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://sonosottoattacco.org/en/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-swgfl",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "South West Grid for Learning (SWGfL)",
+    "platform_type": "Online Safety Charity",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://swgfl.org.uk/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "UK online safety charity that founded and operates both the Revenge Porn Helpline and the global StopNCII.org hash-based intimate image removal platform.",
+    "contact_channel": "https://swgfl.org.uk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://swgfl.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-point-de-contact",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "France",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Point de Contact",
+    "platform_type": "Illegal Content Reporting Hotline",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "fr",
+      "en"
+    ],
+    "website_url": "https://www.pointdecontact.net/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "French INHOPE-member reporting service for illegal online content, specializing in rapid removal of child sexual abuse material and online sexual exploitation.",
+    "contact_channel": "https://www.pointdecontact.net/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.pointdecontact.net/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-cyber-civil-rights-initiative",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Cyber Civil Rights Initiative (CCRI)",
+    "platform_type": "IBSA Helpline & Policy NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://cybercivilrights.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "US nonprofit operating the national Image Abuse Helpline (serving 36,000+ survivors of non-consensual intimate images and deepfake abuse) and leading federal and state IBSA law reform.",
+    "contact_channel": "https://cybercivilrights.org/ccri-safety-center",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://cybercivilrights.org/",
+      "https://cybercivilrights.org/ccri-safety-center"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-take-it-down-ncmec",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Take It Down (NCMEC)",
+    "platform_type": "Youth NCII Takedown Tool",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://takeitdown.ncmec.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Free service operated by the National Center for Missing & Exploited Children that generates on-device digital hashes to help remove or stop the spread of nude or sexually explicit images of minors online.",
+    "contact_channel": "https://takeitdown.ncmec.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://takeitdown.ncmec.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-heartmob-right-to-be",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "HeartMob (Right To Be)",
+    "platform_type": "Online Harassment Support Platform",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://hateandhope.righttobe.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Harassment",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Online harassment documentation and bystander-support initiative operated by Right To Be, providing peer solidarity and actionable reporting guidance to people facing targeted online abuse.",
+    "contact_channel": "https://hateandhope.righttobe.org/p/?page=faqs",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://hateandhope.righttobe.org/",
+      "https://hateandhope.righttobe.org/p/?page=faqs"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-national-resource-center-cybercrimes",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "National Resource Center on Cybercrimes (NRCC)",
+    "platform_type": "Cyberstalking & NDII Resource Center",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://cybercrimesresource.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Domestic & Intimate Partner Violence",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "US resource center addressing cyberstalking, non-consensual distribution of intimate images (NDII), and technology-facilitated abuse through training, survivor resources, and technical assistance.",
+    "contact_channel": "info@cybercrimesresource.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://cybercrimesresource.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-clinic-to-end-tech-abuse-ceta",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Clinic to End Tech Abuse (CETA)",
+    "platform_type": "Tech Abuse Victim Clinic",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.ceta.tech.cornell.edu/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Domestic & Intimate Partner Violence",
+      "Research & Data"
+    ],
+    "why_relevant": "Cornell Tech research and clinical initiative partnering with NYC Family Justice Centers to provide direct, personalized technical consultations for intimate partner violence survivors facing spyware and tech abuse.",
+    "contact_channel": "https://www.ceta.tech.cornell.edu/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.ceta.tech.cornell.edu/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-without-my-consent",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Without My Consent",
+    "platform_type": "Online Privacy & NCII Legal NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://withoutmyconsent.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Violence & Rape Crisis",
+      "Survivor Legal Aid",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "US nonprofit combating online invasions of privacy, doxxing, and non-consensual intimate image abuse through educational resources, legal guides, and systemic reform.",
+    "contact_channel": "https://withoutmyconsent.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://withoutmyconsent.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-canadian-centre-for-child-protection",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Canadian Centre for Child Protection (C3P)",
+    "platform_type": "Online CSAE Prevention & Project Arachnid",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "website_url": "https://protectchildren.ca/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline",
+      "Research & Data"
+    ],
+    "why_relevant": "Canadian national charity operating Project Arachnid, an automated web crawler and notice-and-takedown system removing known child sexual abuse material worldwide.",
+    "contact_channel": "https://protectchildren.ca/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://protectchildren.ca/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-needhelpnow-ca",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "NeedHelpNow.ca",
+    "platform_type": "Youth NCII & Sextortion Support",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "website_url": "https://needhelpnow.ca/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "Canadian service operated by C3P providing practical takedown steps, emotional support, and guidance to youth dealing with non-consensual intimate images or sextortion online.",
+    "contact_channel": "https://needhelpnow.ca/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://needhelpnow.ca/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-sparc-stalking-awareness",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "SPARC (Stalking Prevention, Awareness, and Resource Center)",
+    "platform_type": "Stalking & Cyberstalking Resource Center",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.stalkingawareness.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Domestic & Intimate Partner Violence",
+      "Prevention & Education",
+      "Research & Data"
+    ],
+    "why_relevant": "US federally funded resource center equipping practitioners and survivors with specialized guidance on stalking, cyberstalking, location tracking, and technology-facilitated abuse.",
+    "contact_channel": "https://www.stalkingawareness.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.stalkingawareness.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-thorn",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Thorn",
+    "platform_type": "Anti-CSAM Tech Nonprofit",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.thorn.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Trafficking & Sexual Exploitation",
+      "Research & Data"
+    ],
+    "why_relevant": "Nonprofit technology organization building tools for platforms and investigators to detect, prevent, and remove online child sexual abuse material, including AI-generated CSAM.",
+    "contact_channel": "https://www.thorn.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.thorn.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-my-image-my-choice",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "My Image My Choice",
+    "platform_type": "IBSA Survivor Advocacy Campaign",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://myimagemychoice.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Violence & Rape Crisis",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "US survivor-focused initiative raising awareness and advocating for stronger legal protections and platform accountability against image-based sexual abuse and non-consensual intimate imagery.",
+    "contact_channel": "https://myimagemychoice.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://myimagemychoice.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-endtab",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "EndTAB (Ending Technology-Enabled Abuse)",
+    "platform_type": "Tech Abuse Prevention & Training NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.endtab.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Domestic & Intimate Partner Violence",
+      "Prevention & Education"
+    ],
+    "why_relevant": "US nonprofit delivering practical training and digital safety planning to domestic violence programs, advocates, and communities confronting cyberstalking and tech-enabled abuse.",
+    "contact_channel": "https://www.endtab.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.endtab.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-myownimage",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "MyOwnImage",
+    "platform_type": "IBSA Prevention & Survivor Resource",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://myownimage.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education"
+    ],
+    "why_relevant": "US nonprofit resource hub focused on preventing image-based sexual abuse and connecting survivors of non-consensual intimate image sharing with takedown and legal support.",
+    "contact_channel": "https://myownimage.org/resources",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://myownimage.org/",
+      "https://myownimage.org/resources"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-cybertip-ca",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Cybertip.ca",
+    "platform_type": "Online CSAE Tipline",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "website_url": "https://www.cybertip.ca/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "Canada's national tipline (operated by C3P) for reporting online sexual exploitation of children, including sextortion, luring, and child sexual abuse material.",
+    "contact_channel": "https://www.cybertip.ca/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.cybertip.ca/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-pen-online-harassment-manual",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "PEN America Online Harassment Field Manual",
+    "platform_type": "Journalist Online Abuse Defense Hub",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://onlineharassmentfieldmanual.pen.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Harassment",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Dedicated field manual from PEN America providing step-by-step defense strategies, mental health resources, and legal guidance for journalists and writers facing online harassment and doxxing.",
+    "contact_channel": "https://onlineharassmentfieldmanual.pen.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://onlineharassmentfieldmanual.pen.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-acoso-online",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Chile / Latin America",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Acoso.Online",
+    "platform_type": "NCII Response & Legal Guide Platform",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es",
+      "pt",
+      "en"
+    ],
+    "website_url": "https://acoso.online/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Violence & Rape Crisis",
+      "Survivor Legal Aid",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Latin American initiative providing localized legal guides, platform takedown instructions, and psychosocial resources for victims of non-consensual intimate image abuse across the region.",
+    "contact_channel": "https://acoso.online/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://acoso.online/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-safernet-brasil",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Brazil",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "SaferNet Brasil",
+    "platform_type": "Online Abuse Helpline & Hotline",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "pt",
+      "en"
+    ],
+    "website_url": "https://new.safernet.org.br/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Brazilian nonprofit operating the national Helpline and hotline for reporting and responding to online violence, non-consensual intimate images, sextortion, and CSAM.",
+    "contact_channel": "https://new.safernet.org.br/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://new.safernet.org.br/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-coding-rights",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Brazil",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Coding Rights",
+    "platform_type": "Feminist Digital Rights Think Tank",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "pt",
+      "en",
+      "es"
+    ],
+    "website_url": "https://codingrights.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "Brazilian women-led think tank applying a feminist lens to technology, producing research, creative campaigns, and policy advocacy on digital security and online gender-based violence.",
+    "contact_channel": "contact@codingrights.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://codingrights.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-derechos-digitales",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Chile / Latin America",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Derechos Digitales",
+    "platform_type": "Regional Digital Rights NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es",
+      "pt",
+      "en"
+    ],
+    "website_url": "https://www.derechosdigitales.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "Independent Latin American nonprofit advancing human rights in digital environments, with dedicated research and policy work documenting and combating online gender-based violence.",
+    "contact_channel": "https://www.derechosdigitales.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.derechosdigitales.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-tedic",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Paraguay",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "TEDIC",
+    "platform_type": "Digital Rights & Gender Violence NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es",
+      "en"
+    ],
+    "website_url": "https://www.tedic.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Policy & Legal Reform",
+      "Research & Data",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Paraguayan NGO defending human rights online with explicit flagship programs addressing digital gender-based violence against women journalists, politicians, and activists.",
+    "contact_channel": "https://www.tedic.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.tedic.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-hiperderecho",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Peru",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Hiperderecho",
+    "platform_type": "Digital Rights & TFGBV Clinic NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es",
+      "en"
+    ],
+    "website_url": "https://hiperderecho.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Survivor Legal Aid",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "Peruvian civil society organization running targeted legal, research, and advocacy initiatives against online gender-based violence and non-consensual intimate image sharing.",
+    "contact_channel": "hola@hiperderecho.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://hiperderecho.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-fundacion-karisma",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Colombia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Fundación Karisma",
+    "platform_type": "Digital Rights & Feminist Tech NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es",
+      "en"
+    ],
+    "website_url": "https://web.karisma.org.co/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Policy & Legal Reform",
+      "Research & Data",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Colombian nonprofit working at the intersection of human rights and technology, with explicit programs on digital security for women and online gender-based violence.",
+    "contact_channel": "https://web.karisma.org.co/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://web.karisma.org.co/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-internetlab",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Brazil",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "InternetLab",
+    "platform_type": "Tech Policy & Gender Research Center",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "pt",
+      "en"
+    ],
+    "website_url": "https://internetlab.org.br/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Brazilian independent research center studying law and technology, including extensive empirical studies on online gender-based violence and platform moderation in Brazil.",
+    "contact_channel": "https://internetlab.org.br/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://internetlab.org.br/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-ciberseguras",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Latin America",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "CiberSeguras",
+    "platform_type": "Feminist Digital Security Collective",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://ciberseguras.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Latin American feminist collective offering practical digital security guides, workshops, and accompaniment to women and gender-diverse people facing online threats and violence.",
+    "contact_channel": "https://ciberseguras.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://ciberseguras.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-ley-olimpia-frente-nacional",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Mexico / Latin America",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Frente Nacional para la Sororidad (Ley Olimpia)",
+    "platform_type": "Digital Sexual Violence Advocacy & Legal Reform",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://leyolimpia.com.mx/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Violence & Rape Crisis",
+      "Policy & Legal Reform",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Mexican feminist collective and movement behind the landmark Ley Olimpia reforms criminalizing digital sexual violence and non-consensual intimate image distribution across Mexico and Latin America.",
+    "contact_channel": "comunicacion@leyolimpia.com.mx",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://leyolimpia.com.mx/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-pollicy",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Uganda / Pan-Africa",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Pollicy",
+    "platform_type": "Civic Tech & TFGBV Research NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "website_url": "https://pollicy.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Research & Data",
+      "Policy & Legal Reform",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Ugandan feminist civic-tech collective conducting landmark multi-country research on online violence against African women, co-creating TFGBV survivor chatbots, and running digital safety trainings.",
+    "contact_channel": "info@pollicy.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://pollicy.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-paradigm-initiative",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Nigeria / Pan-Africa",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Paradigm Initiative (PIN)",
+    "platform_type": "Digital Rights & Inclusion NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "website_url": "https://paradigmhq.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "Pan-African social enterprise advancing digital rights and inclusion across the continent, publishing research and advocacy addressing online gender-based violence and digital safety.",
+    "contact_channel": "https://paradigmhq.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://paradigmhq.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-kictanet",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Kenya",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "KICTANet",
+    "platform_type": "ICT Policy & Online GBV Think Tank",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.kictanet.or.ke/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Policy & Legal Reform",
+      "Research & Data",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Kenyan multi-stakeholder ICT policy think tank running dedicated programs on women's digital safety, cyber harassment prevention, and online gender-based violence policy.",
+    "contact_channel": "https://www.kictanet.or.ke/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.kictanet.or.ke/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-cipesa",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Uganda / Regional",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "CIPESA",
+    "platform_type": "Digital Rights Policy Institute",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://cipesa.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "East and Southern African ICT policy institute producing research and advocacy on digital rights, women's online safety, and curbing technology-facilitated gender-based violence.",
+    "contact_channel": "https://cipesa.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://cipesa.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-techherng",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Nigeria",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "TechHerNG",
+    "platform_type": "Women's Tech Safety & Advocacy NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://techherng.com/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Nigerian nonprofit bridging the digital divide for women while running digital safety awareness and anti-online-harassment initiatives for women and girls.",
+    "contact_channel": "https://techherng.com/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://techherng.com/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-her-internet",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Uganda",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Her Internet",
+    "platform_type": "Feminist Digital Rights NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://herinternet.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Harassment",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Ugandan feminist organization dedicated to ensuring safe, inclusive, and violence-free digital spaces for women and marginalized groups through digital safety clinics and advocacy.",
+    "contact_channel": "info@herinternet.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://herinternet.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-salamat-mena",
+    "continent": "MENA",
+    "region_id": 7,
+    "region_name": "Middle East and North Africa (MENA)",
+    "country_or_scope": "MENA (Regional)",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Salam@ (The SecDev Foundation)",
+    "platform_type": "Digital Resilience & DVAW Program",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "website_url": "https://portal.salamatmena.org/en/about-salamat",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Prevention & Education",
+      "Research & Data",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Regional MENA initiative implemented by The SecDev Foundation delivering digital safety clinics, Arabic training guides, psychosocial manuals, and research on digital violence against women across seven+ countries.",
+    "contact_channel": "https://portal.salamatmena.org/en/about-salamat",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://portal.salamatmena.org/en/about-salamat"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-smex",
+    "continent": "MENA",
+    "region_id": 7,
+    "region_name": "Middle East and North Africa (MENA)",
+    "country_or_scope": "Lebanon / MENA",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "SMEX",
+    "platform_type": "Digital Rights & Safety Helpdesk NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "website_url": "https://smex.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Crisis Helpline",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "Beirut-based regional digital rights organization operating a digital safety helpdesk and publishing resources helping Arab women, activists, and journalists respond to online harassment and extortion.",
+    "contact_channel": "https://smex.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://smex.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-7amleh",
+    "continent": "MENA",
+    "region_id": 7,
+    "region_name": "Middle East and North Africa (MENA)",
+    "country_or_scope": "Palestine / MENA",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "7amleh",
+    "platform_type": "Digital Rights & Online Harassment Center",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "website_url": "https://7amleh.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "Arab Center for the Advancement of Social Media researching online gender-based violence, publishing Arabic digital safety guides, and running the 7or digital rights monitoring platform.",
+    "contact_channel": "https://7amleh.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://7amleh.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-josa-jordan",
+    "continent": "MENA",
+    "region_id": 7,
+    "region_name": "Middle East and North Africa (MENA)",
+    "country_or_scope": "Jordan",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Jordan Open Source Association (JOSA)",
+    "platform_type": "Digital Rights & Online Safety NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "website_url": "https://www.josa.ngo/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Jordanian nonprofit promoting open technology and digital rights, including digital security capacity-building and online safety resources relevant to civil society and women online.",
+    "contact_channel": "info@jordanopensource.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.josa.ngo/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-cyberbaap",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "India",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Cyberbaap",
+    "platform_type": "Online Abuse & NCII Support NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "hi"
+    ],
+    "website_url": "https://cyberbaap.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Indian nonprofit dedicated to combating cyberbullying, non-consensual intimate image sharing, and online harassment through reporting guides, takedown assistance, and awareness.",
+    "contact_channel": "report@cyberbaap.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://cyberbaap.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-the-bachchao-project",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "India",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "The Bachchao Project",
+    "platform_type": "Feminist Tech & TFGBV Safety NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://thebachchaoproject.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Prevention & Education",
+      "Research & Data"
+    ],
+    "why_relevant": "Indian feminist collective designing open-source technology tools, research, and digital safety programs to protect women and marginalized communities from technology-facilitated gender-based violence.",
+    "contact_channel": "https://thebachchaoproject.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://thebachchaoproject.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-one-future-collective",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "India",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "One Future Collective",
+    "platform_type": "Feminist Social Justice & TFGBV NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://onefuturecollective.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Prevention & Education",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "Indian feminist nonprofit working on gender-based violence and justice, including published policy research and advocacy on TFGBV affecting women and queer communities in South Asia.",
+    "contact_channel": "https://onefuturecollective.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://onefuturecollective.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-it-for-change",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "India",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "IT for Change",
+    "platform_type": "Feminist Digital Rights Research NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://itforchange.net/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "Indian nonprofit conducting influential research, policy advocacy, and legal reform initiatives on gendered digital rights, platform accountability, and online violence against women.",
+    "contact_channel": "https://itforchange.net/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://itforchange.net/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-body-and-data",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "Nepal",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Body & Data",
+    "platform_type": "Feminist Digital Rights Collective",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "ne"
+    ],
+    "website_url": "https://bodyanddata.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Prevention & Education",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "Nepali feminist collective advancing digital rights, bodily autonomy online, and survivor-centered responses to online gender-based violence and harassment.",
+    "contact_channel": "https://bodyanddata.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://bodyanddata.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-bolo-bhi",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "Pakistan",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Bolo Bhi",
+    "platform_type": "Digital Rights & Online Safety NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "ur"
+    ],
+    "website_url": "https://bolobhi.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Policy & Legal Reform",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Pakistani digital rights advocacy organization focusing on online safety, cyber harassment legislation, privacy, and protecting women's freedom of expression online.",
+    "contact_channel": "info@bolobhi.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://bolobhi.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-hashtag-generation",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "Sri Lanka",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Hashtag Generation",
+    "platform_type": "Digital Safety & Anti-OGBV NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "si",
+      "ta"
+    ],
+    "website_url": "https://hashtaggeneration.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Prevention & Education",
+      "Research & Data"
+    ],
+    "why_relevant": "Sri Lankan youth-led nonprofit tracking and countering online hate speech, disinformation, and online gender-based violence targeting women in politics and public life.",
+    "contact_channel": "https://hashtaggeneration.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://hashtaggeneration.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-stop-online-harm",
+    "continent": "Asia",
+    "region_id": 4,
+    "region_name": "Southeast Asia",
+    "country_or_scope": "Myanmar / Thailand / Cambodia / Laos",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Stop Online Harm",
+    "platform_type": "Regional TFGBV Response NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://stoponlineharm.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Harassment",
+      "Prevention & Education",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "Southeast Asian initiative dedicated to tackling technology-facilitated gender-based violence and online harassment across Myanmar, Thailand, Cambodia, and Laos.",
+    "contact_channel": "https://stoponlineharm.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://stoponlineharm.org/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-safenet-indonesia",
+    "continent": "Asia",
+    "region_id": 4,
+    "region_name": "Southeast Asia",
+    "country_or_scope": "Indonesia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "SAFEnet (Southeast Asia Freedom of Expression Network)",
+    "platform_type": "Digital Rights & KBGO Response NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "id",
+      "en"
+    ],
+    "website_url": "https://safenet.or.id/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Indonesian digital rights network operating a dedicated response unit handling reports of online gender-based violence (KBGO), non-consensual intimate images, and doxxing.",
+    "contact_channel": "https://safenet.or.id/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://safenet.or.id/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-awaskbgo",
+    "continent": "Asia",
+    "region_id": 4,
+    "region_name": "Southeast Asia",
+    "country_or_scope": "Indonesia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "AwasKBGO!",
+    "platform_type": "Dedicated TFGBV Portal & Helpline",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "id",
+      "en"
+    ],
+    "website_url": "https://awaskbgo.id/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Dedicated Indonesian platform and campaign (initiated with SAFEnet) providing plain-language guides, reporting checklists, and support pathways for survivors of online gender-based violence and NCII.",
+    "contact_channel": "https://awaskbgo.id/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://awaskbgo.id/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-kcsvrc",
+    "continent": "Asia",
+    "region_id": 5,
+    "region_name": "East Asia",
+    "country_or_scope": "South Korea",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Korea Cyber Sexual Violence Response Center (KCSVRC)",
+    "platform_type": "Digital Sexual Violence Support NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "website_url": "https://cyber-lion.com/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Survivor Legal Aid",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Leading South Korean feminist organization supporting survivors of digital sexual violence, illegal filming, and non-consensual intimate image distribution through counseling, takedown support, and advocacy.",
+    "contact_channel": "https://cyber-lion.com/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://cyber-lion.com/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-d4u-south-korea",
+    "continent": "Asia",
+    "region_id": 5,
+    "region_name": "East Asia",
+    "country_or_scope": "South Korea",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Digital Sex Crime Victim Support Center (D4U)",
+    "platform_type": "National NCII Takedown Center",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ko"
+    ],
+    "website_url": "https://d4u.stop.or.kr/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "South Korea's specialized national center deleting non-consensual intimate images, illegal recordings, and deepfake sexual abuse content while coordinating legal and psychosocial support for victims.",
+    "contact_channel": "https://d4u.stop.or.kr/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://d4u.stop.or.kr/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-paps-japan",
+    "continent": "Asia",
+    "region_id": 5,
+    "region_name": "East Asia",
+    "country_or_scope": "Japan",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "PAPS (People Against Sexual Violence)",
+    "platform_type": "Digital Sexual Violence & NCII NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ja",
+      "en"
+    ],
+    "website_url": "https://paps.jp/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Japanese nonprofit specializing in counseling, monitoring, and takedown support (including ProtectionAI tools) for victims of non-consensual intimate images, pornography coercion, and digital sexual violence.",
+    "contact_channel": "https://paps.jp/delete?lang=en",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://paps.jp/",
+      "https://paps.jp/delete?lang=en"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-light-house-japan",
+    "continent": "Asia",
+    "region_id": 5,
+    "region_name": "East Asia",
+    "country_or_scope": "Japan",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Light House (Center for Human Trafficking Victims)",
+    "platform_type": "Anti-CSAE & Online Exploitation NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ja",
+      "en"
+    ],
+    "website_url": "https://lhj.jp/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Trafficking & Sexual Exploitation",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "Japanese nonprofit supporting victims of human trafficking and sexual exploitation, including online grooming, coercion, and digital exploitation of young women and minors.",
+    "contact_channel": "https://lhj.jp/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://lhj.jp/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-technowomen-kz",
+    "continent": "Asia",
+    "region_id": 6,
+    "region_name": "Central Asia",
+    "country_or_scope": "Kazakhstan / Central Asia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "TechnoWomen (Cybersafe for Women)",
+    "platform_type": "Women's Digital Safety NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "kk",
+      "ru",
+      "en"
+    ],
+    "website_url": "https://technowomen.kz/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Kazakhstani nonprofit running the Cybersafe for Women program in partnership with the Central Asian Alliance to End GBV to equip women against cyberbullying, doxxing, and online threats.",
+    "contact_channel": "https://technowomen.kz/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://technowomen.kz/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-ciip-kyrgyzstan",
+    "continent": "Asia",
+    "region_id": 6,
+    "region_name": "Central Asia",
+    "country_or_scope": "Kyrgyzstan",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Civic Initiative on Internet Policy (CIIP)",
+    "platform_type": "Internet Policy & Digital Safety NGO",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "ru",
+      "ky",
+      "en"
+    ],
+    "website_url": "https://internetpolicy.kg/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Policy & Legal Reform",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Kyrgyzstan-based public foundation advancing internet policy, digital safety, and legal protections relevant to combating online harassment and cybercrime in Central Asia.",
+    "contact_channel": "https://internetpolicy.kg/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://internetpolicy.kg/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-esafety-commissioner",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "eSafety Commissioner",
+    "platform_type": "Online Safety Regulator & IBSA Removal Scheme",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.esafety.gov.au/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Australia's independent online safety regulator operating world-leading statutory reporting and removal schemes for adult image-based abuse (including deepfakes), sextortion, and online child sexual exploitation.",
+    "contact_channel": "https://www.esafety.gov.au/key-topics/image-based-abuse",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.esafety.gov.au/",
+      "https://www.esafety.gov.au/key-topics/image-based-abuse"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-netsafe-nz",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "New Zealand",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Netsafe",
+    "platform_type": "Online Safety & Abuse Helpline",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://netsafe.org.nz/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Sexual Harassment",
+      "Crisis Helpline",
+      "Prevention & Education"
+    ],
+    "why_relevant": "New Zealand's independent online safety organization authorized under the Harmful Digital Communications Act to assist victims of online harassment, cyberbullying, and intimate image abuse.",
+    "contact_channel": "https://netsafe.org.nz/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://netsafe.org.nz/"
+    ]
+  },
+  {
+    "id": "r3-tfgbv-alannah-and-madeline-foundation",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Alannah & Madeline Foundation",
+    "platform_type": "Online Child Safety & Prevention Charity",
+    "contact_person": "Organization",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.alannahandmadeline.org.au/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Australian charity focused on keeping children and young people safe from violence and online harm, delivering national cyberbullying prevention and digital safety programs.",
+    "contact_channel": "https://www.alannahandmadeline.org.au/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.alannahandmadeline.org.au/"
+    ]
+  }
+]

@@ -1,0 +1,5470 @@
+[
+  {
+    "id": "r3-sv-neo-maine-coalition-against-sexual-assault-mecasa",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Maine Coalition Against Sexual Assault (MECASA)",
+    "platform_type": "Coalition",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.mecasa.org/",
+    "social_handles": {
+      "facebook": "MECASA1",
+      "instagram": "mecasa_maine",
+      "x": "mecasa_maine",
+      "linkedin": "",
+      "youtube": "UCCSkNmsmdIhu9EZjtSu3TVA"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Statewide Maine coalition coordinating sexual assault support centers, prevention education, and survivor-centered policy reform.",
+    "contact_channel": "https://www.mecasa.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.mecasa.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-alabama-coalition-against-rape-acar",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Alabama Coalition Against Rape (ACAR)",
+    "platform_type": "Coalition",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.acar.org/",
+    "social_handles": {
+      "facebook": "AlabamaCoalitionAgainstRape",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Statewide Alabama coalition supporting local rape crisis centers, survivor advocacy, and sexual violence prevention programs.",
+    "contact_channel": "https://www.acar.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.acar.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-washington-coalition-of-sexual-assault-programs",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Washington Coalition of Sexual Assault Programs (WCSAP)",
+    "platform_type": "Coalition",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://wcsap.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Statewide Washington coalition uniting accredited sexual assault programs through training, resources, and policy advocacy.",
+    "contact_channel": "https://wcsap.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://wcsap.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-resilience-formerly-rape-victim-advocates",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Resilience (formerly Rape Victim Advocates)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://www.ourresilience.org/",
+    "social_handles": {
+      "facebook": "resiliencechi",
+      "instagram": "resiliencechi",
+      "x": "",
+      "linkedin": "resiliencechi",
+      "youtube": "iframe_api"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Chicago-based rape crisis organization providing 24/7 hospital medical advocacy, trauma therapy, and sexual violence prevention.",
+    "contact_channel": "info@ourresilience.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.ourresilience.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-day-one-rhode-island",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Day One Rhode Island",
+    "platform_type": "Rape Crisis Centre & Coalition",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://dayoneri.org/",
+    "social_handles": {
+      "facebook": "dayoneri",
+      "instagram": "dayoneri",
+      "x": "dayoneri",
+      "linkedin": "day-one-ri",
+      "youtube": "UCyuN3ilPVGN4woT2SRxZ8HA"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Rhode Island's designated sexual assault coalition and crisis center providing 24/7 helpline, counseling, and prevention services.",
+    "contact_channel": "info@dayoneri.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://dayoneri.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-florida-council-against-sexual-violence-fcasv",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Florida Council Against Sexual Violence (FCASV)",
+    "platform_type": "Coalition",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://www.fcasv.org/",
+    "social_handles": {
+      "facebook": "Florida-Council-Against-Sexual-Violence-156576943711",
+      "instagram": "fcasv",
+      "x": "fcasv",
+      "linkedin": "florida-council-against-sexual-violence",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Florida's statewide coalition uniting certified rape crisis centers to provide survivor advocacy, training, and prevention.",
+    "contact_channel": "https://www.fcasv.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.fcasv.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-sex-abuse-treatment-center-satc-hawai-i",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Sex Abuse Treatment Center (SATC) Hawaiʻi",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://satchawaii.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Hawaiʻi's primary sexual assault treatment center providing 24/7 crisis hotline, medical-forensic exams, and counseling.",
+    "contact_channel": "https://satchawaii.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://satchawaii.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-rape-recovery-center",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Rape Recovery Center",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://www.raperecoverycenter.org/",
+    "social_handles": {
+      "facebook": "raperecoverycenter",
+      "instagram": "raperecoverycenter",
+      "x": "RapeRecoveryCen",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Utah rape crisis center providing 24/7 crisis support, hospital accompaniment, therapy, and prevention education.",
+    "contact_channel": "https://www.raperecoverycenter.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.raperecoverycenter.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-oklahoma-coalition-against-domestic-violence-and",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Oklahoma Coalition Against Domestic Violence and Sexual Assault (OCADVSA)",
+    "platform_type": "Coalition",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://ocadvsa.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Oklahoma's statewide coalition supporting domestic violence and sexual assault survivor service programs and policy reform.",
+    "contact_channel": "https://ocadvsa.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://ocadvsa.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-crime-victims-treatment-center-cvtc",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Crime Victims Treatment Center (CVTC)",
+    "platform_type": "MHPSS & Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://www.cvtcnyc.org/",
+    "social_handles": {
+      "facebook": "cvtcnyc",
+      "instagram": "cvtcnyc",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "New York City trauma-focused center providing free crisis intervention, advocacy, and therapy for sexual assault survivors.",
+    "contact_channel": "https://www.cvtcnyc.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.cvtcnyc.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-victim-rights-law-center-vrlc",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Victim Rights Law Center (VRLC)",
+    "platform_type": "Survivor Legal Aid",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://victimrights.org/",
+    "social_handles": {
+      "facebook": "victimrightslaw",
+      "instagram": "victimrightslaw",
+      "x": "",
+      "linkedin": "victimrightslawcenter",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Survivor Legal Aid",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Nonprofit law center providing free, holistic civil legal representation exclusively to sexual assault survivors in the US.",
+    "contact_channel": "https://victimrights.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://victimrights.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-national-center-on-sexual-exploitation-ncose",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "National Center on Sexual Exploitation (NCOSE)",
+    "platform_type": "Advocacy NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://endsexualexploitation.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Trafficking & Sexual Exploitation",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "US nonprofit advocating against sexual exploitation, trafficking, and image-based sexual abuse through policy and litigation.",
+    "contact_channel": "https://endsexualexploitation.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://endsexualexploitation.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-cleveland-rape-crisis-center-crcc",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Cleveland Rape Crisis Center (CRCC)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://clevelandrapecrisis.org/",
+    "social_handles": {
+      "facebook": "ClevelandRCC",
+      "instagram": "clevelandrcc",
+      "x": "clevelandrcc",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Large Ohio rape crisis center delivering 24/7 hotline, counseling, justice advocacy, and community prevention education.",
+    "contact_channel": "https://clevelandrapecrisis.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://clevelandrapecrisis.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-peace-over-violence",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Peace Over Violence",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://www.peaceoverviolence.org/",
+    "social_handles": {
+      "facebook": "PeaceOverViolence",
+      "instagram": "peaceovrviolnce",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Los Angeles rape crisis and violence prevention organization offering 24/7 hotlines, accompaniment, counseling, and legal aid.",
+    "contact_channel": "info@peaceoverviolence.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.peaceoverviolence.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-new-york-city-alliance-against-sexual-assault",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "New York City Alliance Against Sexual Assault",
+    "platform_type": "Coalition",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://newyorkalliance.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "newyork.alliance",
+      "x": "",
+      "linkedin": "new-york-city-alliance-against-sexual-assault",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "NYC coalition working to prevent sexual violence through policy advocacy, research, training, and survivor support coordination.",
+    "contact_channel": "https://newyorkalliance.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://newyorkalliance.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-1in6",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "1in6",
+    "platform_type": "Survivor Support NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://1in6.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "US nonprofit providing specialized helpline, support groups, and resources for male survivors of sexual abuse and assault.",
+    "contact_channel": "https://1in6.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://1in6.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-pittsburgh-action-against-rape-paar",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Pittsburgh Action Against Rape (PAAR)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://paar.net/",
+    "social_handles": {
+      "facebook": "paarnews",
+      "instagram": "paar.pgh",
+      "x": "",
+      "linkedin": "pittsburgh-action-against-rape",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Pennsylvania rape crisis center offering 24/7 helpline, medical and legal advocacy, trauma counseling, and prevention education.",
+    "contact_channel": "https://paar.net/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://paar.net/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-west-virginia-foundation-for-rape-information-an",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "West Virginia Foundation for Rape Information and Services (FRIS)",
+    "platform_type": "Coalition",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://fris.org/",
+    "social_handles": {
+      "facebook": "wvfris",
+      "instagram": "wvfris",
+      "x": "",
+      "linkedin": "",
+      "youtube": "wvfris"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "West Virginia's statewide sexual assault coalition coordinating rape crisis centers, SART initiatives, and prevention education.",
+    "contact_channel": "https://fris.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://fris.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-kentucky-association-of-sexual-assault-programs",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Kentucky Association of Sexual Assault Programs (KASAP)",
+    "platform_type": "Coalition",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.kasap.org/",
+    "social_handles": {
+      "facebook": "kasapinc",
+      "instagram": "",
+      "x": "KasapKentucky",
+      "linkedin": "kentucky-association-of-sexual-assault-programs",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Statewide coalition representing Kentucky's 13 regional rape crisis centers and advancing sexual violence prevention policy.",
+    "contact_channel": "https://www.kasap.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.kasap.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-callisto",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Callisto",
+    "platform_type": "Survivor Support NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.projectcallisto.org/",
+    "social_handles": {
+      "facebook": "callistoorg",
+      "instagram": "callisto",
+      "x": "callisto",
+      "linkedin": "callisto-tech-to-combat-sexual-assault",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Tech-Facilitated GBV (TFGBV)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Nonprofit technology platform enabling sexual assault survivors to securely document assaults and identify repeat perpetrators.",
+    "contact_channel": "https://www.projectcallisto.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.projectcallisto.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-just-detention-international-jdi",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Just Detention International (JDI)",
+    "platform_type": "Advocacy NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://justdetention.org/",
+    "social_handles": {
+      "facebook": "JDIonFB",
+      "instagram": "justdetentioninternational",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Policy & Legal Reform",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Human rights organization dedicated exclusively to ending sexual abuse in all forms of detention and supporting incarcerated survivors.",
+    "contact_channel": "https://justdetention.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://justdetention.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-woar-philadelphia-center-against-sexual-violence",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "WOAR - Philadelphia Center Against Sexual Violence",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://www.woar.org/",
+    "social_handles": {
+      "facebook": "woarphila",
+      "instagram": "woarphila",
+      "x": "WOARphila",
+      "linkedin": "woar",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Philadelphia's sole rape crisis center providing 24/7 hotline, counseling, court accompaniment, and prevention programs.",
+    "contact_channel": "https://www.woar.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.woar.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-king-county-sexual-assault-resource-center-kcsar",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "King County Sexual Assault Resource Center (KCSARC)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://www.kcsarc.org/en/",
+    "social_handles": {
+      "facebook": "kcsarc",
+      "instagram": "kcsarc",
+      "x": "",
+      "linkedin": "king-county-sexual-assault-resource-center",
+      "youtube": "kcsarc"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Major Washington state sexual assault resource center delivering 24/7 crisis line, therapy, legal advocacy, and prevention.",
+    "contact_channel": "https://www.kcsarc.org/en/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.kcsarc.org/en/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-association-of-alberta-sexual-assault-services-a",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Association of Alberta Sexual Assault Services (AASAS)",
+    "platform_type": "Provincial Coalition",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://aasas.ca/",
+    "social_handles": {
+      "facebook": "AASAS.alta",
+      "instagram": "aasas_ab",
+      "x": "aasasmembership",
+      "linkedin": "aasas",
+      "youtube": "UC-2kuaPLlFcL9pY1RVqHg3w"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Provincial coalition coordinating Alberta's specialized sexual assault centers and One Line for Sexual Violence.",
+    "contact_channel": "https://aasas.ca/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://aasas.ca/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-national-sexual-assault-coalition-resource-shari",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "National Sexual Assault Coalition Resource Sharing Project (RSP)",
+    "platform_type": "Technical Assistance Network",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://resourcesharingproject.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Research & Data",
+      "Prevention & Education"
+    ],
+    "why_relevant": "National initiative providing peer support, training, and capacity building to all US state and territorial sexual assault coalitions.",
+    "contact_channel": "https://resourcesharingproject.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://resourcesharingproject.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-national-crime-victim-law-institute-ncvli",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "National Crime Victim Law Institute (NCVLI)",
+    "platform_type": "Survivor Legal Aid & Policy",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://ncvli.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Survivor Legal Aid",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "National legal education and advocacy organization advancing enforceable legal rights for sexual violence and crime survivors.",
+    "contact_channel": "https://ncvli.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://ncvli.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-sexual-assault-services-of-saskatchewan-sass",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Sexual Assault Services of Saskatchewan (SASS)",
+    "platform_type": "Provincial Coalition",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://sassk.ca/",
+    "social_handles": {
+      "facebook": "sass.sask",
+      "instagram": "sass.sask",
+      "x": "",
+      "linkedin": "denise-mac-donald",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Provincial nonprofit coordinating sexual assault support agencies, education, and advocacy across Saskatchewan.",
+    "contact_channel": "info@sassk.ca",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://sassk.ca/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-sexual-assault-support-centre-of-waterloo-region",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Sexual Assault Support Centre of Waterloo Region (SASC)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.sascwr.org/",
+    "social_handles": {
+      "facebook": "SASCWR",
+      "instagram": "sascwr",
+      "x": "",
+      "linkedin": "sascwr",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Waterloo Region center offering 24/7 support line, trauma counseling, anti-trafficking support, and prevention education.",
+    "contact_channel": "https://www.sascwr.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.sascwr.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-victoria-sexual-assault-centre-vsac",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Victoria Sexual Assault Centre (VSAC)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.vsac.ca/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Victoria, BC feminist center offering crisis response clinic, counseling, victim services, and sexual violence prevention.",
+    "contact_channel": "https://www.vsac.ca/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.vsac.ca/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-avalon-sexual-assault-centre",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Avalon Sexual Assault Centre",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://avaloncentre.ca/",
+    "social_handles": {
+      "facebook": "CentreAvalon",
+      "instagram": "avaloncommunity",
+      "x": "CentreAvalon",
+      "linkedin": "",
+      "youtube": "avalonhfx"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Crisis Helpline",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Halifax-based feminist sexual assault center delivering SANE forensic nursing, counseling, and prevention education.",
+    "contact_channel": "https://avaloncentre.ca/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://avaloncentre.ca/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-san-francisco-women-against-rape-sfwar",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "San Francisco Women Against Rape (SFWAR)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://sfwar.org/",
+    "social_handles": {
+      "facebook": "sfwomenagainstrape",
+      "instagram": "sfwomenagainstrape",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "San Francisco rape crisis center providing 24/7 hotline, medical/legal advocacy, counseling, and anti-sexual violence education.",
+    "contact_channel": "info@sfwar.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://sfwar.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-sexual-assault-centre-of-edmonton-sace",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Sexual Assault Centre of Edmonton (SACE)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.sace.ca/",
+    "social_handles": {
+      "facebook": "sacetalks",
+      "instagram": "sacetalks",
+      "x": "sacetalks",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Edmonton sexual assault center offering 24/7 support line, specialized counseling, and public education programs.",
+    "contact_channel": "info@sace.ca",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.sace.ca/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-sexual-assault-centre-hamilton-and-area-sacha",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Sexual Assault Centre (Hamilton and Area) (SACHA)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://sacha.ca/",
+    "social_handles": {
+      "facebook": "sachahamont",
+      "instagram": "SACHAhamont",
+      "x": "SACHAhamont",
+      "linkedin": "",
+      "youtube": "UCkMkbP_3mDAwh3tUjeqdgmQ"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Feminist sexual assault center in Hamilton providing 24/7 support line, counseling, and public education on sexual violence.",
+    "contact_channel": "https://sacha.ca/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://sacha.ca/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-day-league-dekalb-rape-crisis-center",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Day League (DeKalb Rape Crisis Center)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://wr.dayleague.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Georgia rape crisis center offering 24/7 crisis intervention, legal/medical advocacy, and trauma therapy for survivors.",
+    "contact_channel": "https://wr.dayleague.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://wr.dayleague.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-prince-edward-island-rape-and-sexual-assault-cen",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Prince Edward Island Rape and Sexual Assault Centre (PEIRSAC)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.peirsac.org/",
+    "social_handles": {
+      "facebook": "peirsac",
+      "instagram": "peisexualassaultcentre",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "PEI's specialized center offering free, confidential therapy, advocacy, and public education for sexual violence survivors.",
+    "contact_channel": "https://www.peirsac.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.peirsac.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-regina-sexual-assault-centre",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Regina Sexual Assault Centre",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://reginasexualassaultcentre.ca/",
+    "social_handles": {
+      "facebook": "RSACsupport",
+      "instagram": "rsacsupport",
+      "x": "",
+      "linkedin": "",
+      "youtube": "UCjDO1bSwtM7VUaJrnicgJTw"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Community-based center in Regina offering 24/7 crisis line, trauma counseling, and court accompaniment for sexual assault survivors.",
+    "contact_channel": "https://reginasexualassaultcentre.ca/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://reginasexualassaultcentre.ca/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-toronto-rape-crisis-centre-multicultural-women-a",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Toronto Rape Crisis Centre / Multicultural Women Against Rape (TRCC/MWAR)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://trccmwar.ca/",
+    "social_handles": {
+      "facebook": "torontorapecrisiscentre",
+      "instagram": "trccmwar",
+      "x": "trccmwar",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Toronto grassroots rape crisis center providing 24/7 crisis line, counseling, court support, and anti-oppression education.",
+    "contact_channel": "https://trccmwar.ca/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://trccmwar.ca/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-sexual-violence-new-brunswick-svnb",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Sexual Violence New Brunswick (SVNB)",
+    "platform_type": "Provincial Coalition & Support",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "website_url": "https://svnb.ca/en/",
+    "social_handles": {
+      "facebook": "SVNBVSNB",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Bilingual New Brunswick organization providing sexual assault crisis support, counseling, prevention, and provincial advocacy.",
+    "contact_channel": "https://svnb.ca/en/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://svnb.ca/en/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-sexual-assault-support-centre-of-ottawa-sasc",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Sexual Assault Support Centre of Ottawa (SASC)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://sascottawa.com/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Ottawa support center offering 24/7 crisis line, individual and group counseling, and accompaniment for women survivors.",
+    "contact_channel": "info@sascottawa.com",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://sascottawa.com/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-bc-society-for-male-survivors-of-sexual-abuse",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "BC Society for Male Survivors of Sexual Abuse",
+    "platform_type": "Survivor Support NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://bc-malesurvivors.com/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "British Columbia nonprofit providing specialized trauma therapy, support groups, and advocacy for male survivors of sexual abuse.",
+    "contact_channel": "https://bc-malesurvivors.com/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://bc-malesurvivors.com/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-ottawa-rape-crisis-centre-orcc",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Ottawa Rape Crisis Centre (ORCC)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://orcc.net/",
+    "social_handles": {
+      "facebook": "ORCCsupports",
+      "instagram": "orccsupports",
+      "x": "ORCCsupports",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Feminist rape crisis center in Ottawa offering 24/7 crisis line, counseling, and advocacy for women survivors of sexual violence.",
+    "contact_channel": "https://orcc.net/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://orcc.net/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-women-and-girls-network-wgn",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Women and Girls Network (WGN)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.wgn.org.uk/",
+    "social_handles": {
+      "facebook": "wgnlondon",
+      "instagram": "womenandgirlsnetwork",
+      "x": "",
+      "linkedin": "women-and-girls-network",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "London specialist charity delivering free holistic healing, counseling, and advocacy for women and girls affected by gendered violence.",
+    "contact_channel": "https://www.wgn.org.uk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.wgn.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-bradford-rape-crisis",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Bradford Rape Crisis",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://bradfordrapecrisis.org.uk/",
+    "social_handles": {
+      "facebook": "brcg.co.uk",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Bradford specialist charity providing free confidential support, counseling, and advocacy for women and girls.",
+    "contact_channel": "https://bradfordrapecrisis.org.uk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://bradfordrapecrisis.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-rape-crisis-south-london-rasasc",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Rape Crisis South London (RASASC)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.rapecrisissouthlondon.org/",
+    "social_handles": {
+      "facebook": "rape.and.abuse.support.centre",
+      "instagram": "rapecrisis.southlondon",
+      "x": "",
+      "linkedin": "rape-crisis-south-london",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Specialist Rape Crisis center in South London offering helpline, trauma counseling, and advocacy for women and girls.",
+    "contact_channel": "https://www.rapecrisissouthlondon.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.rapecrisissouthlondon.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-sheffield-rape-and-sexual-abuse-centre-srasac",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Sheffield Rape and Sexual Abuse Centre (SRASAC)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.srasac.org.uk/",
+    "social_handles": {
+      "facebook": "Srasac",
+      "instagram": "srasac",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Specialist Rape Crisis center in Sheffield offering counseling, ISVA support, and helpline services for survivors.",
+    "contact_channel": "https://www.srasac.org.uk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.srasac.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-coventry-rape-and-sexual-abuse-centre-crasac",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Coventry Rape and Sexual Abuse Centre (CRASAC)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.crasac.org.uk/",
+    "social_handles": {
+      "facebook": "CRASAC",
+      "instagram": "crasac_cov",
+      "x": "",
+      "linkedin": "crasac",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Coventry specialist center providing helpline, counseling, and ISVA support for survivors of sexual violence.",
+    "contact_channel": "https://www.crasac.org.uk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.crasac.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-survivorsuk",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "SurvivorsUK",
+    "platform_type": "Survivor Support NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.survivorsuk.org/",
+    "social_handles": {
+      "facebook": "SurvivorsUK",
+      "instagram": "survivorsukcharity",
+      "x": "survivorsuk",
+      "linkedin": "survivorsuk",
+      "youtube": "SurvivorsUK"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "UK specialist charity providing helpline, counseling, and ISVA advocacy for men, boys, and non-binary survivors of sexual violence.",
+    "contact_channel": "https://www.survivorsuk.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.survivorsuk.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-support-after-rape-and-sexual-violence-leeds-sar",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Support After Rape and Sexual Violence Leeds (SARSVL)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://supportafterrapeleeds.org.uk/",
+    "social_handles": {
+      "facebook": "SARSVL",
+      "instagram": "",
+      "x": "SARSVL",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Leeds Rape Crisis center providing free confidential helpline, counseling, and advocacy for women and girls.",
+    "contact_channel": "support@sarsvl.org.uk",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://supportafterrapeleeds.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-somerset-and-avon-rape-and-sexual-abuse-support",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Somerset and Avon Rape and Sexual Abuse Support (SARSAS)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.sarsas.org.uk/",
+    "social_handles": {
+      "facebook": "SARSAS.helpline",
+      "instagram": "sarsasupport",
+      "x": "",
+      "linkedin": "sarsas",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Specialist support service across Bristol, Somerset, and Avon providing helpline, counseling, and advocacy for survivors.",
+    "contact_channel": "support@sarsas.org.uk",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.sarsas.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-devon-rape-crisis-and-sexual-abuse-services",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Devon Rape Crisis and Sexual Abuse Services",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://devonrapecrisis.org.uk/",
+    "social_handles": {
+      "facebook": "pages",
+      "instagram": "devonrapecrisis",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Countywide charity providing helpline, trauma therapy, and independent advocacy across Devon.",
+    "contact_channel": "info@devonrapecrisis.org.uk",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://devonrapecrisis.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-rape-and-sexual-abuse-support-centre-rasac-wales",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Rape and Sexual Abuse Support Centre (RASAC) Wales",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "cy"
+    ],
+    "website_url": "https://www.rasawales.org.uk/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Bilingual Rape Crisis center in North Wales offering free specialist counseling, helpline, and advocacy.",
+    "contact_channel": "info@rasacymru.org.uk",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.rasawales.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-notts-svss-nottinghamshire-sexual-violence-suppo",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Notts SVSS (Nottinghamshire Sexual Violence Support Services)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://nottssvss.org.uk/",
+    "social_handles": {
+      "facebook": "NottsSVSS",
+      "instagram": "nottssvss",
+      "x": "",
+      "linkedin": "nottssvss",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Nottinghamshire's Rape Crisis center providing confidential helpline, trauma therapy, and ISVA advocacy.",
+    "contact_channel": "https://nottssvss.org.uk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://nottssvss.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-gloucestershire-rape-and-sexual-abuse-centre-gra",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Gloucestershire Rape and Sexual Abuse Centre (GRASAC)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.glosrasac.org/",
+    "social_handles": {
+      "facebook": "glosrasac",
+      "instagram": "glosrasac",
+      "x": "",
+      "linkedin": "gloucestershire-rape-and-sexual-abuse-centre",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Gloucestershire Rape Crisis center providing free confidential helpline, counseling, and advocacy for survivors.",
+    "contact_channel": "info@glosrasac.org.uk",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.glosrasac.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-sericc-south-essex-rape-and-incest-crisis-centre",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "SERICC (South Essex Rape and Incest Crisis Centre)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://sericc.org.uk/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "Synergy_RCC",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Essex Rape Crisis center offering specialist trauma counseling, ISVA advocacy, and helpline support.",
+    "contact_channel": "https://sericc.org.uk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://sericc.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-nia-ending-violence-against-women-and-girls",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "nia (Ending Violence Against Women and Girls)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://niaendingviolence.org.uk/",
+    "social_handles": {
+      "facebook": "nia-251422554894630",
+      "instagram": "",
+      "x": "nia_endingVAWG",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Shelter & Safe House",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "East London specialist charity running Rape Crisis services, refuges, and advocacy for women and girls.",
+    "contact_channel": "https://niaendingviolence.org.uk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://niaendingviolence.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-cambridge-rape-crisis-centre",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Cambridge Rape Crisis Centre",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://cambridgerapecrisis.org.uk/",
+    "social_handles": {
+      "facebook": "CambridgeRapeCrisis",
+      "instagram": "cambridgerapecrisis",
+      "x": "",
+      "linkedin": "cambridgerapecrisis",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Independent charity offering free confidential helpline, counseling, and advocacy to women and girls in Cambridgeshire.",
+    "contact_channel": "https://cambridgerapecrisis.org.uk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://cambridgerapecrisis.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-we-are-survivors",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "We Are Survivors",
+    "platform_type": "Survivor Support NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.wearesurvivors.org.uk/",
+    "social_handles": {
+      "facebook": "SurvivorsMcr",
+      "instagram": "thisissurvivors",
+      "x": "ThisIsSurvivors",
+      "linkedin": "",
+      "youtube": "UC7Ao8kSYxQryf7VacGf64_g"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "UK charity dedicated to breaking the silence of sexual abuse against boys, men, and non-binary survivors.",
+    "contact_channel": "https://www.wearesurvivors.org.uk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.wearesurvivors.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-rape-and-sexual-abuse-centre-rsacc-darlington-du",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Rape and Sexual Abuse Centre (RSACC) Darlington & Durham",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.rsacc-thecentre.org.uk/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Specialist Rape Crisis center serving Darlington and County Durham with counseling, helpline, and advocacy.",
+    "contact_channel": "https://www.rsacc-thecentre.org.uk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.rsacc-thecentre.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-manchester-rape-crisis",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Manchester Rape Crisis",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://manchesterrapecrisis.co.uk/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "gm_rapecrisis",
+      "x": "",
+      "linkedin": "greater-manchester-rape-crisis",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Women-run Rape Crisis center in Greater Manchester offering confidential helpline, counseling, and advocacy.",
+    "contact_channel": "https://manchesterrapecrisis.co.uk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://manchesterrapecrisis.co.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-rasa-merseyside",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "RASA Merseyside",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://rasamerseyside.org/",
+    "social_handles": {
+      "facebook": "RASAMerseyside",
+      "instagram": "rasa_merseyside",
+      "x": "",
+      "linkedin": "",
+      "youtube": "UCGmCI10Ozvd7oC0cVTP4LQw"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Specialist rape and sexual abuse center serving Merseyside with counseling, ISVA advocacy, and helpline support.",
+    "contact_channel": "https://rasamerseyside.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://rasamerseyside.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-herts-rape-crisis",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Herts Rape Crisis",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://hertsrapecrisis.org.uk/",
+    "social_handles": {
+      "facebook": "pages",
+      "instagram": "",
+      "x": "hertsrapecrisi5",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Hertfordshire specialist Rape Crisis center delivering free counseling, advocacy, and crisis support.",
+    "contact_channel": "helpline@hertsrapecrisis.org.uk",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://hertsrapecrisis.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-en-avant-toute-s",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "France",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "En Avant Toute(s)",
+    "platform_type": "Crisis Support NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "fr"
+    ],
+    "website_url": "https://enavanttoutes.fr/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Crisis Helpline",
+      "Prevention & Education"
+    ],
+    "why_relevant": "French association running commentonsaime.fr chat support for young survivors of domestic and sexual violence.",
+    "contact_channel": "https://enavanttoutes.fr/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://enavanttoutes.fr/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-survivors-network-sussex",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Survivors' Network (Sussex)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://survivorsnetwork.org.uk/",
+    "social_handles": {
+      "facebook": "survivorsnet",
+      "instagram": "survivorsnetwork",
+      "x": "SurvivorsnetBtn",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Sussex's Rape Crisis center providing trauma therapy, ISVA advocacy, group support, and sexual violence prevention.",
+    "contact_channel": "info@survivorsnetwork.org.uk",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://survivorsnetwork.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-west-mercia-rape-and-sexual-abuse-support-centre",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "West Mercia Rape and Sexual Abuse Support Centre (WMRSASC)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://wmrsasc.org.uk/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "wmrsasc",
+      "x": "wmrsasc",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Regional Rape Crisis center providing free helpline, counseling, and ISVA advocacy across West Mercia.",
+    "contact_channel": "https://wmrsasc.org.uk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://wmrsasc.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-lincolnshire-rape-crisis",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Lincolnshire Rape Crisis",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://lincolnshirerapecrisis.org.uk/",
+    "social_handles": {
+      "facebook": "Lincolnshirerapecrisis",
+      "instagram": "lincolnshirerapecrisis",
+      "x": "LincsRapeCrisis",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Countywide Lincolnshire charity offering free specialist counseling and advocacy for sexual violence survivors.",
+    "contact_channel": "info@lincolnshirerapecrisis.org.uk",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://lincolnshirerapecrisis.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-donegal-sexual-abuse-and-rape-crisis-centre",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Ireland",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Donegal Sexual Abuse and Rape Crisis Centre",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://donegalrapecrisis.ie/",
+    "social_handles": {
+      "facebook": "DSARCC",
+      "instagram": "donegalrapecrisis",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Independent Rape Crisis center providing free confidential counseling and helpline services across Donegal.",
+    "contact_channel": "https://donegalrapecrisis.ie/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://donegalrapecrisis.ie/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-stop-aux-violences-sexuelles-svs",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "France",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Stop aux Violences Sexuelles (SVS)",
+    "platform_type": "Prevention & Advocacy NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "fr"
+    ],
+    "website_url": "https://www.stopauxviolencessexuelles.com/",
+    "social_handles": {
+      "facebook": "pages",
+      "instagram": "",
+      "x": "SVSassociation",
+      "linkedin": "stop-aux-violences-sexuelles-830835151",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education",
+      "Policy & Legal Reform",
+      "Child Sexual Abuse & Exploitation (CSAE)"
+    ],
+    "why_relevant": "French organization working to prevent and eradicate sexual violence through education, training, and public health advocacy.",
+    "contact_channel": "contact@stopauxviolencessexuelles.com",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.stopauxviolencessexuelles.com/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-kerry-rape-sexual-abuse-centre",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Ireland",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Kerry Rape & Sexual Abuse Centre",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.krsac.com/",
+    "social_handles": {
+      "facebook": "KerryRapeCrisis",
+      "instagram": "Kerryrapeandsexualabusecentre",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "County Kerry center providing free confidential crisis support, counseling, and accompaniment for sexual violence survivors.",
+    "contact_channel": "https://www.krsac.com/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.krsac.com/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-association-m-moire-traumatique-et-victimologie",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "France",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Association Mémoire Traumatique et Victimologie",
+    "platform_type": "Research & Advocacy NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "fr"
+    ],
+    "website_url": "https://www.memoiretraumatique.org/",
+    "social_handles": {
+      "facebook": "pages",
+      "instagram": "",
+      "x": "memoiretrauma",
+      "linkedin": "",
+      "youtube": "UCirpJdnYp63RSdPIoIFao7Q"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Research & Data",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Leading French organization advancing clinical research, training, and survivor care on trauma from sexual violence.",
+    "contact_channel": "https://www.memoiretraumatique.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.memoiretraumatique.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-centrum-seksueel-geweld-csg",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Netherlands",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Centrum Seksueel Geweld (CSG)",
+    "platform_type": "National Crisis Network",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "nl",
+      "en"
+    ],
+    "website_url": "https://centrumseksueelgeweld.nl/",
+    "social_handles": {
+      "facebook": "centrumseksueelgeweld",
+      "instagram": "centrumseksueelgeweld",
+      "x": "csg_08000188",
+      "linkedin": "centrum-seksueel-geweld",
+      "youtube": "UCBnRr0LtijNMzOBBq3x1bcg"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "National Dutch network of 24/7 acute sexual assault centers uniting forensic medical, psychological, and police care.",
+    "contact_channel": "https://centrumseksueelgeweld.nl/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://centrumseksueelgeweld.nl/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-lara-fachstelle-gegen-sexualisierte-gewalt-an-fr",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Germany",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "LARA – Fachstelle gegen sexualisierte Gewalt an Frauen*",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "de",
+      "en"
+    ],
+    "website_url": "https://lara-berlin.de/home",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Berlin specialist counseling center providing crisis intervention, legal advice, and psychosocial care for sexual violence survivors.",
+    "contact_channel": "beratung@lara-berlin.de",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://lara-berlin.de/home"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-frauennotruf-frankfurt",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Germany",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Frauennotruf Frankfurt",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "de",
+      "en"
+    ],
+    "website_url": "https://www.frauennotruf-frankfurt.de/home",
+    "social_handles": {
+      "facebook": "Frauennotruf.Frankfurt",
+      "instagram": "frauennotruf.ffm",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Frankfurt counseling center supporting women and girls who have experienced rape, sexual assault, or abuse.",
+    "contact_channel": "beratung@frauennotruf-frankfurt.de",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.frauennotruf-frankfurt.de/home"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-wildwasser-e-v-berlin",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Germany",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Wildwasser e.V. Berlin",
+    "platform_type": "Survivor Support NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "de"
+    ],
+    "website_url": "https://wildwasser-berlin.de/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Pioneering German organization offering counseling, crisis support, and prevention for sexualized violence and abuse.",
+    "contact_channel": "https://wildwasser-berlin.de/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://wildwasser-berlin.de/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-wonsa-world-of-no-sexual-abuse",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Sweden",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Wonsa (World of No Sexual Abuse)",
+    "platform_type": "Medical & MHPSS Clinic",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "sv",
+      "en"
+    ],
+    "website_url": "https://wonsa.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Research & Data"
+    ],
+    "why_relevant": "Stockholm specialist clinic and research foundation delivering evidence-based trauma treatment for sexual abuse survivors.",
+    "contact_channel": "https://wonsa.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://wonsa.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-tauwetter-e-v",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Germany",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Tauwetter e.V.",
+    "platform_type": "Survivor Support NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "de"
+    ],
+    "website_url": "https://tauwetter.de/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "tauwetter_e.v",
+      "x": "",
+      "linkedin": "",
+      "youtube": "tauwetter_e.V"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Berlin specialist contact and counseling center for men who experienced sexualized violence in childhood or adulthood.",
+    "contact_channel": "https://tauwetter.de/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://tauwetter.de/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-punt-vzw",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Belgium",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Punt. vzw",
+    "platform_type": "Advocacy & Support NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "nl"
+    ],
+    "website_url": "https://www.puntvzw.be/",
+    "social_handles": {
+      "facebook": "puntvzw",
+      "instagram": "puntvzw",
+      "x": "",
+      "linkedin": "punt-vzw",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Policy & Legal Reform",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Flemish nonprofit providing guidance, information, and policy advocacy for survivors of sexually transgressive behavior.",
+    "contact_channel": "info@puntvzw.be",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.puntvzw.be/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-frauenberatung-d-sseldorf",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Germany",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Frauenberatung Düsseldorf",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "de"
+    ],
+    "website_url": "https://frauenberatungsstelle.de/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Düsseldorf specialist center offering free counseling and crisis support for women affected by sexualized violence.",
+    "contact_channel": "info@frauenberatungsstelle.de",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://frauenberatungsstelle.de/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-notruf-f-r-vergewaltigte-frauen-e-v-k-ln",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Germany",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Notruf für vergewaltigte Frauen e.V. Köln",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "de"
+    ],
+    "website_url": "https://notruf-koeln.de/",
+    "social_handles": {
+      "facebook": "NotrufKoeln",
+      "instagram": "notrufkoeln",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Cologne rape crisis center providing anonymous counseling, trauma support, and legal accompaniment.",
+    "contact_channel": "https://notruf-koeln.de/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://notruf-koeln.de/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-novahuset",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Sweden",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Novahuset",
+    "platform_type": "Survivor Support NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "sv"
+    ],
+    "website_url": "https://www.novahuset.com/",
+    "social_handles": {
+      "facebook": "Novahuset2008",
+      "instagram": "novahuset",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Swedish nonprofit offering confidential support, peer chat, and education for people subjected to sexual violence.",
+    "contact_channel": "info@novahuset.com",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.novahuset.com/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-dixi-ressurssenter",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Norway",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Dixi Ressurssenter",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "no"
+    ],
+    "website_url": "https://www.dixi.no/en/",
+    "social_handles": {
+      "facebook": "Dixiressurssenter",
+      "instagram": "dixiressurssenter",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "Norwegian resource center providing free low-threshold psychosocial support and peer groups for rape survivors.",
+    "contact_channel": "https://www.dixi.no/en/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.dixi.no/en/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-asociaci-n-de-asistencia-a-mujeres-violadas-aamv",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Spain",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Asociación de Asistencia a Mujeres Violadas (AAMV)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://www.aamv.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Historic Madrid specialist association providing free psychological and legal assistance to women survivors of rape.",
+    "contact_channel": "https://www.aamv.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.aamv.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-zartbitter-e-v",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Germany",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Zartbitter e.V.",
+    "platform_type": "Prevention & Support NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "de"
+    ],
+    "website_url": "https://zartbitter.de/",
+    "social_handles": {
+      "facebook": "Zartbitter.Hilfe.gegen.Missbrauch",
+      "instagram": "zartbitter_ev",
+      "x": "Zartbitter_eV",
+      "linkedin": "",
+      "youtube": "ZartbitterEVKoeln"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Cologne contact and information center against sexual abuse of girls and boys providing counseling and prevention.",
+    "contact_channel": "info@zartbitter.de",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://zartbitter.de/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-bjarkarhl",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Iceland",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Bjarkarhlíð",
+    "platform_type": "Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "is",
+      "en"
+    ],
+    "website_url": "https://bjarkarhlid.is/",
+    "social_handles": {
+      "facebook": "bjarkarhlid",
+      "instagram": "bjarkarhlidrvk",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Reykjavik family justice and crisis center offering coordinated counseling, legal, and support services for violence survivors.",
+    "contact_channel": "https://bjarkarhlid.is/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://bjarkarhlid.is/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-frauenberatung-sexuelle-gewalt-z-rich",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Switzerland",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Frauenberatung sexuelle Gewalt Zürich",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "de"
+    ],
+    "website_url": "https://www.frauenberatung.ch/",
+    "social_handles": {
+      "facebook": "www.frauenberatung.ch",
+      "instagram": "frauenberatung_sexuelle_gewalt",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "Zurich specialist counseling center supporting women who have experienced sexualized violence.",
+    "contact_channel": "info@frauenberatung.ch",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.frauenberatung.ch/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-frauennotruf-m-nchen",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Germany",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Frauennotruf München",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "de",
+      "en"
+    ],
+    "website_url": "https://frauennotruf-muenchen.de/",
+    "social_handles": {
+      "facebook": "Beratungsstelle-Frauennotruf-M",
+      "instagram": "frauennotruf_muc",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Munich specialist rape crisis and counseling center offering immediate support, legal orientation, and trauma care.",
+    "contact_channel": "info@frauennotruf-muenchen.de",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://frauennotruf-muenchen.de/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-frauennotruf-wien-24-stunden-frauennotruf",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Austria",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Frauennotruf Wien (24-Stunden Frauennotruf)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "de",
+      "en"
+    ],
+    "website_url": "https://www.wien.gv.at/frauen/24-stunden-frauennotruf",
+    "social_handles": {
+      "facebook": "wien.at",
+      "instagram": "stadtwien",
+      "x": "Stadt_Wien",
+      "linkedin": "city-of-vienna",
+      "youtube": "stadt_wien"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Vienna's 24/7 crisis hotline and specialist counseling service for women and girls affected by sexualized violence.",
+    "contact_channel": "https://www.wien.gv.at/frauen/24-stunden-frauennotruf",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.wien.gv.at/frauen/24-stunden-frauennotruf"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-incest-trauma-center-belgrade",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Serbia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Incest Trauma Center – Belgrade",
+    "platform_type": "MHPSS & Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "sr",
+      "en"
+    ],
+    "website_url": "https://incesttraumacentar.org.rs/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Belgrade specialist center providing crisis care, trauma therapy, and education against child and adult sexual violence.",
+    "contact_channel": "https://incesttraumacentar.org.rs/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://incesttraumacentar.org.rs/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-medica-gjakova",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Kosovo",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Medica Gjakova",
+    "platform_type": "MHPSS & Advocacy NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "sq",
+      "en"
+    ],
+    "website_url": "https://medicagjakova.org/",
+    "social_handles": {
+      "facebook": "medica.gjakova",
+      "instagram": "medicagjakova",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Kosovo NGO delivering psychosocial, medical, and legal support for survivors of conflict-related sexual violence.",
+    "contact_channel": "https://medicagjakova.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://medicagjakova.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-quebrar-o-sil-ncio",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Portugal",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Quebrar o Silêncio",
+    "platform_type": "Survivor Support NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "pt",
+      "en"
+    ],
+    "website_url": "https://www.quebrarosilencio.pt/",
+    "social_handles": {
+      "facebook": "quebrarosilencio",
+      "instagram": "quebrar_o_silencio",
+      "x": "SilencioQuebrar",
+      "linkedin": "",
+      "youtube": "QuebraroSilencio"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Portuguese specialist charity providing free psychological and legal support for male survivors of sexual abuse.",
+    "contact_channel": "info@quebrarosilencio.pt",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.quebrarosilencio.pt/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-viol-secours",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Switzerland",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Viol-Secours",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "fr"
+    ],
+    "website_url": "https://viol-secours.ch/",
+    "social_handles": {
+      "facebook": "violsecoursgeneve",
+      "instagram": "violsecoursgeneve",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Geneva rape crisis and counseling association providing free confidential support for women survivors of sexual violence.",
+    "contact_channel": "https://viol-secours.ch/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://viol-secours.ch/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-tamar-beratungsstelle-f-r-misshandelte-und-sexue",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Austria",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Tamar – Beratungsstelle für misshandelte und sexuell missbrauchte Frauen",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "de"
+    ],
+    "website_url": "https://tamar.at/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Survivor Legal Aid"
+    ],
+    "why_relevant": "Austrian specialist counseling center providing therapy and legal accompaniment for women and girls experiencing sexual abuse.",
+    "contact_channel": "https://tamar.at/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://tamar.at/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-sexual-assault-support-service-sass-tasmania",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Sexual Assault Support Service (SASS) Tasmania",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.sass.org.au/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "sexual-assault-support-service-tasmania",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Free and confidential specialist service in Southern Tasmania for survivors of sexual assault, abuse, and their supporters.",
+    "contact_channel": "https://www.sass.org.au/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.sass.org.au/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-bravehearts",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Bravehearts",
+    "platform_type": "Child Protection NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://bravehearts.org.au/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Australian organization dedicated to the prevention and treatment of child sexual abuse through counseling, education, and advocacy.",
+    "contact_channel": "https://bravehearts.org.au/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://bravehearts.org.au/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-blue-knot-foundation",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Blue Knot Foundation",
+    "platform_type": "National Centre of Excellence",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://blueknot.org.au/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Australia's National Centre of Excellence for Complex Trauma supporting adult survivors of childhood sexual abuse and violence.",
+    "contact_channel": "https://blueknot.org.au/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://blueknot.org.au/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-child-wise",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Child Wise",
+    "platform_type": "Child Protection NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.childwise.org.au/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Australian national child abuse prevention charity offering training, safeguarding, and helpline support against child sexual abuse.",
+    "contact_channel": "https://www.childwise.org.au/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.childwise.org.au/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-yarrow-place-rape-and-sexual-assault-service",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Yarrow Place Rape and Sexual Assault Service",
+    "platform_type": "Medical & MHPSS Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.wchn.sa.gov.au/our-network/yarrow-place",
+    "social_handles": {
+      "facebook": "WCHNetwork",
+      "instagram": "wchnetwork",
+      "x": "",
+      "linkedin": "women-s-and-children-s-health-network",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "South Australia's lead specialist rape and sexual assault service offering 24/7 forensic medical, crisis, and counseling care.",
+    "contact_channel": "info@yarrowplace.sa.gov.au",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.wchn.sa.gov.au/our-network/yarrow-place"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-brisbane-rape-and-incest-survivors-support-centr",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Brisbane Rape and Incest Survivors Support Centre (BRISSC)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://brissc.org.au/",
+    "social_handles": {
+      "facebook": "brissc.survivorssupportcentre",
+      "instagram": "brisscsurvivorscentre",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Community-based feminist organization in Brisbane providing free counseling, support groups, and advocacy for women survivors.",
+    "contact_channel": "admin@brissc.org.au",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://brissc.org.au/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-knowmore-legal-service",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "knowmore Legal Service",
+    "platform_type": "Survivor Legal Aid",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://knowmore.org.au/",
+    "social_handles": {
+      "facebook": "knowmorelegal",
+      "instagram": "knowmorelegal",
+      "x": "",
+      "linkedin": "knowmore-legal",
+      "youtube": "knowmorelegalservices6605"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Survivor Legal Aid",
+      "Child Sexual Abuse & Exploitation (CSAE)"
+    ],
+    "why_relevant": "Free, independent community legal center across Australia assisting survivors of child sexual abuse with redress and justice.",
+    "contact_channel": "https://knowmore.org.au/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://knowmore.org.au/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-casa-house-centre-against-sexual-assault",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "CASA House (Centre Against Sexual Assault)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.casahouse.com.au/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Melbourne hospital-based center providing 24/7 crisis care, advocacy, and trauma counseling for sexual assault survivors.",
+    "contact_channel": "https://www.casahouse.com.au/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.casahouse.com.au/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-the-sexual-assault-family-violence-centre-safv",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "The Sexual Assault & Family Violence Centre (SAFV)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.safvcentre.org.au/",
+    "social_handles": {
+      "facebook": "safvcentre",
+      "instagram": "thesafvcentre",
+      "x": "SAFVCentre",
+      "linkedin": "barwon-casa",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Regional Victorian specialist center delivering 24/7 crisis response, counseling, and advocacy for sexual assault and family violence.",
+    "contact_channel": "https://www.safvcentre.org.au/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.safvcentre.org.au/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-centre-against-sexual-violence-casv-queensland",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Centre Against Sexual Violence (CASV) Queensland",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://casv.org.au/",
+    "social_handles": {
+      "facebook": "casvinc",
+      "instagram": "casvinc",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Queensland specialist service offering free confidential counseling and education for women survivors of sexual violence.",
+    "contact_channel": "admin@casv.org.au",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://casv.org.au/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-safe-network",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "New Zealand",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Safe Network",
+    "platform_type": "Prevention & MHPSS NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.safenetwork.org.nz/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "New Zealand specialist clinical charity delivering assessment, intervention, and prevention programs for harmful sexual behavior.",
+    "contact_channel": "info@safenetwork.org.nz",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.safenetwork.org.nz/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-stop-trust",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "New Zealand",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "STOP Trust",
+    "platform_type": "Prevention & MHPSS NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.stop.org.nz/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "South Island specialist provider offering community-based prevention and intervention services to stop sexual abuse.",
+    "contact_channel": "info@stop.org.nz",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.stop.org.nz/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-illawarra-women-s-health-centre",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Illawarra Women's Health Centre",
+    "platform_type": "Women's Health & MHPSS",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.womenshealthcentre.com.au/",
+    "social_handles": {
+      "facebook": "womenshealthcentre",
+      "instagram": "illawarrawomenshealthcentre",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Specialist NSW women's health center operating trauma recovery programs for survivors of domestic and sexual violence.",
+    "contact_channel": "info@womenshealthcentre.com.au",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.womenshealthcentre.com.au/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-survivors-mates-support-network-samsn",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Survivors & Mates Support Network (SAMSN)",
+    "platform_type": "Survivor Support NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://samsn.org.au/",
+    "social_handles": {
+      "facebook": "SAMSNAUS",
+      "instagram": "samsn_aus",
+      "x": "",
+      "linkedin": "samsn",
+      "youtube": "UCk5SbG4qJr8wPSRGPx2o6OA"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Australian national charity providing peer support groups, counseling, and advocacy for male survivors of child sexual abuse.",
+    "contact_channel": "media@samsn.org.au",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://samsn.org.au/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-tautoko-mai-sexual-harm-support",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "New Zealand",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Tautoko Mai Sexual Harm Support",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "mi"
+    ],
+    "website_url": "https://tautokomai.co.nz/",
+    "social_handles": {
+      "facebook": "tautokomaiSHS",
+      "instagram": "tautoko_mai",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Bay of Plenty specialist service offering 24/7 crisis response, counseling, and advocacy for survivors of sexual harm.",
+    "contact_channel": "admin@tautokomai.co.nz",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://tautokomai.co.nz/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-korowai-tumanako",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "New Zealand",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Korowai Tumanako",
+    "platform_type": "Kaupapa Māori MHPSS NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "mi"
+    ],
+    "website_url": "https://www.korowaitumanako.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Kaupapa Māori specialist service delivering culturally grounded prevention and intervention for sexual harm.",
+    "contact_channel": "https://www.korowaitumanako.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.korowaitumanako.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-laurel-house-sexual-assault-support-services-nor",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Laurel House (Sexual Assault Support Services North & North West Tasmania)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.laurelhouse.org.au/",
+    "social_handles": {
+      "facebook": "LaurelHouseTAS",
+      "instagram": "laurelhousetas",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Specialist sexual assault support service providing crisis response and trauma counseling across Northern Tasmania.",
+    "contact_channel": "https://www.laurelhouse.org.au/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.laurelhouse.org.au/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-sexual-abuse-support-and-healing-sash-nelson",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "New Zealand",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Sexual Abuse Support and Healing (SASH) Nelson",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://sash.co.nz/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Nelson-Tasman specialist sexual abuse agency providing 24/7 crisis support, counseling, and community education.",
+    "contact_channel": "https://sash.co.nz/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://sash.co.nz/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-zig-zag-young-women-s-resource-centre",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Zig Zag Young Women's Resource Centre",
+    "platform_type": "Survivor Support NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://zigzag.org.au/",
+    "social_handles": {
+      "facebook": "Zig-Zag-Young-Womens-Resource-Centre-Inc-360465224056888",
+      "instagram": "zigzagsupportcentre",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Shelter & Safe House",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Brisbane specialist center supporting young women affected by sexual assault and homelessness.",
+    "contact_channel": "info@zigzag.org.au",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://zigzag.org.au/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-safe-to-talk-he-pai-ki-te-k-rero",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "New Zealand",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Safe to Talk (He Pai ki te Kōrero)",
+    "platform_type": "National Crisis Helpline",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "mi"
+    ],
+    "website_url": "https://www.safetotalk.nz/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "New Zealand's free 24/7 national sexual harm helpline offering confidential phone, text, and webchat support.",
+    "contact_channel": "support@safetotalk.nz",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.safetotalk.nz/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-south-eastern-centre-against-sexual-assault-seca",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "South Eastern Centre Against Sexual Assault (SECASA)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://secasa.org.au/",
+    "social_handles": {
+      "facebook": "SouthEasternCASA",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Victorian specialist center providing free 24/7 crisis care, counseling, and advocacy for sexual assault survivors.",
+    "contact_channel": "https://secasa.org.au/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://secasa.org.au/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-canberra-rape-crisis-centre-crcc",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Canberra Rape Crisis Centre (CRCC)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://crcc.org.au/",
+    "social_handles": {
+      "facebook": "canberrarapecrisiscentre",
+      "instagram": "canberrarapecrisiscentre",
+      "x": "",
+      "linkedin": "canberra-rape-crisis-centre-act",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "ACT's primary rape crisis center providing 24/7 crisis support, trauma counseling, advocacy, and community education.",
+    "contact_channel": "crisis@crcc.org.au",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://crcc.org.au/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-anova-london-sexual-assault-centre-shelters",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Anova (London Sexual Assault Centre & Shelters)",
+    "platform_type": "Rape Crisis Centre & Shelter",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.anovafuture.org/",
+    "social_handles": {
+      "facebook": "AnovaFuture",
+      "instagram": "anovafutureldn",
+      "x": "",
+      "linkedin": "anova-a-future-without-violence",
+      "youtube": "anovafuture"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Shelter & Safe House",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "London, Ontario organization uniting sexual assault crisis counseling, 24/7 helpline, and women's emergency shelters.",
+    "contact_channel": "https://www.anovafuture.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.anovafuture.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-women-s-centre-cornwall",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Women's Centre Cornwall",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.womenscentrecornwall.org.uk/",
+    "social_handles": {
+      "facebook": "WomensCentreCornwall",
+      "instagram": "womenscentrecornwall",
+      "x": "WomensCCornwall",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Cornwall specialist Rape Crisis center offering free trauma counseling, advocacy, and peer support for women and girls.",
+    "contact_channel": "admin@womenscentrecornwall.org.uk",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.womenscentrecornwall.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-sexual-assault-centre-kingston-sack",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Sexual Assault Centre Kingston (SACK)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.sackingston.com/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Kingston specialist center providing 24/7 crisis line, trauma counseling, and public education on sexual violence.",
+    "contact_channel": "https://www.sackingston.com/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.sackingston.com/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-kawartha-sexual-assault-centre-ksac",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Kawartha Sexual Assault Centre (KSAC)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://kawarthasexualassaultcentre.com/",
+    "social_handles": {
+      "facebook": "KawarthaSAC",
+      "instagram": "kawartha_SAC",
+      "x": "Kawartha_SAC",
+      "linkedin": "",
+      "youtube": "kawarthasac"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Peterborough and Kawartha Lakes center offering 24/7 crisis support, counseling, and sexual violence prevention.",
+    "contact_channel": "info@kawarthasac.ca",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://kawarthasexualassaultcentre.com/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-rasac-kirklees-calderdale-wakefield",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "RASAC (Kirklees, Calderdale & Wakefield)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.rasac.co.uk/",
+    "social_handles": {
+      "facebook": "krasacc",
+      "instagram": "rasac_kcw",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "West Yorkshire Rape Crisis center offering specialist trauma counseling, helpline, and ISVA advocacy.",
+    "contact_channel": "helpline@rasac.co.uk",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.rasac.co.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-northamptonshire-rape-crisis",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Northamptonshire Rape Crisis",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.northamptonshirerapecrisis.co.uk/",
+    "social_handles": {
+      "facebook": "northantsrapecrisis",
+      "instagram": "northamptonshirerapecrisis",
+      "x": "",
+      "linkedin": "northamptonshire-rape-crisis",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Northamptonshire specialist charity delivering free counseling, advocacy, and helpline support for survivors.",
+    "contact_channel": "https://www.northamptonshirerapecrisis.co.uk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.northamptonshirerapecrisis.co.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-cara-centre-for-action-on-rape-and-abuse",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "CARA (Centre for Action on Rape and Abuse)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://caraessex.org.uk/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Mid and North Essex charity providing specialist trauma counseling and support for survivors of sexual violence.",
+    "contact_channel": "info@caraessex.org.uk",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://caraessex.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-durham-rape-crisis-centre-drcc",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Durham Rape Crisis Centre (DRCC)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://drcc.ca/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Durham Region feminist crisis center offering 24/7 helpline, counseling, and advocacy for women survivors.",
+    "contact_channel": "info@drcc.ca",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://drcc.ca/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-niagara-sexual-assault-centre",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Niagara Sexual Assault Centre",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.niagarasexualassaultcentre.com/",
+    "social_handles": {
+      "facebook": "niagarasac",
+      "instagram": "niagara.sexual.assault.centre",
+      "x": "",
+      "linkedin": "",
+      "youtube": "UCXGeFcr_UbCUwziF1hstn0Q"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Niagara region center offering 24/7 crisis support line, counseling, and advocacy for survivors of sexual assault.",
+    "contact_channel": "https://www.niagarasexualassaultcentre.com/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.niagarasexualassaultcentre.com/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-arch-teesside",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "ARCH Teesside",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://archteesside.org/",
+    "social_handles": {
+      "facebook": "archteesside",
+      "instagram": "",
+      "x": "ArchTeesside",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Teesside specialist Rape Crisis center delivering confidential counseling, ISVA advocacy, and helpline support.",
+    "contact_channel": "admin@archteesside.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://archteesside.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-sexual-assault-and-violence-intervention-service",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Sexual Assault and Violence Intervention Services of Halton (SAVIS)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.savisofhalton.org/",
+    "social_handles": {
+      "facebook": "savisofhalton",
+      "instagram": "savisofhalton",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Halton region specialist center offering 24/7 support line, trauma counseling, and violence prevention programs.",
+    "contact_channel": "https://www.savisofhalton.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.savisofhalton.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-frauennotruf-mainz",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Germany",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Frauennotruf Mainz",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "de"
+    ],
+    "website_url": "https://www.frauennotruf-mainz.de/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "frauennotrufmainz",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Mainz rape crisis and specialist counseling center providing free support, accompaniment, and prevention education.",
+    "contact_channel": "https://www.frauennotruf-mainz.de/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.frauennotruf-mainz.de/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-nasasv-national-association-of-services-against",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "NASASV (National Association of Services Against Sexual Violence)",
+    "platform_type": "National Peak Body",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.nasasv.org.au/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "nasasv",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "National Association of Services Against Sexual Violence uniting Australian specialist rape crisis and sexual assault services.",
+    "contact_channel": "https://www.nasasv.org.au/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.nasasv.org.au/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-saffron-sexual-assault-centre",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Saffron Sexual Assault Centre",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.saffroncentre.com/",
+    "social_handles": {
+      "facebook": "bubbleupmarketing",
+      "instagram": "saffroncentre",
+      "x": "bubbleupweb",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Alberta nonprofit providing trauma therapy, police/court support, and public education for sexual violence survivors.",
+    "contact_channel": "https://www.saffroncentre.com/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.saffroncentre.com/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-peterborough-rape-crisis-care-group",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Peterborough Rape Crisis Care Group",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://prccg.org.uk/",
+    "social_handles": {
+      "facebook": "PRCCG",
+      "instagram": "prccg_",
+      "x": "prccg1",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Specialist charity providing free counseling, emotional support, and advocacy to women survivors in Peterborough.",
+    "contact_channel": "https://prccg.org.uk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://prccg.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-women-s-health-nsw",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Women's Health NSW",
+    "platform_type": "State Health Network",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://whnsw.asn.au/",
+    "social_handles": {
+      "facebook": "womenshealthnsw",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": "whnsw2525"
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Peak body for NSW Women's Health Centres delivering specialist trauma counseling and domestic/sexual violence recovery.",
+    "contact_channel": "info@whnsw.asn.au",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://whnsw.asn.au/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-frauennotruf-hamburg",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Germany",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Frauennotruf Hamburg",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "de",
+      "en"
+    ],
+    "website_url": "https://frauennotruf-hamburg.de/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Hamburg specialist counseling center supporting women and girls affected by sexualized violence and rape.",
+    "contact_channel": "kontakt@frauennotruf-hamburg.de",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://frauennotruf-hamburg.de/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-the-survivors-centre-lancashire",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "The Survivors' Centre (Lancashire)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://rasasc.co.uk/",
+    "social_handles": {
+      "facebook": "RapeSupport",
+      "instagram": "rasasc_cm",
+      "x": "",
+      "linkedin": "rape-sexual-abuse-support-centre-cheshire-merseyside",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Rape Crisis center in Lancashire delivering specialist counseling, helpline, and advocacy support for survivors.",
+    "contact_channel": "https://rasasc.co.uk/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://rasasc.co.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-surrey-women-s-centre",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Surrey Women's Centre",
+    "platform_type": "Rape Crisis & Support NGO",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://surreywomenscentre.ca/our-programs-smart/",
+    "social_handles": {
+      "facebook": "SurreyWomensCentre",
+      "instagram": "surreywomens",
+      "x": "SurreyWomens",
+      "linkedin": "surreywomenscentre",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "British Columbia women's center operating the SMART mobile sexual assault response team and survivor support services.",
+    "contact_channel": "https://surreywomenscentre.ca/our-programs-smart/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://surreywomenscentre.ca/our-programs-smart/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-survivorspace",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Survivorspace",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.survivorspace.org.uk/",
+    "social_handles": {
+      "facebook": "survivorspaceoxfordshire",
+      "instagram": "survivorspace_oxfordshire",
+      "x": "",
+      "linkedin": "oxford-sexual-abuse-and-rape-crisis-centre",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "East Berkshire specialist Rape Crisis center offering free counseling and advocacy for sexual violence survivors.",
+    "contact_channel": "admin@survivorspace.org.uk",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.survivorspace.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-saassbmk-sexual-assault-and-abuse-support-servic",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "SAASSBMK (Sexual Assault and Abuse Support Service Buckinghamshire & Milton Keynes)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://saassbmk.org.uk/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Buckinghamshire and Milton Keynes Rape Crisis center providing free counseling, helpline, and ISVA advocacy.",
+    "contact_channel": "admin@saassbmk.org.uk",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://saassbmk.org.uk/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-sanare-centre",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Sanare Centre",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://sanarecentre.ca/",
+    "social_handles": {
+      "facebook": "sanarecentre",
+      "instagram": "sanarecentre",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Southeastern Alberta specialist center providing trauma-informed counseling, advocacy, and prevention for sexual violence.",
+    "contact_channel": "info@sanarecentre.ca",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://sanarecentre.ca/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-te-kupenga-whakaoti-mahi-patunga-national-networ",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "New Zealand",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "Te Kupenga Whakaoti Mahi Patunga (National Network of Family Violence Services)",
+    "platform_type": "National Network",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "mi"
+    ],
+    "website_url": "https://nnfvs.org.nz/",
+    "social_handles": {
+      "facebook": "nnfvs",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "National Network of Family Violence Services uniting community providers across Aotearoa New Zealand.",
+    "contact_channel": "https://nnfvs.org.nz/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://nnfvs.org.nz/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-start-sexual-abuse-support-services-canterbury",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "New Zealand",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "START (Sexual Abuse Support Services Canterbury)",
+    "platform_type": "Rape Crisis Centre",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://starthealing.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Crisis Helpline",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Canterbury specialist agency providing free therapy, advocacy, and 24/7 crisis support for survivors of sexual abuse.",
+    "contact_channel": "admin@starthealing.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://starthealing.org/"
+    ]
+  },
+  {
+    "id": "r3-sv-neo-new-york-state-coalition-against-sexual-assault",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "NGOs & Advocacy",
+    "platform_name": "New York State Coalition Against Sexual Assault (NYSCASA)",
+    "platform_type": "Coalition",
+    "contact_person": "",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://www.nyscasa.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Statewide coalition of rape crisis programs across New York advancing survivor rights, training, and sexual violence prevention.",
+    "contact_channel": "https://www.nyscasa.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.nyscasa.org/"
+    ]
+  }
+]

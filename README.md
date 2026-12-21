@@ -1,92 +1,74 @@
 # Anti-GBV Map
 
-An open, verifiable directory of the organisations and creators who can amplify work against gender-based violence.
+An open, verifiable global reference directory for practitioners working against **gender-based violence (GBV), sexual violence, and child sexual abuse & exploitation (CSAE)**.
 
-**Live site:** https://antigbv-map.vercel.app/
+**Live site:** https://antigbv-map.vercel.app/ *(local R3 Phase 1 build not yet deployed)*
 
-The map holds **1,675 verified records** across 11 regional divisions — 1,071 NGOs and advocacy organisations, 489 creators, 96 magazines and media outlets, 19 podcasts and newsletters. Every record cites the pages that were opened on the snapshot date, so anyone can re-check it.
+The directory holds **2,211 verified records** across 11 regions — **1,887 NGOs & Advocacy** organisations, **203 Activists & Advocates**, **66 Magazines & Media**, and **55 Podcasts & Newsletters**. Every record uses a strict **18-tag controlled vocabulary**, cites the pages opened and checked, and lists only public institutional contact channels.
 
-It started as an outreach map for the 2026 *16 Days of Activism* campaign and is published here as a general-purpose anti-GBV resource: who to approach, through which channel, and why they are relevant. The same data answers the same question in any campaign, in any country.
+## Inclusion Principles
 
-## Why this exists
-
-Most NGO lists are unverifiable. They are copied between spreadsheets, and by the time someone tries to send a message, half the domains are parked and a third of the addresses bounce. This one takes the opposite approach:
-
-- **Every profile is opened.** `verification_label: "Verified"` means the organisation's own page was fetched on the snapshot date and matched the description. Where the official site was unreachable, the record is labelled `"Reported"` and names the page that was used instead.
-- **No invented contacts.** A contact is a public contact page or a generic email printed on that page. Never a guessed address, never a scraped personal one.
-- **No silent gaps.** Organisations that were checked and dropped — dead domains, login walls, no contact route — are listed with the reason in [`data/R2-REPORT.md`](data/R2-REPORT.md).
-- **No padding.** Regions that yield fewer citable organisations deliver fewer records.
+- **Unified global standard:** No campaign-specific framing and no region-specific exceptions. Every organisation, activist, publication, and podcast meets the same threshold: explicit, dedicated work on anti-GBV, anti-sexual violence, or CSAE prevention.
+- **Controlled vocabulary (18 tags only):** 10 Layer 1 core issue tags (at least 1 required per record) and 8 Layer 2 service/work mode modifiers. See [`data/NGO-SPEC-R3.md`](data/NGO-SPEC-R3.md) and [`docs/data-dictionary.md`](docs/data-dictionary.md).
+- **No silent deletions:** Every pruned record from Round 3 is archived in [`data/r3-pruned.json`](data/r3-pruned.json) with its `pruned_reason` (`non_core_kol`, `out_of_scope_general_org`, `out_of_scope_general_media`, `dead_domain`, `duplicate`, `other`).
+- **No invented or personal contacts:** Only official generic emails, public contact page URLs, or `Unknown`. Never scraped personal emails or phone numbers.
 
 ## Repository layout
 
 ```
-index.html                 the whole directory, one static file (data embedded)
-assets/avatars/            cached creator avatars
+index.html                 self-contained static directory (data embedded)
+assets/avatars/            cached avatars
 assets/icons/              brand icon set
-data/platforms.json        canonical dataset (1,675 records)
-data/platforms.csv         same records, flat columns
-data/NGO-SPEC.md           inclusion rules + evidence rules, round 1
-data/NGO-SPEC-R2.md        widened rules, round 2 (adds humanitarian/medical)
-data/R2-REPORT.md          round 2 results and every gap hit
+data/platforms.json        canonical R3 dataset (2,211 records)
+data/platforms.csv         flat CSV export
+data/platforms.v1675.bak.json  pre-R3 backup (1,675 records)
+data/NGO-SPEC-R3.md        active R3 specification & 18-tag controlled vocabulary
+data/R3-REPORT.md          R3 Phase 1 audit, expansion, QA-40 & gap report
+CHANGELOG.md               versioned release history (Keep a Changelog)
+data/r3-pruned.json        archived pruned records with reasons (787 entries)
+data/r3-qa-40.json         independent 40-record QA sample results
 build/build_site.py        regenerates index.html from data/platforms.json
-build/merge_ngo.py         merge + dedupe NGO research output
-docs/data-dictionary.md    field-by-field schema
-```
-
-## Deploy
-
-The repository is a static site, so any host works. On Vercel:
-
-```bash
-vercel link --project antigbv-map
-vercel deploy --prod          # → https://antigbv-map.vercel.app
+build/merge_r3.py          R3 merge, dedupe & controlled-vocabulary validator
+build/probe_urls.py        HTTP liveness probe classifying 200/3xx/403/404/DNS
+docs/data-dictionary.md    field-by-field schema & controlled vocabulary
 ```
 
 ## Run it locally
-
-No build step is needed to view the map — `index.html` is self-contained:
 
 ```bash
 python3 -m http.server 8000
 # open http://localhost:8000
 ```
 
-To rebuild it after editing `data/platforms.json`:
+To rebuild `index.html` after editing `data/platforms.json`:
 
 ```bash
-python3 build/build_site.py      # rewrites index.html from data/platforms.json
+python3 build/build_site.py
 ```
 
-## Data model
+To validate and re-merge R3 batch files:
 
-See [`docs/data-dictionary.md`](docs/data-dictionary.md). The short version:
+```bash
+python3 build/merge_r3.py
+```
 
-| field | meaning |
-|---|---|
-| `category_tab` | `NGOs & Advocacy`, `KOL & Creators`, `Magazines & Media`, `Podcasts & Newsletters` |
-| `platform_type` | NGO / Women's Rights Organisation, Shelter / Service Provider, Legal Aid / Human Rights NGO, Network / Coalition, Women's Fund / Funder, Research / Advocacy Institute, Humanitarian / Medical Aid Organisation, UN / Institutional Partner |
-| `relevance_score` | `High` — GBV or women's protection is the core mandate or a named programme; `Medium` — adjacent mandate, strong audience |
-| `verification_label` | `Verified` — own site opened and matched; `Reported` — own site unreachable, work confirmed elsewhere |
-| `source_urls` | the pages actually fetched for that record |
-| `thematic_tags` | free tags, `GBV`, `Palestine`, `Shelter`, `Legal Aid`, `FGM`, `CRSV`, … |
+## Categories & Controlled Tags
+
+| `category_tab` | Count | Scope |
+|---|---:|---|
+| `NGOs & Advocacy` | 1,887 | Dedicated anti-GBV, rape crisis, CSAE, shelter, helpline, coalition, and survivor legal aid orgs |
+| `Activists & Advocates` | 203 | Frontline activists, survivor advocates, specialized lawyers/scholars, investigative journalists, and founders |
+| `Magazines & Media` | 66 | Specialist publications, investigative desks, peer-reviewed journals, and femicide observatories |
+| `Podcasts & Newsletters` | 55 | Specialist podcasts and newsletters focused on GBV, sexual violence, or CSAE prevention |
+
+Full 18-tag vocabulary: [`docs/data-dictionary.md`](docs/data-dictionary.md).
 
 ## Contributing
 
-Corrections and additions are welcome — especially: dead or hijacked domains, organisations that have changed their contact route, and regions that are thin (East Asia, Central Asia, the Pacific). Please read [`data/NGO-SPEC-R2.md`](data/NGO-SPEC-R2.md) first: it is the bar a new record has to clear. Then open a pull request that adds the record to `data/platforms.json`, or an issue with the page you checked.
-
-Rules for a pull request:
-
-1. Open the page yourself and say which page in `source_urls`.
-2. Fill `contact_channel` only from that page.
-3. Do not remove a record because an organisation stopped being convenient — mark `activity_status` instead.
-4. One organisation, one record. Dedupe on domain.
+Read [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`data/NGO-SPEC-R3.md`](data/NGO-SPEC-R3.md) before opening a pull request.
 
 ## Licence
 
-- **Code** (`build/`, the page template): MIT, see [LICENSE](LICENSE).
-- **Data** (`data/`, the embedded records): CC BY 4.0 — reuse it, mirror it, build on it, credit it.
-- Brand icons: SVG Logos by Gil Barbara (CC0). Organisation names, marks and profile photos belong to their owners.
-
-## Credits
-
-Built by Team 3 (digital platform mapping) for the 2026 *16 Days of Activism* campaign, Palestine. Research was run as parallel regional passes with a fixed schema and an evidence rule; the merge, dedupe and site build are in `build/`.
+- **Code** (`build/`, page template): MIT — see [LICENSE](LICENSE).
+- **Data** (`data/`): CC BY 4.0 — reuse, mirror, and build on it with attribution.
+- Brand icons: SVG Logos by Gil Barbara (CC0). Organisation names, marks, and profile photos belong to their owners.

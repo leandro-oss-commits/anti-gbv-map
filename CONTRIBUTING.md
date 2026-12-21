@@ -1,41 +1,33 @@
 # Contributing
 
-Thanks for helping keep this directory accurate. The value of the map is that every record can be re-checked, so the bar for a change is evidence, not enthusiasm.
+Thanks for helping keep Anti-GBV Map accurate. Every record must be verifiable, on-scope under our unified global standard, and tagged with the 18-tag controlled vocabulary.
 
-## Adding an organisation
+## Adding a record
 
-1. Read `data/NGO-SPEC-R2.md` — that is the inclusion rule (GBV, women's protection, feminist legal and policy advocacy, women's funds and networks; for MENA also humanitarian and medical organisations working on Palestine/Gaza).
-2. Check `data/r2-existing-ngos.txt`-style dedupe: match on **domain**, then name. One organisation, one record.
-3. Open the organisation's own site yourself. `source_urls` must be pages you actually fetched and that loaded.
-4. Fill the record with every field in the schema, `verified_at` = the date you checked.
-5. Open a pull request editing `data/platforms.json`, then run:
+1. Read [`data/NGO-SPEC-R3.md`](data/NGO-SPEC-R3.md) — every record must have an explicit, dedicated focus on **anti-GBV, anti-sexual violence, or child sexual abuse & exploitation (CSAE) prevention**.
+2. Dedupe against `data/platforms.json` by **normalized domain** and **organization/person name**. One entity, one record.
+3. Open the official site yourself. `source_urls` must contain pages you actually opened and verified.
+4. Use **only** the 18 exact tags in the controlled vocabulary (at least one Layer 1 core issue tag required; generic `Legal Aid` is banned — use `Survivor Legal Aid` only for GBV/SV/CSAE survivor-specific legal aid).
+5. Use one of the 4 standard `category_tab` values: `NGOs & Advocacy`, `Activists & Advocates`, `Magazines & Media`, `Podcasts & Newsletters`.
+6. Set `contact_channel` to an official generic email, a public contact page URL, or `Unknown`. Never include personal emails or phone numbers.
+7. Run validation and rebuild:
 
 ```bash
+python3 build/merge_r3.py
 python3 build/build_site.py
 ```
-
-and commit the regenerated `index.html` alongside the data change, so the live page and the data never drift.
 
 ## Reporting a problem
 
 Open an issue if a record is:
-
-- **dead** — domain parked, expired, hijacked;
-- **wrong** — the organisation is not what the record says, or has no GBV / women's protection work;
-- **unreachable** — no working contact route (say what you tried);
-- **duplicated** — same organisation under another name or domain.
-
-Please include the URL you checked and the date.
+- **dead** — domain parked, expired, or hijacked (note: HTTP `403`/`429`/Cloudflare anti-bot protection is not dead);
+- **off-scope** — lacks a dedicated GBV / sexual violence / CSAE program (e.g., general legal aid, general humanitarian relief, lifestyle/general influencer);
+- **duplicated** — same entity under another name or domain;
+- **privacy issue** — contains a personal email or phone number.
 
 ## What we will not merge
 
-- Records without a `source_urls` page that was opened.
-- Personal emails or personal phone numbers scraped from anywhere.
-- Organisations added to pad a region.
-- Removal of a record simply because an organisation stopped being active — set `activity_status` to `Unknown` and say why instead.
-
-## Regions
-
-1 Europe · 2 North America · 3 South Asia · 4 Southeast Asia · 5 East Asia · 6 Central Asia · 7 MENA (incl. Palestine) · 8 Sub-Saharan Africa · 9 Latin America & Caribbean · 10 Oceania · 11 International and Global Networks
-
-Thinnest coverage today: **East Asia (7), Central Asia (2), Oceania (15)**. Contributions there are the most useful.
+- Records without verified `source_urls`.
+- Records using tags outside the 18-tag controlled vocabulary or missing a Layer 1 core tag.
+- Generic legal aid, broad human rights, broad humanitarian, or fashion/lifestyle/general feminist influencers without dedicated GBV/SV/CSAE work.
+- Personal emails or personal phone numbers.

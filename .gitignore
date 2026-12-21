@@ -4,3 +4,9 @@
 /platforms.csv
 .vercel
 .env*
+# local R3 backups and intermediate wave shards
+data/platforms.v1675.bak.json
+data/r3-w1-*
+data/r3-w2a-*
+data/r3-pruned-w1.json
+data/r3-qa-sample-40.json

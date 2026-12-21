@@ -1,0 +1,3773 @@
+[
+  {
+    "id": "r3-pod-na-beyond-the-statistics",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Beyond the Statistics Podcast",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://beyondthestatisticspodcast.com",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Sexual Violence & Rape Crisis",
+      "Trafficking & Sexual Exploitation",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Survivor-led podcast hosted by Ingrid Dutton covering domestic violence, sexual assault, human trafficking, coercive control, and institutional responses, with interviews featuring therapists, legal advocates, and researchers.",
+    "contact_channel": "https://beyondthestatisticspodcast.com",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://beyondthestatisticspodcast.com"
+    ]
+  },
+  {
+    "id": "r3-pod-na-ending-human-trafficking",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Ending Human Trafficking Podcast",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://endinghumantrafficking.org",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Trafficking & Sexual Exploitation",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Long-running podcast launched in 2011 by the Global Center for Women and Justice at Vanguard University and hosted by Dr. Sandra Morgan. Covers sex trafficking, online child grooming, survivor care, and policy across more than 380 episodes.",
+    "contact_channel": "https://endinghumantrafficking.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://endinghumantrafficking.org",
+      "https://podcasts.apple.com/us/podcast/ending-human-trafficking/id434716755"
+    ]
+  },
+  {
+    "id": "r3-pod-na-one-in-ten",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "One in Ten (National Children's Alliance)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/one-in-ten/id1462683950",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Research & Data",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Podcast from the National Children's Alliance for child welfare professionals and multidisciplinary teams, addressing CSAM, child advocacy centers, trafficking prevention, and trauma-informed investigation (154 episodes, active December 2026).",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/one-in-ten/id1462683950"
+    ]
+  },
+  {
+    "id": "r3-pod-na-partnered-with-a-survivor",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Partnered with a Survivor Podcast",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/partnered-with-a-survivor-david-mandel-and/id1497442027",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Policy & Legal Reform",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Produced by the Safe & Together Institute and co-hosted by David Mandel and Ruth Reymundo Mandel. Examines how child welfare and legal systems respond to domestic abuse perpetrators and survivors (141 episodes, active December 2026).",
+    "contact_channel": "https://safeandtogetherinstitute.com/podcast/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/partnered-with-a-survivor-david-mandel-and/id1497442027",
+      "https://safeandtogetherinstitute.com/podcast/"
+    ]
+  },
+  {
+    "id": "r3-pod-na-courageous-conversations-padv",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Courageous Conversations with PADV",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/courageous-conversations-with-padv/id1870182785",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Shelter & Safe House",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Podcast from the Partnership Against Domestic Violence (PADV) hosted by CEO Katha Blackwell, examining barriers to leaving abusive relationships, financial safety, and survivor rebuilding.",
+    "contact_channel": "https://padv.org/get-involved/courageous-conversations-podcast/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/courageous-conversations-with-padv/id1870182785",
+      "https://padv.org/get-involved/courageous-conversations-podcast/"
+    ]
+  },
+  {
+    "id": "r3-pod-na-genesis-the-podcast",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Genesis The Podcast (Genesis Women's Shelter)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/genesis-the-podcast/id1582819197",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Shelter & Safe House",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Weekly podcast by Genesis Women's Shelter & Support covering domestic violence dynamics, trauma recovery, shelter advocacy, and community prevention (145 episodes, active December 2026).",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/genesis-the-podcast/id1582819197"
+    ]
+  },
+  {
+    "id": "r3-pod-na-changing-narratives-fgm",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Changing Narratives Podcast (U.S. End FGM/C Network)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/changing-narratives-podcast/id1793262304",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Harmful Practices (FGM & Child Marriage)",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Survivor-centered podcast produced by the U.S. End FGM/C Network focusing on advocacy, diaspora perspectives, and legal efforts to end female genital mutilation and cutting (27 episodes, active December 2026).",
+    "contact_channel": "https://endfgmnetwork.org/changing-narratives/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/changing-narratives-podcast/id1793262304",
+      "https://endfgmnetwork.org/changing-narratives/"
+    ]
+  },
+  {
+    "id": "r3-pod-na-resource-on-the-go",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Resource on the Go (NSVRC)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/resource-on-the-go/id1520224505",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education",
+      "Research & Data"
+    ],
+    "why_relevant": "Practitioner podcast from the National Sexual Violence Resource Center covering sexual assault prevention strategies, community-level intervention, and evaluation (93 episodes, active December 2026).",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/resource-on-the-go/id1520224505"
+    ]
+  },
+  {
+    "id": "r3-pod-na-preventconnect",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "PreventConnect Podcast",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.preventconnect.org",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Prevention & Education"
+    ],
+    "why_relevant": "National prevention community and podcast hosted by VALOR Media sharing evidence-based strategies to prevent sexual assault and intimate partner violence before they occur (active December 2026).",
+    "contact_channel": "https://www.preventconnect.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.preventconnect.org",
+      "https://podcasts.apple.com/us/podcast/preventconnect/id1600574726"
+    ]
+  },
+  {
+    "id": "r3-pod-na-pa-centered",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "PA Centered (Pennsylvania Coalition to Advance Respect)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/pa-centered/id1512993746",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Podcast by the Pennsylvania Coalition to Advance Respect featuring rape crisis advocates and prevention specialists discussing sexual violence policy and survivor support (72 episodes).",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/pa-centered/id1512993746"
+    ]
+  },
+  {
+    "id": "r3-pod-na-both-and-sv-prevention",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Both/And: A Sexual Violence Prevention Podcast",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/both-and-a-sexual-violence-prevention-podcast/id1622831700",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Specialist podcast hosted by Jess Clark examining primary prevention practice, community norms, and campus/youth sexual violence prevention (22 episodes, active 2026).",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/both-and-a-sexual-violence-prevention-podcast/id1622831700"
+    ]
+  },
+  {
+    "id": "r3-pod-na-cegv-prevention",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "The CEGV Prevention Podcast",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/the-cegv-prevention-podcast/id1875050180",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "GBV (Cross-cutting)",
+      "Prevention & Education",
+      "Domestic & Intimate Partner Violence"
+    ],
+    "why_relevant": "Podcast produced by the Coalition Ending Gender-Based Violence focused on upstream prevention and community-based anti-GBV interventions (active 2026).",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/the-cegv-prevention-podcast/id1875050180"
+    ]
+  },
+  {
+    "id": "r3-pod-na-vsc-podcast",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "VSC Podcast (Victim Service Center)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/vsc-podcast/id1506277543",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Podcast by the Victim Service Center covering sexual assault advocacy, trauma recovery, bystander intervention, and support services (160 episodes, active 2026).",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/vsc-podcast/id1506277543"
+    ]
+  },
+  {
+    "id": "r3-pod-na-path-sc",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "PATH SC (SC Human Trafficking Task Force)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/path-sc/id6832607240",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Trafficking & Sexual Exploitation",
+      "Policy & Legal Reform",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Official podcast of the South Carolina Human Trafficking Task Force addressing sex and labor trafficking identification, prevention, and interagency response (active December 2026).",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/path-sc/id6832607240"
+    ]
+  },
+  {
+    "id": "r3-pod-na-cultimatum-trafficking",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Cultimatum: The Cult & Human Trafficking Podcast",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/cultimatum-the-cult-human-trafficking-podcast/id1744145655",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Trafficking & Sexual Exploitation",
+      "Domestic & Intimate Partner Violence",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Long-running podcast examining coercive control, recruitment tactics, and exploitation in human trafficking and high-control groups (150 episodes, active December 2026).",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/cultimatum-the-cult-human-trafficking-podcast/id1744145655"
+    ]
+  },
+  {
+    "id": "r3-pod-na-voices4change-radio",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Voices4Change Radio: Ending Intimate Partner Violence",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/tracy-schotts-voices4change-radio-ending-intimate-partner/id1574571573",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Prevention & Education",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Series hosted by Tracy Schott featuring advocates, researchers, and survivors discussing intimate partner violence prevention and system reform (10 episodes).",
+    "contact_channel": "Unknown",
+    "activity_status": "Unknown",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/tracy-schotts-voices4change-radio-ending-intimate-partner/id1574571573"
+    ]
+  },
+  {
+    "id": "r3-pod-na-bitch-is-a-bad-word-dv",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Bitch Is A Bad Word: A Domestic Violence Podcast",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/bitch-is-a-bad-word-a-domestic-violence-podcast/id1780948251",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Survivor-hosted domestic violence podcast by Lindsay Abernathy focused on healing, empowerment, and recognizing coercive dynamics (123 episodes, active 2026).",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/bitch-is-a-bad-word-a-domestic-violence-podcast/id1780948251"
+    ]
+  },
+  {
+    "id": "r3-pod-na-csa-prevention-zina",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Child Sexual Abuse Prevention by Zina",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/child-sexual-abuse-prevention-by-zina/id1743234633",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Dedicated podcast hosted by Zina Ponsell providing practical education for parents, caregivers, and communities on preventing child sexual abuse (28 episodes, active 2026).",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/child-sexual-abuse-prevention-by-zina/id1743234633"
+    ]
+  },
+  {
+    "id": "r3-pod-na-one-conversation-lvf",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "One Conversation Podcast (Live Violence Free)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/one-conversation-podcast/id1562900881",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Produced by Live Violence Free covering domestic violence, sexual assault, child abuse, and community prevention (94 episodes).",
+    "contact_channel": "Unknown",
+    "activity_status": "Unknown",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/one-conversation-podcast/id1562900881"
+    ]
+  },
+  {
+    "id": "r3-pod-na-no-grey-zone",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "No Grey Zone Podcast",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/no-grey-zone-podcast/id1531521793",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Podcast by Kathryn Marsh and Melissa Hoppmeyer examining consent, sexual assault law, and addressing sexual violence myths (59 episodes).",
+    "contact_channel": "Unknown",
+    "activity_status": "Unknown",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/no-grey-zone-podcast/id1531521793"
+    ]
+  },
+  {
+    "id": "r3-pod-na-centering-the-survivor",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Centering the Survivor Series Podcast",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/centering-the-survivor-series-podcast/id1775974811",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Domestic & Intimate Partner Violence",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Podcast focused on survivor-centered advocacy, trauma-informed care, and listening to lived experiences of violence and abuse (7 episodes, 2025).",
+    "contact_channel": "Unknown",
+    "activity_status": "Unknown",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/centering-the-survivor-series-podcast/id1775974811"
+    ]
+  },
+  {
+    "id": "r3-pod-na-yes-means-yes",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Yes Means Yes Podcast",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/yes-means-yes/id1635418297",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Hosted by Faith Naumcheff, covering consent education, healthy boundaries, and sexual assault awareness and prevention (50 episodes).",
+    "contact_channel": "Unknown",
+    "activity_status": "Unknown",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/yes-means-yes/id1635418297"
+    ]
+  },
+  {
+    "id": "r3-pod-na-uaht-podcast",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "UAHT Podcast (United Against Human Trafficking)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://uaht.org/podcast/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Trafficking & Sexual Exploitation",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Podcast from United Against Human Trafficking covering survivor advocacy, social media recruitment tactics, and community prevention.",
+    "contact_channel": "https://uaht.org/podcast/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://uaht.org/podcast/"
+    ]
+  },
+  {
+    "id": "r3-pod-na-a-contagious-smile",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "A Contagious Smile Podcast",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/a-contagious-smile-podcast/id1617838625",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Domestic violence survivor-hosted advocacy podcast offering peer support, practical abuse education, and recovery resources (451 episodes, active December 2026).",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/a-contagious-smile-podcast/id1617838625"
+    ]
+  },
+  {
+    "id": "r3-pod-na-narcissistic-abuse-lynn-nichols",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Narcissistic Abuse Recovery Podcast (Lynn Nichols)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/narcissistic-abuse-recovery-podcast-hidden-manipulation/id1559057674",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Podcast examining hidden psychological abuse, coercive gaslighting, and recovery for survivors of intimate partner manipulation (273 episodes, active December 2026).",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/narcissistic-abuse-recovery-podcast-hidden-manipulation/id1559057674"
+    ]
+  },
+  {
+    "id": "r3-pod-na-gbv-learning-network",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "The Learning Network Newsletter (Western University)",
+    "platform_type": "Newsletter",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "website_url": "https://www.gbvlearningnetwork.ca",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "GBV (Cross-cutting)",
+      "Domestic & Intimate Partner Violence",
+      "Research & Data",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Knowledge mobilization hub and issue-based newsletter hosted by the Centre for Research & Education on Violence Against Women & Children at Western University, synthesizing GBV research and policy briefs.",
+    "contact_channel": "https://www.gbvlearningnetwork.ca",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.gbvlearningnetwork.ca"
+    ]
+  },
+  {
+    "id": "r3-pod-na-shadows-of-control",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Shadows of Control (Substack)",
+    "platform_type": "Newsletter",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://shadowsofcontrol.substack.com",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Medical & Psychosocial (MHPSS)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Research-informed Substack newsletter written by a survivor examining coercive control, post-separation abuse tactics, and recovery strategies.",
+    "contact_channel": "https://shadowsofcontrol.substack.com",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://shadowsofcontrol.substack.com"
+    ]
+  },
+  {
+    "id": "r3-pod-na-child-abuse-survivor-mcbride",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Mike McBride Substack (Child Abuse Survivor Resources)",
+    "platform_type": "Newsletter",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://mikemcbride.substack.com",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Newsletter authored by child abuse survivor advocate Mike McBride sharing reflections, resources, and commentary on childhood trauma and healing.",
+    "contact_channel": "https://mikemcbride.substack.com",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://mikemcbride.substack.com"
+    ]
+  },
+  {
+    "id": "r3-pod-na-consentparenting",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "CONSENTparenting Newsletter & Resources",
+    "platform_type": "Newsletter",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://consentparenting.com",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Parent-facing child sexual abuse prevention newsletter and resource platform focused on body autonomy, consent education, and recognizing grooming behaviors.",
+    "contact_channel": "https://consentparenting.com",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://consentparenting.com"
+    ]
+  },
+  {
+    "id": "r3-pod-na-leave-your-shoes-napiesv",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Leave Your Shoes at the Door (NAPIESV)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.napiesv.org",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Platform and podcast of the National Organization of Asians and Pacific Islanders Ending Sexual Violence (NAPIESV), examining culturally specific rape prevention and survivor advocacy.",
+    "contact_channel": "https://www.napiesv.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.napiesv.org"
+    ]
+  },
+  {
+    "id": "r3-pod-na-raised-voices-gbv",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Raised Voices: Speaking Up About Gender-Based Violence",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/raised-voices-speaking-up-about-gender-based-violence/id1811629488",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "GBV (Cross-cutting)",
+      "Domestic & Intimate Partner Violence",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Specialist podcast dedicated to raising awareness of gender-based violence dynamics, survivor voices, and community accountability (7 episodes, 2025).",
+    "contact_channel": "Unknown",
+    "activity_status": "Unknown",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/raised-voices-speaking-up-about-gender-based-violence/id1811629488"
+    ]
+  },
+  {
+    "id": "r3-pod-eu-decoding-coercive-control",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Decoding Coercive Control with Dr. Emma Katz",
+    "platform_type": "Newsletter",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://dremmakatz.substack.com",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Substack newsletter by academic researcher Dr. Emma Katz (author of Coercive Control in Children's and Mothers' Lives) translating research on coercive control, post-separation abuse, and family court failures.",
+    "contact_channel": "https://dremmakatz.substack.com",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://dremmakatz.substack.com"
+    ]
+  },
+  {
+    "id": "r3-pod-eu-still-not-safe-dalgarno",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Still Not Safe: Dr. Elizabeth Dalgarno on Post-Separation Abuse",
+    "platform_type": "Newsletter",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://drelizabethdalgarno.substack.com",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "Substack newsletter by researcher Dr. Elizabeth Dalgarno documenting post-separation abuse, institutional failures, and family court responses affecting mothers and children.",
+    "contact_channel": "https://drelizabethdalgarno.substack.com",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://drelizabethdalgarno.substack.com"
+    ]
+  },
+  {
+    "id": "r3-pod-eu-pulling-the-strings-vamhn",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Pulling the Strings: Conversations About Coercive Control",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/pulling-the-strings-conversations-about-coercive-control/id1727384166",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Research & Data",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Produced by the UKRI Violence, Abuse and Mental Health Network (VAMHN), bringing together researchers, practitioners, and survivors to examine coercive control and mental health impacts.",
+    "contact_channel": "Unknown",
+    "activity_status": "Unknown",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/pulling-the-strings-conversations-about-coercive-control/id1727384166"
+    ]
+  },
+  {
+    "id": "r3-pod-eu-speaking-change-safelives",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Speaking Change Podcast (SafeLives)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://safelives.org.uk/speaking-change-podcast/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Policy & Legal Reform",
+      "Prevention & Education"
+    ],
+    "why_relevant": "UK domestic abuse charity SafeLives podcast featuring lived-experience pioneers and sector leaders discussing systemic reform and high-risk victim advocacy.",
+    "contact_channel": "https://safelives.org.uk/speaking-change-podcast/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://safelives.org.uk/speaking-change-podcast/"
+    ]
+  },
+  {
+    "id": "r3-pod-eu-nspcc-learning-podcast",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "NSPCC Learning Podcast",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/nspcc-learning-podcast/id1492068617",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Safeguarding podcast by NSPCC Learning for social workers, educators, and child protection professionals covering grooming indicators, online harm, and statutory guidance (85 episodes, active 2026).",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/nspcc-learning-podcast/id1492068617"
+    ]
+  },
+  {
+    "id": "r3-pod-eu-speaking-out-rape-crisis-scotland",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Speaking Out: The Rape Crisis Scotland Podcast",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/speaking-out-the-rape-crisis-scotland-podcast/id1542131415",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Policy & Legal Reform",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Official podcast of Rape Crisis Scotland covering survivor advocacy, justice system reform, and sexual violence support across Scotland.",
+    "contact_channel": "Unknown",
+    "activity_status": "Unknown",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/speaking-out-the-rape-crisis-scotland-podcast/id1542131415"
+    ]
+  },
+  {
+    "id": "r3-pod-eu-faces-luton-csae",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "FACES Luton (Faiths Against Child Sexual Exploitation)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/faces-luton/id1672760551",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Community safeguarding podcast produced by Faiths Against Child Sexual Exploitation focusing on faith-sector awareness and child sexual exploitation prevention (38 episodes).",
+    "contact_channel": "Unknown",
+    "activity_status": "Unknown",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/faces-luton/id1672760551"
+    ]
+  },
+  {
+    "id": "r3-pod-eu-jugeons-la-justice-avft",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "France",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Jugeons la justice, pas les femmes ! (AVFT)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "fr"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/jugeons-la-justice-pas-les-femmes/id1819682552",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Harassment",
+      "Sexual Violence & Rape Crisis",
+      "Survivor Legal Aid",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "French podcast by the Association européenne contre les Violences faites aux Femmes au Travail (AVFT) examining workplace sexual violence and judicial responses (15 episodes, 2025).",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/jugeons-la-justice-pas-les-femmes/id1819682552"
+    ]
+  },
+  {
+    "id": "r3-pod-eu-con-voz-propia-vg",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Spain",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "CON VOZ PROPIA: ¿Qué es la violencia de género?",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/con-voz-propia-qu%C3%A9-es-la-violencia-de-g%C3%A9nero/id1852038826",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "Medium",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "GBV (Cross-cutting)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Spanish-language educational podcast hosted by María José Andrés Tarilonte breaking down gender-based violence dynamics, legal protections, and warning signs (2025).",
+    "contact_channel": "Unknown",
+    "activity_status": "Unknown",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/con-voz-propia-qu%C3%A9-es-la-violencia-de-g%C3%A9nero/id1852038826"
+    ]
+  },
+  {
+    "id": "r3-pod-eu-relationships-shouldnt-hurt",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Relationships Shouldn't Hurt (Bedfordshire DAP)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://bedsdv.org.uk/podcast/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "UK podcast series by the Bedfordshire Domestic Abuse Partnership explaining coercive control, stalking, legal protections, and specialist support services.",
+    "contact_channel": "https://bedsdv.org.uk/podcast/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://bedsdv.org.uk/podcast/"
+    ]
+  },
+  {
+    "id": "r3-pod-eu-aocpp-podcasts",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "AoCPP Safeguarding Podcasts",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.childprotectionprofessionals.org.uk/podcasts",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Practitioner podcast series by the Association of Child Protection Professionals discussing safeguarding inquiries, statutory guidance, and multi-agency child protection.",
+    "contact_channel": "https://www.childprotectionprofessionals.org.uk/podcasts",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.childprotectionprofessionals.org.uk/podcasts"
+    ]
+  },
+  {
+    "id": "r3-pod-eu-eige-gbv-hub",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "European Union",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "EIGE Gender-Based Violence Bulletin & Hub",
+    "platform_type": "Newsletter",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://eige.europa.eu/gender-based-violence",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "GBV (Cross-cutting)",
+      "Femicide",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Official EU knowledge center and briefing hub of the European Institute for Gender Equality dedicated to tracking gender-based violence prevalence, legislation, and femicide definitions across member states.",
+    "contact_channel": "https://eige.europa.eu/gender-based-violence",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://eige.europa.eu/gender-based-violence"
+    ]
+  },
+  {
+    "id": "r3-pod-oce-closing-the-net-accce",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Closing The Net Podcast (ACCCE)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.accce.gov.au/closingthenet",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Tech-Facilitated GBV (TFGBV)",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Podcast by the Australian Centre to Counter Child Exploitation detailing online child sexual exploitation prevention, digital forensics, and law enforcement partnerships (15 episodes).",
+    "contact_channel": "https://www.accce.gov.au/closingthenet",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.accce.gov.au/closingthenet",
+      "https://podcasts.apple.com/us/podcast/closing-the-net/id1572951697"
+    ]
+  },
+  {
+    "id": "r3-pod-oce-theres-no-place-like-home",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "There's No Place Like Home (Future Women)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://futurewomen.com/podcasts/theres-no-place-like-home/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Prevention & Education",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Multi-season Australian podcast examining domestic and family violence, coercive control, post-separation abuse, and rebuilding safety (38 episodes, active 2026).",
+    "contact_channel": "https://futurewomen.com/podcasts/theres-no-place-like-home/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://futurewomen.com/podcasts/theres-no-place-like-home/",
+      "https://podcasts.apple.com/us/podcast/theres-no-place-like-home-by-future-women/id1608086343"
+    ]
+  },
+  {
+    "id": "r3-pod-oce-samsn-stronger",
+    "continent": "Oceania",
+    "region_id": 10,
+    "region_name": "Oceania",
+    "country_or_scope": "Australia",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "STRONGER Podcast (SAMSN)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/samsns-stronger/id1597047547",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Produced by Australia's Survivors & Mates Support Network (SAMSN), centering male survivors of childhood sexual abuse, recovery pathways, and family impacts (9 episodes).",
+    "contact_channel": "Unknown",
+    "activity_status": "Unknown",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/samsns-stronger/id1597047547"
+    ]
+  },
+  {
+    "id": "r3-pod-ea-femicide-dangan",
+    "continent": "Asia",
+    "region_id": 5,
+    "region_name": "East Asia",
+    "country_or_scope": "China / Global Chinese-speaking",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Femicide 档案",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "zh"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/femicide-%E6%A1%A3%E6%A1%88/id1839845616",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Femicide",
+      "Domestic & Intimate Partner Violence",
+      "Research & Data"
+    ],
+    "why_relevant": "Chinese-language podcast documenting and analyzing femicide cases and systemic gender-based violence patterns (5 episodes, 2025).",
+    "contact_channel": "Unknown",
+    "activity_status": "Unknown",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/femicide-%E6%A1%A3%E6%A1%88/id1839845616"
+    ]
+  },
+  {
+    "id": "r3-pod-gl-svri-research-podcast",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "The Sexual Violence Research Podcast (SVRI)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/the-sexual-violence-research-podcast/id1593367319",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Tech-Facilitated GBV (TFGBV)",
+      "Research & Data"
+    ],
+    "why_relevant": "Fortnightly podcast from the Sexual Violence Research Initiative covering evidence-based prevention of violence against women and children, TFGBV, and ethical research methods (59 episodes, active November 2026).",
+    "contact_channel": "Unknown",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/the-sexual-violence-research-podcast/id1593367319"
+    ]
+  },
+  {
+    "id": "r3-pod-gl-pathways-to-prevention-untf",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Pathways to Prevention (UN Trust Fund to EVAW)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/pathways-to-prevention/id1645104771",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "GBV (Cross-cutting)",
+      "Prevention & Education",
+      "Funding & Grants"
+    ],
+    "why_relevant": "Podcast by the UN Trust Fund to End Violence against Women highlighting grassroots women's rights organizations implementing violence prevention programs (8 episodes).",
+    "contact_channel": "Unknown",
+    "activity_status": "Unknown",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/pathways-to-prevention/id1645104771"
+    ]
+  },
+  {
+    "id": "r3-pod-gl-she-stands-for-peace",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global / Africa",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "She Stands for Peace (UN Office to the African Union)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/she-stands-for-peace/id1550454054",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Conflict-Related Sexual Violence (CRSV)",
+      "GBV (Cross-cutting)",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "UN podcast focused on Women, Peace, and Security, including episodes addressing conflict-related sexual violence and accountability mechanisms (50 episodes).",
+    "contact_channel": "Unknown",
+    "activity_status": "Unknown",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/she-stands-for-peace/id1550454054"
+    ]
+  },
+  {
+    "id": "r3-pod-gl-ending-silence-ecpat",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "Ending the Silence on Child Sexual Exploitation (ECPAT)",
+    "platform_type": "Podcast / Audio",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://podcasts.apple.com/us/podcast/ending-the-silence-on-child-sexual-exploitation/id1493766915",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Trafficking & Sexual Exploitation",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Global podcast from ECPAT International focused on ending child sexual exploitation, online CSAM, and travel/tourism-related abuse (23 episodes).",
+    "contact_channel": "Unknown",
+    "activity_status": "Unknown",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://podcasts.apple.com/us/podcast/ending-the-silence-on-child-sexual-exploitation/id1493766915"
+    ]
+  },
+  {
+    "id": "r3-pod-gl-gbvims-newsletter",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Podcasts & Newsletters",
+    "platform_name": "GBVIMS Newsletter & Technical Briefings",
+    "platform_type": "Newsletter",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.gbvims.com",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "GBV (Cross-cutting)",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Research & Data"
+    ],
+    "why_relevant": "Inter-agency Gender-Based Violence Information Management System platform providing technical guidance, humanitarian data standards, and practitioner updates.",
+    "contact_channel": "https://www.gbvims.com",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.gbvims.com"
+    ]
+  },
+  {
+    "id": "r3-med-gl-journal-interpersonal-violence",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Journal of Interpersonal Violence",
+    "platform_type": "Academic Journal",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://journals.sagepub.com/home/jiv",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Research & Data"
+    ],
+    "why_relevant": "Peer-reviewed SAGE journal dedicated to empirical research on victims and perpetrators of interpersonal violence, including IPV, sexual assault, and child abuse.",
+    "contact_channel": "https://journals.sagepub.com/home/jiv",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://journals.sagepub.com/home/jiv"
+    ]
+  },
+  {
+    "id": "r3-med-gl-trauma-violence-abuse",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Trauma, Violence, & Abuse",
+    "platform_type": "Academic Journal",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://journals.sagepub.com/home/tva",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Sexual Violence & Rape Crisis",
+      "Research & Data"
+    ],
+    "why_relevant": "Peer-reviewed SAGE review journal publishing systematic reviews and meta-analyses on violence, abuse, and trauma across the lifespan.",
+    "contact_channel": "https://journals.sagepub.com/home/tva",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://journals.sagepub.com/home/tva"
+    ]
+  },
+  {
+    "id": "r3-med-gl-violence-against-women",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Violence Against Women",
+    "platform_type": "Academic Journal",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://journals.sagepub.com/home/vaw",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "GBV (Cross-cutting)",
+      "Domestic & Intimate Partner Violence",
+      "Sexual Violence & Rape Crisis",
+      "Research & Data"
+    ],
+    "why_relevant": "International peer-reviewed SAGE journal featuring research, theory, and policy analysis on all forms of violence against women.",
+    "contact_channel": "https://journals.sagepub.com/home/vaw",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://journals.sagepub.com/home/vaw"
+    ]
+  },
+  {
+    "id": "r3-med-gl-sexual-abuse-journal",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Sexual Abuse (ATSA Journal)",
+    "platform_type": "Academic Journal",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://journals.sagepub.com/home/sax",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Research & Data",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Official peer-reviewed journal of the Association for the Treatment and Prevention of Sexual Abuse (ATSA), covering assessment, treatment, and prevention policy.",
+    "contact_channel": "https://journals.sagepub.com/home/sax",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://journals.sagepub.com/home/sax"
+    ]
+  },
+  {
+    "id": "r3-med-gl-journal-family-violence",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Journal of Family Violence",
+    "platform_type": "Academic Journal",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://link.springer.com/journal/10896",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Research & Data"
+    ],
+    "why_relevant": "Peer-reviewed Springer journal examining physical, sexual, and psychological violence within families, including co-occurrence of partner abuse and child maltreatment.",
+    "contact_channel": "https://link.springer.com/journal/10896",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://link.springer.com/journal/10896"
+    ]
+  },
+  {
+    "id": "r3-med-gl-intl-journal-child-maltreatment",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "International Journal on Child Maltreatment",
+    "platform_type": "Academic Journal",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://link.springer.com/journal/42448",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Springer peer-reviewed journal focusing on research, policy, and global practice in child maltreatment prevention and protection.",
+    "contact_channel": "https://link.springer.com/journal/42448",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://link.springer.com/journal/42448"
+    ]
+  },
+  {
+    "id": "r3-med-eu-journal-sexual-aggression",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom / Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Journal of Sexual Aggression",
+    "platform_type": "Academic Journal",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.tandfonline.com/toc/tjsa20/current",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Sexual Violence & Rape Crisis",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Research & Data"
+    ],
+    "why_relevant": "Interdisciplinary Taylor & Francis journal published with NOTA covering prevention, public health, legal, and clinical research on sexual aggression.",
+    "contact_channel": "https://www.tandfonline.com/toc/tjsa20/current",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.tandfonline.com/toc/tjsa20/current"
+    ]
+  },
+  {
+    "id": "r3-med-na-journal-child-sexual-abuse",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States / Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Journal of Child Sexual Abuse",
+    "platform_type": "Academic Journal",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.tandfonline.com/toc/wcsa20/current",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Research & Data",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Peer-reviewed Taylor & Francis journal dedicated to research, clinical intervention, legal issues, and prevention of child sexual abuse.",
+    "contact_channel": "https://www.tandfonline.com/toc/wcsa20/current",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.tandfonline.com/toc/wcsa20/current"
+    ]
+  },
+  {
+    "id": "r3-med-gl-journal-human-trafficking",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Journal of Human Trafficking",
+    "platform_type": "Academic Journal",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.tandfonline.com/toc/uhmt20/current",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Trafficking & Sexual Exploitation",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Peer-reviewed journal examining human trafficking trends, legal enforcement, survivor services, and global exploitation dynamics.",
+    "contact_channel": "https://www.tandfonline.com/toc/uhmt20/current",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.tandfonline.com/toc/uhmt20/current"
+    ]
+  },
+  {
+    "id": "r3-med-na-journal-aggression-maltreatment",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States / Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Journal of Aggression, Maltreatment & Trauma",
+    "platform_type": "Academic Journal",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.tandfonline.com/toc/wamt20/current",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Research & Data",
+      "Medical & Psychosocial (MHPSS)"
+    ],
+    "why_relevant": "Peer-reviewed journal addressing trauma, family violence, maltreatment, and polyvictimization across clinical and community settings.",
+    "contact_channel": "https://www.tandfonline.com/toc/wamt20/current",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.tandfonline.com/toc/wamt20/current"
+    ]
+  },
+  {
+    "id": "r3-med-eu-journal-gbv",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom / Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Journal of Gender-Based Violence",
+    "platform_type": "Academic Journal",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://bristoluniversitypress.co.uk/journal-of-gender-based-violence",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "GBV (Cross-cutting)",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Bristol University Press peer-reviewed journal publishing interdisciplinary scholarship on gender-based violence, policy, and global practice responses.",
+    "contact_channel": "https://bristoluniversitypress.co.uk/journal-of-gender-based-violence",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://bristoluniversitypress.co.uk/journal-of-gender-based-violence"
+    ]
+  },
+  {
+    "id": "r3-med-gl-anti-trafficking-review",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Anti-Trafficking Review",
+    "platform_type": "Academic Journal",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.antitraffickingreview.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Trafficking & Sexual Exploitation",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "Open-access, peer-reviewed journal dedicated to human trafficking and its intersections with gender, migration, labor, and human rights.",
+    "contact_channel": "https://www.antitraffickingreview.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.antitraffickingreview.org/"
+    ]
+  },
+  {
+    "id": "r3-med-eu-child-abuse-review",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "United Kingdom / Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Child Abuse Review",
+    "platform_type": "Academic Journal",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://onlinelibrary.wiley.com/journal/10990852",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Research & Data",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Peer-reviewed Wiley journal publishing research and practice articles on child protection, safeguarding, and maltreatment prevention.",
+    "contact_channel": "https://onlinelibrary.wiley.com/journal/10990852",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://onlinelibrary.wiley.com/journal/10990852"
+    ]
+  },
+  {
+    "id": "r3-med-na-violence-and-victims",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States / Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Violence and Victims",
+    "platform_type": "Academic Journal",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://connect.springerpub.com/content/sgrvv",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Sexual Violence & Rape Crisis",
+      "Research & Data"
+    ],
+    "why_relevant": "Peer-reviewed Springer Publishing journal focusing on interpersonal violence victimization, intimate partner abuse, and prevention research.",
+    "contact_channel": "https://connect.springerpub.com/content/sgrvv",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://connect.springerpub.com/content/sgrvv"
+    ]
+  },
+  {
+    "id": "r3-med-na-partner-abuse",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States / Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Partner Abuse",
+    "platform_type": "Academic Journal",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://connect.springerpub.com/content/sgrpa",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Research & Data",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Dedicated peer-reviewed journal examining the causes, consequences, assessment, and treatment of intimate partner violence.",
+    "contact_channel": "https://connect.springerpub.com/content/sgrpa",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://connect.springerpub.com/content/sgrpa"
+    ]
+  },
+  {
+    "id": "r3-med-na-violence-and-gender",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States / Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Violence and Gender",
+    "platform_type": "Academic Journal",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.liebertpub.com/loi/vio",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "GBV (Cross-cutting)",
+      "Femicide",
+      "Research & Data"
+    ],
+    "why_relevant": "Peer-reviewed Mary Ann Liebert journal examining biological, psychological, and social dimensions of gender-based violence.",
+    "contact_channel": "https://www.liebertpub.com/loi/vio",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.liebertpub.com/loi/vio"
+    ]
+  },
+  {
+    "id": "r3-med-na-dignity-journal",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States / Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Dignity: A Journal of Analysis of Exploitation and Violence",
+    "platform_type": "Academic Journal",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://digitalcommons.uri.edu/dignity/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Trafficking & Sexual Exploitation",
+      "Sexual Violence & Rape Crisis",
+      "Research & Data"
+    ],
+    "why_relevant": "Open-access peer-reviewed journal hosted at the University of Rhode Island examining sexual exploitation, trafficking, and violence against women and girls.",
+    "contact_channel": "https://digitalcommons.uri.edu/dignity/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://digitalcommons.uri.edu/dignity/"
+    ]
+  },
+  {
+    "id": "r3-med-gl-femicide-watch-platform",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Femi(ni)cide Watch Platform",
+    "platform_type": "Data Observatory / Tracker",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://femicide-watch.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Femicide",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "International umbrella portal linking academic, governmental, and civil society femicide observatories and interactive tracking maps worldwide.",
+    "contact_channel": "https://femicide-watch.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://femicide-watch.org/"
+    ]
+  },
+  {
+    "id": "r3-med-na-cfoja-canada",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "Canada",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Canadian Femicide Observatory for Justice and Accountability (CFOJA)",
+    "platform_type": "Data Observatory / Tracker",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "website_url": "https://femicideincanada.ca/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Femicide",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "National research hub based at the University of Guelph tracking and analyzing gender-related killings of women and girls across Canadian provinces and territories.",
+    "contact_channel": "https://femicideincanada.ca/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://femicideincanada.ca/"
+    ]
+  },
+  {
+    "id": "r3-med-eu-european-observatory-femicide",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Europe",
+    "category_tab": "Magazines & Media",
+    "platform_name": "European Observatory on Femicide (EOF)",
+    "platform_type": "Data Observatory / Tracker",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://eof.cut.ac.cy/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Femicide",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "European research network systematically collecting, comparing, and publishing data on femicide across European countries.",
+    "contact_channel": "https://eof.cut.ac.cy/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://eof.cut.ac.cy/"
+    ]
+  },
+  {
+    "id": "r3-med-eu-anit-sayac",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Turkey",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Anıt Sayaç (Turkey Femicide Memorial Counter)",
+    "platform_type": "Data Observatory / Tracker",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "tr",
+      "en"
+    ],
+    "website_url": "https://anitsayac.com/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Femicide",
+      "Research & Data"
+    ],
+    "why_relevant": "Digital memorial and live counter recording women killed by men in Turkey since 2008, compiled through media monitoring and judicial outcome tracking.",
+    "contact_channel": "https://anitsayac.com/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://anitsayac.com/"
+    ]
+  },
+  {
+    "id": "r3-med-eu-femicide-in-poland",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Poland",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Femicide in Poland (Interactive Map)",
+    "platform_type": "Data Observatory / Tracker",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "pl",
+      "en"
+    ],
+    "website_url": "https://femicideinpoland.pl/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Femicide",
+      "Research & Data"
+    ],
+    "why_relevant": "Interactive digital map and case database documenting gender-related killings of women in Poland.",
+    "contact_channel": "https://femicideinpoland.pl/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://femicideinpoland.pl/"
+    ]
+  },
+  {
+    "id": "r3-med-eu-feminicidio-net",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Spain / Latin America",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Feminicidio.net",
+    "platform_type": "Data Observatory / Tracker",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://feminicidio.net/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Femicide",
+      "Domestic & Intimate Partner Violence",
+      "Research & Data"
+    ],
+    "why_relevant": "Independent Spanish-language observatory mapping, documenting, and analyzing femicides across Spain and Spanish-speaking regions.",
+    "contact_channel": "https://feminicidio.net/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://feminicidio.net/"
+    ]
+  },
+  {
+    "id": "r3-med-lac-obs-feminicidios-colombia",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Colombia",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Observatorio Feminicidios Colombia",
+    "platform_type": "Data Observatory / Tracker",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://observatoriofeminicidioscolombia.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Femicide",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Colombian civil society observatory monitoring, mapping, and publishing periodic reports on feminicides and state accountability.",
+    "contact_channel": "https://observatoriofeminicidioscolombia.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://observatoriofeminicidioscolombia.org/"
+    ]
+  },
+  {
+    "id": "r3-med-lac-obs-chileno-femicidio",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Chile",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Observatorio Chileno del Femicidio",
+    "platform_type": "Data Observatory / Tracker",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://observatoriochilenodelfemicidio.cl/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Femicide",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Chilean tracking initiative documenting femicides, judicial outcomes, and systemic gaps in victim protection.",
+    "contact_channel": "https://observatoriochilenodelfemicidio.cl/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://observatoriochilenodelfemicidio.cl/"
+    ]
+  },
+  {
+    "id": "r3-med-lac-obs-defensoria-argentina",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Argentina",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Observatorio de Femicidios (Defensoría del Pueblo Argentina)",
+    "platform_type": "Data Observatory / Tracker",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es"
+    ],
+    "website_url": "https://www.observatoriodefemicidios.com/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Femicide",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Argentine femicide observatory compiling annual statistical reports on gender-related killings, victim-perpetrator relationships, and prior reports.",
+    "contact_channel": "https://www.observatoriodefemicidios.com/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.observatoriodefemicidios.com/"
+    ]
+  },
+  {
+    "id": "r3-med-lac-mlf-mundosur",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Latin America",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Mapa Latinoamericano de Feminicidios (MundoSur)",
+    "platform_type": "Data Observatory / Tracker",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es",
+      "en"
+    ],
+    "website_url": "https://mundosur.org/en/mlf/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Femicide",
+      "Research & Data"
+    ],
+    "why_relevant": "Regional digital monitoring tool developed by MundoSur and the Latin American Network Against Gender Violence mapping feminicides across Latin America.",
+    "contact_channel": "https://mundosur.org/en/mlf/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://mundosur.org/en/mlf/"
+    ]
+  },
+  {
+    "id": "r3-med-lac-omv-brasil",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Brazil",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Observatório da Mulher contra a Violência (OMV)",
+    "platform_type": "Data Observatory / Tracker",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "pt"
+    ],
+    "website_url": "https://www12.senado.leg.br/institucional/omv",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Femicide",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Brazilian institutional observatory collecting national surveys, data, and legislative analysis on violence against women and femicide.",
+    "contact_channel": "https://www12.senado.leg.br/institucional/omv",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www12.senado.leg.br/institucional/omv"
+    ]
+  },
+  {
+    "id": "r3-med-ssa-femicide-count-kenya",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Kenya",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Femicide Count Kenya",
+    "platform_type": "Data Observatory / Tracker",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://femicidecount.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Femicide",
+      "Domestic & Intimate Partner Violence",
+      "Research & Data"
+    ],
+    "why_relevant": "Independent civil society initiative documenting, naming, and tracking femicide cases across Kenya from verified media reports and partner research.",
+    "contact_channel": "https://femicidecount.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://femicidecount.org/"
+    ]
+  },
+  {
+    "id": "r3-med-ssa-africa-data-hub",
+    "continent": "Sub-Saharan Africa",
+    "region_id": 8,
+    "region_name": "Sub-Saharan Africa",
+    "country_or_scope": "Sub-Saharan Africa",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Africa Data Hub (Femicide Tracking)",
+    "platform_type": "Data Observatory / Tracker",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.africadatahub.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Femicide",
+      "Research & Data"
+    ],
+    "why_relevant": "Regional data journalism collaborative publishing verified datasets and investigative tracking on femicide across Kenya and neighboring countries.",
+    "contact_channel": "https://www.africadatahub.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.africadatahub.org/"
+    ]
+  },
+  {
+    "id": "r3-med-gl-unodc-gender-killings",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "UNODC Data Portal (Gender-Related Killings)",
+    "platform_type": "Data Observatory / Tracker",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://dataunodc.un.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Femicide",
+      "Domestic & Intimate Partner Violence",
+      "Research & Data"
+    ],
+    "why_relevant": "Official UNODC statistical portal providing global datasets on intimate partner and family-related homicides of women and girls.",
+    "contact_channel": "https://dataunodc.un.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://dataunodc.un.org/"
+    ]
+  },
+  {
+    "id": "r3-med-na-domesticshelters-org",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States / Canada",
+    "category_tab": "Magazines & Media",
+    "platform_name": "DomesticShelters.org",
+    "platform_type": "Specialist Media / Hub",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://www.domesticshelters.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Domestic & Intimate Partner Violence",
+      "Shelter & Safe House",
+      "Prevention & Education",
+      "Crisis Helpline"
+    ],
+    "why_relevant": "Major North American online publication and searchable directory featuring thousands of educational articles on domestic abuse, safety planning, and coercive control.",
+    "contact_channel": "https://www.domesticshelters.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.domesticshelters.org/"
+    ]
+  },
+  {
+    "id": "r3-med-na-vawnet",
+    "continent": "North America",
+    "region_id": 2,
+    "region_name": "North America",
+    "country_or_scope": "United States",
+    "category_tab": "Magazines & Media",
+    "platform_name": "VAWnet (National Online Resource Center on VAW)",
+    "platform_type": "Specialist Media / Hub",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://vawnet.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "GBV (Cross-cutting)",
+      "Domestic & Intimate Partner Violence",
+      "Sexual Violence & Rape Crisis",
+      "Research & Data"
+    ],
+    "why_relevant": "National online library and specialist platform curating research, toolkits, and practice briefs on violence against women and domestic violence.",
+    "contact_channel": "https://vawnet.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://vawnet.org/"
+    ]
+  },
+  {
+    "id": "r3-med-gl-genderit-org",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "GenderIT.org (APC)",
+    "platform_type": "Digital Media",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "es"
+    ],
+    "website_url": "https://genderit.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Tech-Facilitated GBV (TFGBV)",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Feminist internet publication of the Association for Progressive Communications focusing on technology-facilitated gender-based violence, digital safety, and online censorship.",
+    "contact_channel": "https://genderit.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://genderit.org/"
+    ]
+  },
+  {
+    "id": "r3-med-eu-childhub",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Europe (Central & Eastern)",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Child Protection Hub (ChildHub)",
+    "platform_type": "Specialist Media / Hub",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://childhub.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Child Sexual Abuse & Exploitation (CSAE)",
+      "Prevention & Education",
+      "Research & Data"
+    ],
+    "why_relevant": "Regional European knowledge-sharing platform for child protection professionals covering child abuse prevention, online exploitation, and safeguarding practice.",
+    "contact_channel": "https://childhub.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://childhub.org/"
+    ]
+  },
+  {
+    "id": "r3-med-gl-gbv-guidelines-hub",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "GBV Guidelines Knowledge Hub",
+    "platform_type": "Specialist Media / Hub",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en",
+      "fr",
+      "es",
+      "ar"
+    ],
+    "website_url": "https://gbvguidelines.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "GBV (Cross-cutting)",
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Prevention & Education",
+      "Research & Data"
+    ],
+    "why_relevant": "Global inter-agency platform publishing humanitarian guidelines, sector briefs, and training media on preventing and mitigating gender-based violence in emergencies.",
+    "contact_channel": "https://gbvguidelines.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://gbvguidelines.org/"
+    ]
+  },
+  {
+    "id": "r3-med-gl-fgmcri-data-hub",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "FGM/C Research Initiative (FGMCRI)",
+    "platform_type": "Specialist Media / Hub",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.fgmcri.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Harmful Practices (FGM & Child Marriage)",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Specialist research and data platform publishing country profiles, legal analyses, and evidence briefs on female genital mutilation and cutting worldwide.",
+    "contact_channel": "https://www.fgmcri.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.fgmcri.org/"
+    ]
+  },
+  {
+    "id": "r3-med-gl-stopvaw",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "StopVAW (The Advocates for Human Rights)",
+    "platform_type": "Specialist Media / Hub",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.stopvaw.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "GBV (Cross-cutting)",
+      "Domestic & Intimate Partner Violence",
+      "Policy & Legal Reform",
+      "Research & Data"
+    ],
+    "why_relevant": "Long-standing web portal and documentation hub monitoring international law, state accountability, and best practices to combat violence against women.",
+    "contact_channel": "https://www.stopvaw.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.stopvaw.org/"
+    ]
+  },
+  {
+    "id": "r3-med-gl-women-under-siege",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Women Under Siege (WMC)",
+    "platform_type": "Digital Media",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://womenundersiegeproject.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Conflict-Related Sexual Violence (CRSV)",
+      "Research & Data"
+    ],
+    "why_relevant": "Journalism and documentation project investigating how rape and other forms of sexualized violence are used as tools in conflict globally.",
+    "contact_channel": "https://womenundersiegeproject.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://womenundersiegeproject.org/"
+    ]
+  },
+  {
+    "id": "r3-med-gl-the-pixel-project",
+    "continent": "Global",
+    "region_id": 11,
+    "region_name": "International and Global Networks",
+    "country_or_scope": "Global",
+    "category_tab": "Magazines & Media",
+    "platform_name": "The Pixel Project",
+    "platform_type": "Digital Media",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.thepixelproject.net/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "GBV (Cross-cutting)",
+      "Domestic & Intimate Partner Violence",
+      "Prevention & Education"
+    ],
+    "why_relevant": "Digital anti-VAW media platform publishing interviews, resource roundups, and educational campaigns to end violence against women worldwide.",
+    "contact_channel": "https://www.thepixelproject.net/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.thepixelproject.net/"
+    ]
+  },
+  {
+    "id": "r3-med-sa-prajnya-trust",
+    "continent": "Asia",
+    "region_id": 3,
+    "region_name": "South Asia",
+    "country_or_scope": "India",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Prajnya Trust (Gender Violence Media & Research)",
+    "platform_type": "Specialist Media / Hub",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "en"
+    ],
+    "website_url": "https://www.prajnya.in/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "GBV (Cross-cutting)",
+      "Domestic & Intimate Partner Violence",
+      "Sexual Harassment",
+      "Research & Data"
+    ],
+    "why_relevant": "Chennai-based research and public education initiative producing year-round reporting, briefings, and advocacy materials on gender-based violence in South Asia.",
+    "contact_channel": "https://www.prajnya.in/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://www.prajnya.in/"
+    ]
+  },
+  {
+    "id": "r3-med-eu-non-una-di-meno",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Italy",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Non Una Di Meno (Osservatorio)",
+    "platform_type": "Digital Media",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "it"
+    ],
+    "website_url": "https://nonunadimeno.wordpress.com/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Femicide",
+      "Domestic & Intimate Partner Violence",
+      "Sexual Violence & Rape Crisis",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Italian network and media platform tracking femicides, publishing national reports on gender-based violence, and documenting judicial responses.",
+    "contact_channel": "https://nonunadimeno.wordpress.com/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://nonunadimeno.wordpress.com/"
+    ]
+  },
+  {
+    "id": "r3-med-lac-oig-cepal",
+    "continent": "Latin America & Caribbean",
+    "region_id": 9,
+    "region_name": "Latin America and the Caribbean",
+    "country_or_scope": "Latin America & Caribbean",
+    "category_tab": "Magazines & Media",
+    "platform_name": "Observatorio de Igualdad de Género (CEPAL)",
+    "platform_type": "Data Observatory / Tracker",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "es",
+      "en"
+    ],
+    "website_url": "https://oig.cepal.org/",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Femicide",
+      "GBV (Cross-cutting)",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "ECLAC regional observatory compiling official indicators on femicide/feminicide and violent deaths of women across Latin America and the Caribbean.",
+    "contact_channel": "https://oig.cepal.org/",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://oig.cepal.org/"
+    ]
+  },
+  {
+    "id": "r3-med-eu-femplatz",
+    "continent": "Europe",
+    "region_id": 1,
+    "region_name": "Europe",
+    "country_or_scope": "Serbia / Western Balkans",
+    "category_tab": "Magazines & Media",
+    "platform_name": "FemPlatz (Balkans Femicide Monitoring)",
+    "platform_type": "Specialist Media / Hub",
+    "contact_person": "Unknown",
+    "followers_estimate": "",
+    "avatar_url": "",
+    "ngo_affinity": "",
+    "languages": [
+      "sr",
+      "en"
+    ],
+    "website_url": "https://femplatz.org",
+    "social_handles": {
+      "facebook": "",
+      "instagram": "",
+      "x": "",
+      "linkedin": "",
+      "youtube": ""
+    },
+    "relevance_score": "High",
+    "thematic_tags": [
+      "Femicide",
+      "Domestic & Intimate Partner Violence",
+      "Research & Data",
+      "Policy & Legal Reform"
+    ],
+    "why_relevant": "Women's rights research and monitoring platform operating the Western Balkans Femicide Interactive Map across Serbia, Montenegro, and Albania.",
+    "contact_channel": "https://femplatz.org",
+    "activity_status": "Active",
+    "verification_label": "Verified",
+    "verified_at": "2026-12-21",
+    "source_urls": [
+      "https://femplatz.org"
+    ]
+  }
+]

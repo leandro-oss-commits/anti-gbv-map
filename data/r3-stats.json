@@ -1,0 +1,188 @@
+{
+  "baseline_v1675": 1675,
+  "w1_kept": 1057,
+  "w1_pruned": 618,
+  "total_pruned": 787,
+  "pruned_by_reason": {
+    "non_core_kol": 380,
+    "duplicate": 169,
+    "out_of_scope_general_media": 80,
+    "out_of_scope_general_org": 155,
+    "other": 1,
+    "dead_domain": 2
+  },
+  "total_merged": 2211,
+  "wave2_net_added": 1159,
+  "source_counts": {
+    "r3-w1-kept-all.json": {
+      "input": 1057,
+      "kept": 1055,
+      "dups_dropped": 2
+    },
+    "r3-tfgbv.json": {
+      "input": 85,
+      "kept": 85,
+      "dups_dropped": 0
+    },
+    "r3-csae-global-na-eu.json": {
+      "input": 172,
+      "kept": 160,
+      "dups_dropped": 12
+    },
+    "r3-sv-na-eu-oc.json": {
+      "input": 138,
+      "kept": 132,
+      "dups_dropped": 6
+    },
+    "r3-csae-row.json": {
+      "input": 164,
+      "kept": 164,
+      "dups_dropped": 0
+    },
+    "r3-sv-row.json": {
+      "input": 127,
+      "kept": 86,
+      "dups_dropped": 41
+    },
+    "r3-thin-asia-oc-global.json": {
+      "input": 173,
+      "kept": 103,
+      "dups_dropped": 70
+    },
+    "r3-crsv-femicide-hp.json": {
+      "input": 130,
+      "kept": 130,
+      "dups_dropped": 0
+    },
+    "r3-media-podcasts.json": {
+      "input": 96,
+      "kept": 86,
+      "dups_dropped": 10
+    },
+    "r3-activists.json": {
+      "input": 120,
+      "kept": 96,
+      "dups_dropped": 24
+    },
+    "r3-trafficking-regions.json": {
+      "input": 118,
+      "kept": 117,
+      "dups_dropped": 1
+    }
+  },
+  "by_category": {
+    "Activists & Advocates": 203,
+    "Magazines & Media": 66,
+    "Podcasts & Newsletters": 55,
+    "NGOs & Advocacy": 1887
+  },
+  "by_region": {
+    "Europe": 464,
+    "North America": 353,
+    "South Asia": 157,
+    "Southeast Asia": 136,
+    "East Asia": 105,
+    "Central Asia": 61,
+    "Middle East and North Africa (MENA)": 131,
+    "Sub-Saharan Africa": 264,
+    "Latin America and the Caribbean": 219,
+    "Oceania": 150,
+    "International and Global Networks": 171
+  },
+  "by_status": {
+    "Active": 2029,
+    "Unknown": 182
+  },
+  "by_tag": {
+    "Sexual Violence & Rape Crisis": 642,
+    "Domestic & Intimate Partner Violence": 563,
+    "Survivor Legal Aid": 394,
+    "Prevention & Education": 873,
+    "GBV (Cross-cutting)": 544,
+    "Policy & Legal Reform": 856,
+    "Tech-Facilitated GBV (TFGBV)": 233,
+    "Sexual Harassment": 111,
+    "Research & Data": 436,
+    "Medical & Psychosocial (MHPSS)": 667,
+    "Femicide": 110,
+    "Shelter & Safe House": 356,
+    "Funding & Grants": 66,
+    "Trafficking & Sexual Exploitation": 284,
+    "Harmful Practices (FGM & Child Marriage)": 144,
+    "Child Sexual Abuse & Exploitation (CSAE)": 495,
+    "Crisis Helpline": 458,
+    "Conflict-Related Sexual Violence (CRSV)": 103
+  },
+  "region_x_category": {
+    "Central Asia": {
+      "Activists & Advocates": 16,
+      "Magazines & Media": 1,
+      "NGOs & Advocacy": 44
+    },
+    "East Asia": {
+      "Activists & Advocates": 9,
+      "Magazines & Media": 3,
+      "NGOs & Advocacy": 92,
+      "Podcasts & Newsletters": 1
+    },
+    "Europe": {
+      "Activists & Advocates": 26,
+      "Magazines & Media": 9,
+      "NGOs & Advocacy": 417,
+      "Podcasts & Newsletters": 12
+    },
+    "International and Global Networks": {
+      "Activists & Advocates": 11,
+      "Magazines & Media": 17,
+      "NGOs & Advocacy": 138,
+      "Podcasts & Newsletters": 5
+    },
+    "Latin America and the Caribbean": {
+      "Activists & Advocates": 20,
+      "Magazines & Media": 13,
+      "NGOs & Advocacy": 186
+    },
+    "Middle East and North Africa (MENA)": {
+      "Activists & Advocates": 17,
+      "Magazines & Media": 2,
+      "Podcasts & Newsletters": 1,
+      "NGOs & Advocacy": 111
+    },
+    "North America": {
+      "Activists & Advocates": 34,
+      "Magazines & Media": 8,
+      "NGOs & Advocacy": 280,
+      "Podcasts & Newsletters": 31
+    },
+    "Oceania": {
+      "Activists & Advocates": 19,
+      "Magazines & Media": 1,
+      "NGOs & Advocacy": 127,
+      "Podcasts & Newsletters": 3
+    },
+    "South Asia": {
+      "Activists & Advocates": 20,
+      "Magazines & Media": 5,
+      "Podcasts & Newsletters": 1,
+      "NGOs & Advocacy": 131
+    },
+    "Southeast Asia": {
+      "Activists & Advocates": 13,
+      "Magazines & Media": 1,
+      "NGOs & Advocacy": 122
+    },
+    "Sub-Saharan Africa": {
+      "Activists & Advocates": 18,
+      "Magazines & Media": 6,
+      "Podcasts & Newsletters": 1,
+      "NGOs & Advocacy": 239
+    }
+  },
+  "validation_errors": 0,
+  "qa_fixes": {
+    "pruned_via_qa": 3,
+    "fb_year_cleared": 19,
+    "css_contact_fixed": 82,
+    "css_source_fixed": 11
+  }
+}
